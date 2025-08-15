@@ -1,0 +1,144 @@
+﻿/* IMPORT FONT */
+@import url('https://fonts.googleapis.com/css2?family=Poppins:wght@300;400;500;600;700&display=swap');
+
+/* COLOR VARIABLES */
+:root {
+    --primary-color: #0D1936;
+    --secondary-color: #535354;
+    --background-color: #F7F9FC;
+    --white-color: #FFF;
+    --black-color: #000;
+    --input-border-color: #E3E4E6;
+    --accent-color: #28a745;
+    --accent-hover: #218838;
+    --shadow-color: rgba(0, 0, 0, 0.1);
+    --transition: 0.3s ease-in-out;
+}
+
+/* GLOBAL STYLES */
+* {
+    margin: 0;
+    padding: 0;
+    box-sizing: border-box;
+    font-family: 'Poppins', sans-serif;
+}
+
+body {
+    display: flex;
+    flex-direction: column;
+    min-height: 100vh;
+    background-color: var(--background-color);
+}
+
+/* HEADER */
+.header-box {
+    display: flex;
+    justify-content: space-around;
+    align-items: center;
+    background-color: var(--primary-color);
+    color: var(--white-color);
+    padding: 20px 0;
+    font-size: 22px;
+    font-weight: 600;
+}
+
+/* FOOTER */
+.footer-box {
+    background-color: var(--primary-color);
+    color: var(--white-color);
+    text-align: center;
+    padding: 15px 0;
+    font-size: 14px;
+}
+
+
+/* MAIN */
+.main-content {
+    flex: 1;
+    display: flex;
+    flex-direction: column;
+    align-items: center;
+    padding: 40px 20px;
+    background-color: var(--background-color);
+}
+.main-content h2 {
+    font-size: 24px;
+    margin-bottom: 30px;
+}
+
+/* TURNO FORM */
+.box-turno {
+    position: relative;
+    display: flex;
+    flex-direction: column;
+ 
+}
+
+.label {
+    margin-bottom: 5px;
+    font-weight: 500;
+}
+
+.box-select {
+    display: flex;
+    flex-direction: column;
+    margin-bottom: 20px;
+}
+
+select,
+input[type="text"],
+asp\:TextBox,
+asp\:DropDownList {
+    padding: 5px 15px;
+    border: 1px solid var(--input-border-color);
+    border-radius: 8px;
+    font-size: 15px;
+    transition: border var(--transition);
+    width: 100%; 
+    max-width: 100%;
+    box-sizing: border-box;
+}
+
+select:focus,
+input:focus {
+    border-color: var(--primary-color);
+    outline: none;
+}
+
+#btnTurno {
+    background-color: var(--accent-color);
+    color: var(--white-color);
+    border: none;
+    padding: 12px 20px;
+    border-radius: 8px;
+    cursor: pointer;
+    font-size: 16px;
+    font-weight: 600;
+    transition: background-color var(--transition);
+    height: 45px; 
+}
+
+#btnTurno:hover {
+    background-color: var(--accent-hover);
+}
+
+#lblMensaje {
+    height: 24px; 
+    margin-top: 8px;
+    font-size: 16px;
+    font-weight: 500;
+    color: var(--primary-color);
+    text-align: center;
+}
+
+a {
+    margin-top: 30px;
+    color: var(--primary-color);
+    font-weight: 500;
+    text-decoration: none;
+    transition: color var(--transition);
+}
+
+a:hover {
+     color: var(--accent-color);
+}

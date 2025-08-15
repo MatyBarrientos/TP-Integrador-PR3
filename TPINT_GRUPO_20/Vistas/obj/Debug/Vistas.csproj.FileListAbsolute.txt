@@ -1,0 +1,1032 @@
+C:\Users\Bruno\OneDrive - frgp.utn.edu.ar\Escritorio\TRABAJO PRACTICO INTEGRADOR\TPINT_GRUPO_20_PR3\Vistas\bin\Vistas.dll.config
+C:\Users\Bruno\OneDrive - frgp.utn.edu.ar\Escritorio\TRABAJO PRACTICO INTEGRADOR\TPINT_GRUPO_20_PR3\Vistas\bin\Vistas.dll
+C:\Users\Bruno\OneDrive - frgp.utn.edu.ar\Escritorio\TRABAJO PRACTICO INTEGRADOR\TPINT_GRUPO_20_PR3\Vistas\bin\Vistas.pdb
+C:\Users\Bruno\OneDrive - frgp.utn.edu.ar\Escritorio\TRABAJO PRACTICO INTEGRADOR\TPINT_GRUPO_20_PR3\Vistas\bin\roslyn\csc.exe
+C:\Users\Bruno\OneDrive - frgp.utn.edu.ar\Escritorio\TRABAJO PRACTICO INTEGRADOR\TPINT_GRUPO_20_PR3\Vistas\bin\roslyn\csc.exe.config
+C:\Users\Bruno\OneDrive - frgp.utn.edu.ar\Escritorio\TRABAJO PRACTICO INTEGRADOR\TPINT_GRUPO_20_PR3\Vistas\bin\roslyn\csc.rsp
+C:\Users\Bruno\OneDrive - frgp.utn.edu.ar\Escritorio\TRABAJO PRACTICO INTEGRADOR\TPINT_GRUPO_20_PR3\Vistas\bin\roslyn\csi.exe
+C:\Users\Bruno\OneDrive - frgp.utn.edu.ar\Escritorio\TRABAJO PRACTICO INTEGRADOR\TPINT_GRUPO_20_PR3\Vistas\bin\roslyn\csi.exe.config
+C:\Users\Bruno\OneDrive - frgp.utn.edu.ar\Escritorio\TRABAJO PRACTICO INTEGRADOR\TPINT_GRUPO_20_PR3\Vistas\bin\roslyn\csi.rsp
+C:\Users\Bruno\OneDrive - frgp.utn.edu.ar\Escritorio\TRABAJO PRACTICO INTEGRADOR\TPINT_GRUPO_20_PR3\Vistas\bin\roslyn\Microsoft.Build.Tasks.CodeAnalysis.dll
+C:\Users\Bruno\OneDrive - frgp.utn.edu.ar\Escritorio\TRABAJO PRACTICO INTEGRADOR\TPINT_GRUPO_20_PR3\Vistas\bin\roslyn\Microsoft.CodeAnalysis.CSharp.dll
+C:\Users\Bruno\OneDrive - frgp.utn.edu.ar\Escritorio\TRABAJO PRACTICO INTEGRADOR\TPINT_GRUPO_20_PR3\Vistas\bin\roslyn\Microsoft.CodeAnalysis.CSharp.Scripting.dll
+C:\Users\Bruno\OneDrive - frgp.utn.edu.ar\Escritorio\TRABAJO PRACTICO INTEGRADOR\TPINT_GRUPO_20_PR3\Vistas\bin\roslyn\Microsoft.CodeAnalysis.dll
+C:\Users\Bruno\OneDrive - frgp.utn.edu.ar\Escritorio\TRABAJO PRACTICO INTEGRADOR\TPINT_GRUPO_20_PR3\Vistas\bin\roslyn\Microsoft.CodeAnalysis.Scripting.dll
+C:\Users\Bruno\OneDrive - frgp.utn.edu.ar\Escritorio\TRABAJO PRACTICO INTEGRADOR\TPINT_GRUPO_20_PR3\Vistas\bin\roslyn\Microsoft.CodeAnalysis.VisualBasic.dll
+C:\Users\Bruno\OneDrive - frgp.utn.edu.ar\Escritorio\TRABAJO PRACTICO INTEGRADOR\TPINT_GRUPO_20_PR3\Vistas\bin\roslyn\Microsoft.CSharp.Core.targets
+C:\Users\Bruno\OneDrive - frgp.utn.edu.ar\Escritorio\TRABAJO PRACTICO INTEGRADOR\TPINT_GRUPO_20_PR3\Vistas\bin\roslyn\Microsoft.DiaSymReader.Native.amd64.dll
+C:\Users\Bruno\OneDrive - frgp.utn.edu.ar\Escritorio\TRABAJO PRACTICO INTEGRADOR\TPINT_GRUPO_20_PR3\Vistas\bin\roslyn\Microsoft.DiaSymReader.Native.x86.dll
+C:\Users\Bruno\OneDrive - frgp.utn.edu.ar\Escritorio\TRABAJO PRACTICO INTEGRADOR\TPINT_GRUPO_20_PR3\Vistas\bin\roslyn\Microsoft.Managed.Core.targets
+C:\Users\Bruno\OneDrive - frgp.utn.edu.ar\Escritorio\TRABAJO PRACTICO INTEGRADOR\TPINT_GRUPO_20_PR3\Vistas\bin\roslyn\Microsoft.VisualBasic.Core.targets
+C:\Users\Bruno\OneDrive - frgp.utn.edu.ar\Escritorio\TRABAJO PRACTICO INTEGRADOR\TPINT_GRUPO_20_PR3\Vistas\bin\roslyn\Microsoft.Win32.Primitives.dll
+C:\Users\Bruno\OneDrive - frgp.utn.edu.ar\Escritorio\TRABAJO PRACTICO INTEGRADOR\TPINT_GRUPO_20_PR3\Vistas\bin\roslyn\System.AppContext.dll
+C:\Users\Bruno\OneDrive - frgp.utn.edu.ar\Escritorio\TRABAJO PRACTICO INTEGRADOR\TPINT_GRUPO_20_PR3\Vistas\bin\roslyn\System.Collections.Immutable.dll
+C:\Users\Bruno\OneDrive - frgp.utn.edu.ar\Escritorio\TRABAJO PRACTICO INTEGRADOR\TPINT_GRUPO_20_PR3\Vistas\bin\roslyn\System.Console.dll
+C:\Users\Bruno\OneDrive - frgp.utn.edu.ar\Escritorio\TRABAJO PRACTICO INTEGRADOR\TPINT_GRUPO_20_PR3\Vistas\bin\roslyn\System.Diagnostics.DiagnosticSource.dll
+C:\Users\Bruno\OneDrive - frgp.utn.edu.ar\Escritorio\TRABAJO PRACTICO INTEGRADOR\TPINT_GRUPO_20_PR3\Vistas\bin\roslyn\System.Diagnostics.FileVersionInfo.dll
+C:\Users\Bruno\OneDrive - frgp.utn.edu.ar\Escritorio\TRABAJO PRACTICO INTEGRADOR\TPINT_GRUPO_20_PR3\Vistas\bin\roslyn\System.Diagnostics.StackTrace.dll
+C:\Users\Bruno\OneDrive - frgp.utn.edu.ar\Escritorio\TRABAJO PRACTICO INTEGRADOR\TPINT_GRUPO_20_PR3\Vistas\bin\roslyn\System.Globalization.Calendars.dll
+C:\Users\Bruno\OneDrive - frgp.utn.edu.ar\Escritorio\TRABAJO PRACTICO INTEGRADOR\TPINT_GRUPO_20_PR3\Vistas\bin\roslyn\System.IO.Compression.dll
+C:\Users\Bruno\OneDrive - frgp.utn.edu.ar\Escritorio\TRABAJO PRACTICO INTEGRADOR\TPINT_GRUPO_20_PR3\Vistas\bin\roslyn\System.IO.Compression.ZipFile.dll
+C:\Users\Bruno\OneDrive - frgp.utn.edu.ar\Escritorio\TRABAJO PRACTICO INTEGRADOR\TPINT_GRUPO_20_PR3\Vistas\bin\roslyn\System.IO.FileSystem.dll
+C:\Users\Bruno\OneDrive - frgp.utn.edu.ar\Escritorio\TRABAJO PRACTICO INTEGRADOR\TPINT_GRUPO_20_PR3\Vistas\bin\roslyn\System.IO.FileSystem.Primitives.dll
+C:\Users\Bruno\OneDrive - frgp.utn.edu.ar\Escritorio\TRABAJO PRACTICO INTEGRADOR\TPINT_GRUPO_20_PR3\Vistas\bin\roslyn\System.Net.Http.dll
+C:\Users\Bruno\OneDrive - frgp.utn.edu.ar\Escritorio\TRABAJO PRACTICO INTEGRADOR\TPINT_GRUPO_20_PR3\Vistas\bin\roslyn\System.Net.Sockets.dll
+C:\Users\Bruno\OneDrive - frgp.utn.edu.ar\Escritorio\TRABAJO PRACTICO INTEGRADOR\TPINT_GRUPO_20_PR3\Vistas\bin\roslyn\System.Reflection.Metadata.dll
+C:\Users\Bruno\OneDrive - frgp.utn.edu.ar\Escritorio\TRABAJO PRACTICO INTEGRADOR\TPINT_GRUPO_20_PR3\Vistas\bin\roslyn\System.Runtime.InteropServices.RuntimeInformation.dll
+C:\Users\Bruno\OneDrive - frgp.utn.edu.ar\Escritorio\TRABAJO PRACTICO INTEGRADOR\TPINT_GRUPO_20_PR3\Vistas\bin\roslyn\System.Security.Cryptography.Algorithms.dll
+C:\Users\Bruno\OneDrive - frgp.utn.edu.ar\Escritorio\TRABAJO PRACTICO INTEGRADOR\TPINT_GRUPO_20_PR3\Vistas\bin\roslyn\System.Security.Cryptography.Encoding.dll
+C:\Users\Bruno\OneDrive - frgp.utn.edu.ar\Escritorio\TRABAJO PRACTICO INTEGRADOR\TPINT_GRUPO_20_PR3\Vistas\bin\roslyn\System.Security.Cryptography.Primitives.dll
+C:\Users\Bruno\OneDrive - frgp.utn.edu.ar\Escritorio\TRABAJO PRACTICO INTEGRADOR\TPINT_GRUPO_20_PR3\Vistas\bin\roslyn\System.Security.Cryptography.X509Certificates.dll
+C:\Users\Bruno\OneDrive - frgp.utn.edu.ar\Escritorio\TRABAJO PRACTICO INTEGRADOR\TPINT_GRUPO_20_PR3\Vistas\bin\roslyn\System.Text.Encoding.CodePages.dll
+C:\Users\Bruno\OneDrive - frgp.utn.edu.ar\Escritorio\TRABAJO PRACTICO INTEGRADOR\TPINT_GRUPO_20_PR3\Vistas\bin\roslyn\System.Threading.Tasks.Extensions.dll
+C:\Users\Bruno\OneDrive - frgp.utn.edu.ar\Escritorio\TRABAJO PRACTICO INTEGRADOR\TPINT_GRUPO_20_PR3\Vistas\bin\roslyn\System.ValueTuple.dll
+C:\Users\Bruno\OneDrive - frgp.utn.edu.ar\Escritorio\TRABAJO PRACTICO INTEGRADOR\TPINT_GRUPO_20_PR3\Vistas\bin\roslyn\System.Xml.ReaderWriter.dll
+C:\Users\Bruno\OneDrive - frgp.utn.edu.ar\Escritorio\TRABAJO PRACTICO INTEGRADOR\TPINT_GRUPO_20_PR3\Vistas\bin\roslyn\System.Xml.XmlDocument.dll
+C:\Users\Bruno\OneDrive - frgp.utn.edu.ar\Escritorio\TRABAJO PRACTICO INTEGRADOR\TPINT_GRUPO_20_PR3\Vistas\bin\roslyn\System.Xml.XPath.dll
+C:\Users\Bruno\OneDrive - frgp.utn.edu.ar\Escritorio\TRABAJO PRACTICO INTEGRADOR\TPINT_GRUPO_20_PR3\Vistas\bin\roslyn\System.Xml.XPath.XDocument.dll
+C:\Users\Bruno\OneDrive - frgp.utn.edu.ar\Escritorio\TRABAJO PRACTICO INTEGRADOR\TPINT_GRUPO_20_PR3\Vistas\bin\roslyn\vbc.exe
+C:\Users\Bruno\OneDrive - frgp.utn.edu.ar\Escritorio\TRABAJO PRACTICO INTEGRADOR\TPINT_GRUPO_20_PR3\Vistas\bin\roslyn\vbc.exe.config
+C:\Users\Bruno\OneDrive - frgp.utn.edu.ar\Escritorio\TRABAJO PRACTICO INTEGRADOR\TPINT_GRUPO_20_PR3\Vistas\bin\roslyn\vbc.rsp
+C:\Users\Bruno\OneDrive - frgp.utn.edu.ar\Escritorio\TRABAJO PRACTICO INTEGRADOR\TPINT_GRUPO_20_PR3\Vistas\bin\roslyn\VBCSCompiler.exe
+C:\Users\Bruno\OneDrive - frgp.utn.edu.ar\Escritorio\TRABAJO PRACTICO INTEGRADOR\TPINT_GRUPO_20_PR3\Vistas\bin\roslyn\VBCSCompiler.exe.config
+C:\Users\Bruno\OneDrive - frgp.utn.edu.ar\Escritorio\TRABAJO PRACTICO INTEGRADOR\TPINT_GRUPO_20_PR3\Vistas\bin\Entidades.dll
+C:\Users\Bruno\OneDrive - frgp.utn.edu.ar\Escritorio\TRABAJO PRACTICO INTEGRADOR\TPINT_GRUPO_20_PR3\Vistas\bin\Microsoft.CodeDom.Providers.DotNetCompilerPlatform.dll
+C:\Users\Bruno\OneDrive - frgp.utn.edu.ar\Escritorio\TRABAJO PRACTICO INTEGRADOR\TPINT_GRUPO_20_PR3\Vistas\bin\Negocio.dll
+C:\Users\Bruno\OneDrive - frgp.utn.edu.ar\Escritorio\TRABAJO PRACTICO INTEGRADOR\TPINT_GRUPO_20_PR3\Vistas\bin\Entidades.pdb
+C:\Users\Bruno\OneDrive - frgp.utn.edu.ar\Escritorio\TRABAJO PRACTICO INTEGRADOR\TPINT_GRUPO_20_PR3\Vistas\bin\Negocio.pdb
+C:\Users\Bruno\OneDrive - frgp.utn.edu.ar\Escritorio\TRABAJO PRACTICO INTEGRADOR\TPINT_GRUPO_20_PR3\Vistas\bin\Microsoft.CodeDom.Providers.DotNetCompilerPlatform.xml
+C:\Users\Bruno\OneDrive - frgp.utn.edu.ar\Escritorio\TRABAJO PRACTICO INTEGRADOR\TPINT_GRUPO_20_PR3\Vistas\obj\Debug\Vistas.csproj.AssemblyReference.cache
+C:\Users\Bruno\OneDrive - frgp.utn.edu.ar\Escritorio\TRABAJO PRACTICO INTEGRADOR\TPINT_GRUPO_20_PR3\Vistas\obj\Debug\Vistas.csproj.CoreCompileInputs.cache
+C:\Users\Bruno\OneDrive - frgp.utn.edu.ar\Escritorio\TRABAJO PRACTICO INTEGRADOR\TPINT_GRUPO_20_PR3\Vistas\obj\Debug\Vistas.csproj.Up2Date
+C:\Users\Bruno\OneDrive - frgp.utn.edu.ar\Escritorio\TRABAJO PRACTICO INTEGRADOR\TPINT_GRUPO_20_PR3\Vistas\obj\Debug\Vistas.dll
+C:\Users\Bruno\OneDrive - frgp.utn.edu.ar\Escritorio\TRABAJO PRACTICO INTEGRADOR\TPINT_GRUPO_20_PR3\Vistas\obj\Debug\Vistas.pdb
+C:\Users\marco\Downloads\TPINT_GRUPO_20_PR3\TPINT_GRUPO_20_PR3\Vistas\bin\Vistas.dll.config
+C:\Users\marco\Downloads\TPINT_GRUPO_20_PR3\TPINT_GRUPO_20_PR3\Vistas\bin\Vistas.dll
+C:\Users\marco\Downloads\TPINT_GRUPO_20_PR3\TPINT_GRUPO_20_PR3\Vistas\bin\Vistas.pdb
+C:\Users\marco\Downloads\TPINT_GRUPO_20_PR3\TPINT_GRUPO_20_PR3\Vistas\bin\roslyn\csc.exe
+C:\Users\marco\Downloads\TPINT_GRUPO_20_PR3\TPINT_GRUPO_20_PR3\Vistas\bin\roslyn\csc.exe.config
+C:\Users\marco\Downloads\TPINT_GRUPO_20_PR3\TPINT_GRUPO_20_PR3\Vistas\bin\roslyn\csc.rsp
+C:\Users\marco\Downloads\TPINT_GRUPO_20_PR3\TPINT_GRUPO_20_PR3\Vistas\bin\roslyn\csi.exe
+C:\Users\marco\Downloads\TPINT_GRUPO_20_PR3\TPINT_GRUPO_20_PR3\Vistas\bin\roslyn\csi.exe.config
+C:\Users\marco\Downloads\TPINT_GRUPO_20_PR3\TPINT_GRUPO_20_PR3\Vistas\bin\roslyn\csi.rsp
+C:\Users\marco\Downloads\TPINT_GRUPO_20_PR3\TPINT_GRUPO_20_PR3\Vistas\bin\roslyn\Microsoft.Build.Tasks.CodeAnalysis.dll
+C:\Users\marco\Downloads\TPINT_GRUPO_20_PR3\TPINT_GRUPO_20_PR3\Vistas\bin\roslyn\Microsoft.CodeAnalysis.CSharp.dll
+C:\Users\marco\Downloads\TPINT_GRUPO_20_PR3\TPINT_GRUPO_20_PR3\Vistas\bin\roslyn\Microsoft.CodeAnalysis.CSharp.Scripting.dll
+C:\Users\marco\Downloads\TPINT_GRUPO_20_PR3\TPINT_GRUPO_20_PR3\Vistas\bin\roslyn\Microsoft.CodeAnalysis.dll
+C:\Users\marco\Downloads\TPINT_GRUPO_20_PR3\TPINT_GRUPO_20_PR3\Vistas\bin\roslyn\Microsoft.CodeAnalysis.Scripting.dll
+C:\Users\marco\Downloads\TPINT_GRUPO_20_PR3\TPINT_GRUPO_20_PR3\Vistas\bin\roslyn\Microsoft.CodeAnalysis.VisualBasic.dll
+C:\Users\marco\Downloads\TPINT_GRUPO_20_PR3\TPINT_GRUPO_20_PR3\Vistas\bin\roslyn\Microsoft.CSharp.Core.targets
+C:\Users\marco\Downloads\TPINT_GRUPO_20_PR3\TPINT_GRUPO_20_PR3\Vistas\bin\roslyn\Microsoft.DiaSymReader.Native.amd64.dll
+C:\Users\marco\Downloads\TPINT_GRUPO_20_PR3\TPINT_GRUPO_20_PR3\Vistas\bin\roslyn\Microsoft.DiaSymReader.Native.x86.dll
+C:\Users\marco\Downloads\TPINT_GRUPO_20_PR3\TPINT_GRUPO_20_PR3\Vistas\bin\roslyn\Microsoft.Managed.Core.targets
+C:\Users\marco\Downloads\TPINT_GRUPO_20_PR3\TPINT_GRUPO_20_PR3\Vistas\bin\roslyn\Microsoft.VisualBasic.Core.targets
+C:\Users\marco\Downloads\TPINT_GRUPO_20_PR3\TPINT_GRUPO_20_PR3\Vistas\bin\roslyn\Microsoft.Win32.Primitives.dll
+C:\Users\marco\Downloads\TPINT_GRUPO_20_PR3\TPINT_GRUPO_20_PR3\Vistas\bin\roslyn\System.AppContext.dll
+C:\Users\marco\Downloads\TPINT_GRUPO_20_PR3\TPINT_GRUPO_20_PR3\Vistas\bin\roslyn\System.Collections.Immutable.dll
+C:\Users\marco\Downloads\TPINT_GRUPO_20_PR3\TPINT_GRUPO_20_PR3\Vistas\bin\roslyn\System.Console.dll
+C:\Users\marco\Downloads\TPINT_GRUPO_20_PR3\TPINT_GRUPO_20_PR3\Vistas\bin\roslyn\System.Diagnostics.DiagnosticSource.dll
+C:\Users\marco\Downloads\TPINT_GRUPO_20_PR3\TPINT_GRUPO_20_PR3\Vistas\bin\roslyn\System.Diagnostics.FileVersionInfo.dll
+C:\Users\marco\Downloads\TPINT_GRUPO_20_PR3\TPINT_GRUPO_20_PR3\Vistas\bin\roslyn\System.Diagnostics.StackTrace.dll
+C:\Users\marco\Downloads\TPINT_GRUPO_20_PR3\TPINT_GRUPO_20_PR3\Vistas\bin\roslyn\System.Globalization.Calendars.dll
+C:\Users\marco\Downloads\TPINT_GRUPO_20_PR3\TPINT_GRUPO_20_PR3\Vistas\bin\roslyn\System.IO.Compression.dll
+C:\Users\marco\Downloads\TPINT_GRUPO_20_PR3\TPINT_GRUPO_20_PR3\Vistas\bin\roslyn\System.IO.Compression.ZipFile.dll
+C:\Users\marco\Downloads\TPINT_GRUPO_20_PR3\TPINT_GRUPO_20_PR3\Vistas\bin\roslyn\System.IO.FileSystem.dll
+C:\Users\marco\Downloads\TPINT_GRUPO_20_PR3\TPINT_GRUPO_20_PR3\Vistas\bin\roslyn\System.IO.FileSystem.Primitives.dll
+C:\Users\marco\Downloads\TPINT_GRUPO_20_PR3\TPINT_GRUPO_20_PR3\Vistas\bin\roslyn\System.Net.Http.dll
+C:\Users\marco\Downloads\TPINT_GRUPO_20_PR3\TPINT_GRUPO_20_PR3\Vistas\bin\roslyn\System.Net.Sockets.dll
+C:\Users\marco\Downloads\TPINT_GRUPO_20_PR3\TPINT_GRUPO_20_PR3\Vistas\bin\roslyn\System.Reflection.Metadata.dll
+C:\Users\marco\Downloads\TPINT_GRUPO_20_PR3\TPINT_GRUPO_20_PR3\Vistas\bin\roslyn\System.Runtime.InteropServices.RuntimeInformation.dll
+C:\Users\marco\Downloads\TPINT_GRUPO_20_PR3\TPINT_GRUPO_20_PR3\Vistas\bin\roslyn\System.Security.Cryptography.Algorithms.dll
+C:\Users\marco\Downloads\TPINT_GRUPO_20_PR3\TPINT_GRUPO_20_PR3\Vistas\bin\roslyn\System.Security.Cryptography.Encoding.dll
+C:\Users\marco\Downloads\TPINT_GRUPO_20_PR3\TPINT_GRUPO_20_PR3\Vistas\bin\roslyn\System.Security.Cryptography.Primitives.dll
+C:\Users\marco\Downloads\TPINT_GRUPO_20_PR3\TPINT_GRUPO_20_PR3\Vistas\bin\roslyn\System.Security.Cryptography.X509Certificates.dll
+C:\Users\marco\Downloads\TPINT_GRUPO_20_PR3\TPINT_GRUPO_20_PR3\Vistas\bin\roslyn\System.Text.Encoding.CodePages.dll
+C:\Users\marco\Downloads\TPINT_GRUPO_20_PR3\TPINT_GRUPO_20_PR3\Vistas\bin\roslyn\System.Threading.Tasks.Extensions.dll
+C:\Users\marco\Downloads\TPINT_GRUPO_20_PR3\TPINT_GRUPO_20_PR3\Vistas\bin\roslyn\System.ValueTuple.dll
+C:\Users\marco\Downloads\TPINT_GRUPO_20_PR3\TPINT_GRUPO_20_PR3\Vistas\bin\roslyn\System.Xml.ReaderWriter.dll
+C:\Users\marco\Downloads\TPINT_GRUPO_20_PR3\TPINT_GRUPO_20_PR3\Vistas\bin\roslyn\System.Xml.XmlDocument.dll
+C:\Users\marco\Downloads\TPINT_GRUPO_20_PR3\TPINT_GRUPO_20_PR3\Vistas\bin\roslyn\System.Xml.XPath.dll
+C:\Users\marco\Downloads\TPINT_GRUPO_20_PR3\TPINT_GRUPO_20_PR3\Vistas\bin\roslyn\System.Xml.XPath.XDocument.dll
+C:\Users\marco\Downloads\TPINT_GRUPO_20_PR3\TPINT_GRUPO_20_PR3\Vistas\bin\roslyn\vbc.exe
+C:\Users\marco\Downloads\TPINT_GRUPO_20_PR3\TPINT_GRUPO_20_PR3\Vistas\bin\roslyn\vbc.exe.config
+C:\Users\marco\Downloads\TPINT_GRUPO_20_PR3\TPINT_GRUPO_20_PR3\Vistas\bin\roslyn\vbc.rsp
+C:\Users\marco\Downloads\TPINT_GRUPO_20_PR3\TPINT_GRUPO_20_PR3\Vistas\bin\roslyn\VBCSCompiler.exe
+C:\Users\marco\Downloads\TPINT_GRUPO_20_PR3\TPINT_GRUPO_20_PR3\Vistas\bin\roslyn\VBCSCompiler.exe.config
+C:\Users\marco\Downloads\TPINT_GRUPO_20_PR3\TPINT_GRUPO_20_PR3\Vistas\bin\Entidades.dll
+C:\Users\marco\Downloads\TPINT_GRUPO_20_PR3\TPINT_GRUPO_20_PR3\Vistas\bin\Microsoft.CodeDom.Providers.DotNetCompilerPlatform.dll
+C:\Users\marco\Downloads\TPINT_GRUPO_20_PR3\TPINT_GRUPO_20_PR3\Vistas\bin\Negocio.dll
+C:\Users\marco\Downloads\TPINT_GRUPO_20_PR3\TPINT_GRUPO_20_PR3\Vistas\bin\Entidades.pdb
+C:\Users\marco\Downloads\TPINT_GRUPO_20_PR3\TPINT_GRUPO_20_PR3\Vistas\bin\Negocio.pdb
+C:\Users\marco\Downloads\TPINT_GRUPO_20_PR3\TPINT_GRUPO_20_PR3\Vistas\bin\Microsoft.CodeDom.Providers.DotNetCompilerPlatform.xml
+C:\Users\marco\Downloads\TPINT_GRUPO_20_PR3\TPINT_GRUPO_20_PR3\Vistas\obj\Debug\Vistas.csproj.AssemblyReference.cache
+C:\Users\marco\Downloads\TPINT_GRUPO_20_PR3\TPINT_GRUPO_20_PR3\Vistas\obj\Debug\Vistas.csproj.CoreCompileInputs.cache
+C:\Users\marco\Downloads\TPINT_GRUPO_20_PR3\TPINT_GRUPO_20_PR3\Vistas\obj\Debug\Vistas.csproj.Up2Date
+C:\Users\marco\Downloads\TPINT_GRUPO_20_PR3\TPINT_GRUPO_20_PR3\Vistas\obj\Debug\Vistas.dll
+C:\Users\marco\Downloads\TPINT_GRUPO_20_PR3\TPINT_GRUPO_20_PR3\Vistas\obj\Debug\Vistas.pdb
+C:\Users\Bruno\OneDrive - frgp.utn.edu.ar\Escritorio\TPINT_GRUPO_20_PR3\TPINT_GRUPO_20_PR3\Vistas\bin\Vistas.dll.config
+C:\Users\Bruno\OneDrive - frgp.utn.edu.ar\Escritorio\TPINT_GRUPO_20_PR3\TPINT_GRUPO_20_PR3\Vistas\bin\Vistas.dll
+C:\Users\Bruno\OneDrive - frgp.utn.edu.ar\Escritorio\TPINT_GRUPO_20_PR3\TPINT_GRUPO_20_PR3\Vistas\bin\Vistas.pdb
+C:\Users\Bruno\OneDrive - frgp.utn.edu.ar\Escritorio\TPINT_GRUPO_20_PR3\TPINT_GRUPO_20_PR3\Vistas\bin\roslyn\csc.exe
+C:\Users\Bruno\OneDrive - frgp.utn.edu.ar\Escritorio\TPINT_GRUPO_20_PR3\TPINT_GRUPO_20_PR3\Vistas\bin\roslyn\csc.exe.config
+C:\Users\Bruno\OneDrive - frgp.utn.edu.ar\Escritorio\TPINT_GRUPO_20_PR3\TPINT_GRUPO_20_PR3\Vistas\bin\roslyn\csc.rsp
+C:\Users\Bruno\OneDrive - frgp.utn.edu.ar\Escritorio\TPINT_GRUPO_20_PR3\TPINT_GRUPO_20_PR3\Vistas\bin\roslyn\csi.exe
+C:\Users\Bruno\OneDrive - frgp.utn.edu.ar\Escritorio\TPINT_GRUPO_20_PR3\TPINT_GRUPO_20_PR3\Vistas\bin\roslyn\csi.exe.config
+C:\Users\Bruno\OneDrive - frgp.utn.edu.ar\Escritorio\TPINT_GRUPO_20_PR3\TPINT_GRUPO_20_PR3\Vistas\bin\roslyn\csi.rsp
+C:\Users\Bruno\OneDrive - frgp.utn.edu.ar\Escritorio\TPINT_GRUPO_20_PR3\TPINT_GRUPO_20_PR3\Vistas\bin\roslyn\Microsoft.Build.Tasks.CodeAnalysis.dll
+C:\Users\Bruno\OneDrive - frgp.utn.edu.ar\Escritorio\TPINT_GRUPO_20_PR3\TPINT_GRUPO_20_PR3\Vistas\bin\roslyn\Microsoft.CodeAnalysis.CSharp.dll
+C:\Users\Bruno\OneDrive - frgp.utn.edu.ar\Escritorio\TPINT_GRUPO_20_PR3\TPINT_GRUPO_20_PR3\Vistas\bin\roslyn\Microsoft.CodeAnalysis.CSharp.Scripting.dll
+C:\Users\Bruno\OneDrive - frgp.utn.edu.ar\Escritorio\TPINT_GRUPO_20_PR3\TPINT_GRUPO_20_PR3\Vistas\bin\roslyn\Microsoft.CodeAnalysis.dll
+C:\Users\Bruno\OneDrive - frgp.utn.edu.ar\Escritorio\TPINT_GRUPO_20_PR3\TPINT_GRUPO_20_PR3\Vistas\bin\roslyn\Microsoft.CodeAnalysis.Scripting.dll
+C:\Users\Bruno\OneDrive - frgp.utn.edu.ar\Escritorio\TPINT_GRUPO_20_PR3\TPINT_GRUPO_20_PR3\Vistas\bin\roslyn\Microsoft.CodeAnalysis.VisualBasic.dll
+C:\Users\Bruno\OneDrive - frgp.utn.edu.ar\Escritorio\TPINT_GRUPO_20_PR3\TPINT_GRUPO_20_PR3\Vistas\bin\roslyn\Microsoft.CSharp.Core.targets
+C:\Users\Bruno\OneDrive - frgp.utn.edu.ar\Escritorio\TPINT_GRUPO_20_PR3\TPINT_GRUPO_20_PR3\Vistas\bin\roslyn\Microsoft.DiaSymReader.Native.amd64.dll
+C:\Users\Bruno\OneDrive - frgp.utn.edu.ar\Escritorio\TPINT_GRUPO_20_PR3\TPINT_GRUPO_20_PR3\Vistas\bin\roslyn\Microsoft.DiaSymReader.Native.x86.dll
+C:\Users\Bruno\OneDrive - frgp.utn.edu.ar\Escritorio\TPINT_GRUPO_20_PR3\TPINT_GRUPO_20_PR3\Vistas\bin\roslyn\Microsoft.Managed.Core.targets
+C:\Users\Bruno\OneDrive - frgp.utn.edu.ar\Escritorio\TPINT_GRUPO_20_PR3\TPINT_GRUPO_20_PR3\Vistas\bin\roslyn\Microsoft.VisualBasic.Core.targets
+C:\Users\Bruno\OneDrive - frgp.utn.edu.ar\Escritorio\TPINT_GRUPO_20_PR3\TPINT_GRUPO_20_PR3\Vistas\bin\roslyn\Microsoft.Win32.Primitives.dll
+C:\Users\Bruno\OneDrive - frgp.utn.edu.ar\Escritorio\TPINT_GRUPO_20_PR3\TPINT_GRUPO_20_PR3\Vistas\bin\roslyn\System.AppContext.dll
+C:\Users\Bruno\OneDrive - frgp.utn.edu.ar\Escritorio\TPINT_GRUPO_20_PR3\TPINT_GRUPO_20_PR3\Vistas\bin\roslyn\System.Collections.Immutable.dll
+C:\Users\Bruno\OneDrive - frgp.utn.edu.ar\Escritorio\TPINT_GRUPO_20_PR3\TPINT_GRUPO_20_PR3\Vistas\bin\roslyn\System.Console.dll
+C:\Users\Bruno\OneDrive - frgp.utn.edu.ar\Escritorio\TPINT_GRUPO_20_PR3\TPINT_GRUPO_20_PR3\Vistas\bin\roslyn\System.Diagnostics.DiagnosticSource.dll
+C:\Users\Bruno\OneDrive - frgp.utn.edu.ar\Escritorio\TPINT_GRUPO_20_PR3\TPINT_GRUPO_20_PR3\Vistas\bin\roslyn\System.Diagnostics.FileVersionInfo.dll
+C:\Users\Bruno\OneDrive - frgp.utn.edu.ar\Escritorio\TPINT_GRUPO_20_PR3\TPINT_GRUPO_20_PR3\Vistas\bin\roslyn\System.Diagnostics.StackTrace.dll
+C:\Users\Bruno\OneDrive - frgp.utn.edu.ar\Escritorio\TPINT_GRUPO_20_PR3\TPINT_GRUPO_20_PR3\Vistas\bin\roslyn\System.Globalization.Calendars.dll
+C:\Users\Bruno\OneDrive - frgp.utn.edu.ar\Escritorio\TPINT_GRUPO_20_PR3\TPINT_GRUPO_20_PR3\Vistas\bin\roslyn\System.IO.Compression.dll
+C:\Users\Bruno\OneDrive - frgp.utn.edu.ar\Escritorio\TPINT_GRUPO_20_PR3\TPINT_GRUPO_20_PR3\Vistas\bin\roslyn\System.IO.Compression.ZipFile.dll
+C:\Users\Bruno\OneDrive - frgp.utn.edu.ar\Escritorio\TPINT_GRUPO_20_PR3\TPINT_GRUPO_20_PR3\Vistas\bin\roslyn\System.IO.FileSystem.dll
+C:\Users\Bruno\OneDrive - frgp.utn.edu.ar\Escritorio\TPINT_GRUPO_20_PR3\TPINT_GRUPO_20_PR3\Vistas\bin\roslyn\System.IO.FileSystem.Primitives.dll
+C:\Users\Bruno\OneDrive - frgp.utn.edu.ar\Escritorio\TPINT_GRUPO_20_PR3\TPINT_GRUPO_20_PR3\Vistas\bin\roslyn\System.Net.Http.dll
+C:\Users\Bruno\OneDrive - frgp.utn.edu.ar\Escritorio\TPINT_GRUPO_20_PR3\TPINT_GRUPO_20_PR3\Vistas\bin\roslyn\System.Net.Sockets.dll
+C:\Users\Bruno\OneDrive - frgp.utn.edu.ar\Escritorio\TPINT_GRUPO_20_PR3\TPINT_GRUPO_20_PR3\Vistas\bin\roslyn\System.Reflection.Metadata.dll
+C:\Users\Bruno\OneDrive - frgp.utn.edu.ar\Escritorio\TPINT_GRUPO_20_PR3\TPINT_GRUPO_20_PR3\Vistas\bin\roslyn\System.Runtime.InteropServices.RuntimeInformation.dll
+C:\Users\Bruno\OneDrive - frgp.utn.edu.ar\Escritorio\TPINT_GRUPO_20_PR3\TPINT_GRUPO_20_PR3\Vistas\bin\roslyn\System.Security.Cryptography.Algorithms.dll
+C:\Users\Bruno\OneDrive - frgp.utn.edu.ar\Escritorio\TPINT_GRUPO_20_PR3\TPINT_GRUPO_20_PR3\Vistas\bin\roslyn\System.Security.Cryptography.Encoding.dll
+C:\Users\Bruno\OneDrive - frgp.utn.edu.ar\Escritorio\TPINT_GRUPO_20_PR3\TPINT_GRUPO_20_PR3\Vistas\bin\roslyn\System.Security.Cryptography.Primitives.dll
+C:\Users\Bruno\OneDrive - frgp.utn.edu.ar\Escritorio\TPINT_GRUPO_20_PR3\TPINT_GRUPO_20_PR3\Vistas\bin\roslyn\System.Security.Cryptography.X509Certificates.dll
+C:\Users\Bruno\OneDrive - frgp.utn.edu.ar\Escritorio\TPINT_GRUPO_20_PR3\TPINT_GRUPO_20_PR3\Vistas\bin\roslyn\System.Text.Encoding.CodePages.dll
+C:\Users\Bruno\OneDrive - frgp.utn.edu.ar\Escritorio\TPINT_GRUPO_20_PR3\TPINT_GRUPO_20_PR3\Vistas\bin\roslyn\System.Threading.Tasks.Extensions.dll
+C:\Users\Bruno\OneDrive - frgp.utn.edu.ar\Escritorio\TPINT_GRUPO_20_PR3\TPINT_GRUPO_20_PR3\Vistas\bin\roslyn\System.ValueTuple.dll
+C:\Users\Bruno\OneDrive - frgp.utn.edu.ar\Escritorio\TPINT_GRUPO_20_PR3\TPINT_GRUPO_20_PR3\Vistas\bin\roslyn\System.Xml.ReaderWriter.dll
+C:\Users\Bruno\OneDrive - frgp.utn.edu.ar\Escritorio\TPINT_GRUPO_20_PR3\TPINT_GRUPO_20_PR3\Vistas\bin\roslyn\System.Xml.XmlDocument.dll
+C:\Users\Bruno\OneDrive - frgp.utn.edu.ar\Escritorio\TPINT_GRUPO_20_PR3\TPINT_GRUPO_20_PR3\Vistas\bin\roslyn\System.Xml.XPath.dll
+C:\Users\Bruno\OneDrive - frgp.utn.edu.ar\Escritorio\TPINT_GRUPO_20_PR3\TPINT_GRUPO_20_PR3\Vistas\bin\roslyn\System.Xml.XPath.XDocument.dll
+C:\Users\Bruno\OneDrive - frgp.utn.edu.ar\Escritorio\TPINT_GRUPO_20_PR3\TPINT_GRUPO_20_PR3\Vistas\bin\roslyn\vbc.exe
+C:\Users\Bruno\OneDrive - frgp.utn.edu.ar\Escritorio\TPINT_GRUPO_20_PR3\TPINT_GRUPO_20_PR3\Vistas\bin\roslyn\vbc.exe.config
+C:\Users\Bruno\OneDrive - frgp.utn.edu.ar\Escritorio\TPINT_GRUPO_20_PR3\TPINT_GRUPO_20_PR3\Vistas\bin\roslyn\vbc.rsp
+C:\Users\Bruno\OneDrive - frgp.utn.edu.ar\Escritorio\TPINT_GRUPO_20_PR3\TPINT_GRUPO_20_PR3\Vistas\bin\roslyn\VBCSCompiler.exe
+C:\Users\Bruno\OneDrive - frgp.utn.edu.ar\Escritorio\TPINT_GRUPO_20_PR3\TPINT_GRUPO_20_PR3\Vistas\bin\roslyn\VBCSCompiler.exe.config
+C:\Users\Bruno\OneDrive - frgp.utn.edu.ar\Escritorio\TPINT_GRUPO_20_PR3\TPINT_GRUPO_20_PR3\Vistas\bin\Entidades.dll
+C:\Users\Bruno\OneDrive - frgp.utn.edu.ar\Escritorio\TPINT_GRUPO_20_PR3\TPINT_GRUPO_20_PR3\Vistas\bin\Microsoft.CodeDom.Providers.DotNetCompilerPlatform.dll
+C:\Users\Bruno\OneDrive - frgp.utn.edu.ar\Escritorio\TPINT_GRUPO_20_PR3\TPINT_GRUPO_20_PR3\Vistas\bin\Negocio.dll
+C:\Users\Bruno\OneDrive - frgp.utn.edu.ar\Escritorio\TPINT_GRUPO_20_PR3\TPINT_GRUPO_20_PR3\Vistas\bin\Entidades.pdb
+C:\Users\Bruno\OneDrive - frgp.utn.edu.ar\Escritorio\TPINT_GRUPO_20_PR3\TPINT_GRUPO_20_PR3\Vistas\bin\Negocio.pdb
+C:\Users\Bruno\OneDrive - frgp.utn.edu.ar\Escritorio\TPINT_GRUPO_20_PR3\TPINT_GRUPO_20_PR3\Vistas\bin\Microsoft.CodeDom.Providers.DotNetCompilerPlatform.xml
+C:\Users\Bruno\OneDrive - frgp.utn.edu.ar\Escritorio\TPINT_GRUPO_20_PR3\TPINT_GRUPO_20_PR3\Vistas\obj\Debug\Vistas.csproj.AssemblyReference.cache
+C:\Users\Bruno\OneDrive - frgp.utn.edu.ar\Escritorio\TPINT_GRUPO_20_PR3\TPINT_GRUPO_20_PR3\Vistas\obj\Debug\Vistas.csproj.CoreCompileInputs.cache
+C:\Users\Bruno\OneDrive - frgp.utn.edu.ar\Escritorio\TPINT_GRUPO_20_PR3\TPINT_GRUPO_20_PR3\Vistas\obj\Debug\Vistas.csproj.Up2Date
+C:\Users\Bruno\OneDrive - frgp.utn.edu.ar\Escritorio\TPINT_GRUPO_20_PR3\TPINT_GRUPO_20_PR3\Vistas\obj\Debug\Vistas.dll
+C:\Users\Bruno\OneDrive - frgp.utn.edu.ar\Escritorio\TPINT_GRUPO_20_PR3\TPINT_GRUPO_20_PR3\Vistas\obj\Debug\Vistas.pdb
+J:\UTN .i\TP\TPINT_GRUPO_20_PR3\Vistas\bin\Vistas.dll.config
+J:\UTN .i\TP\TPINT_GRUPO_20_PR3\Vistas\bin\Vistas.dll
+J:\UTN .i\TP\TPINT_GRUPO_20_PR3\Vistas\bin\Vistas.pdb
+J:\UTN .i\TP\TPINT_GRUPO_20_PR3\Vistas\bin\roslyn\csc.exe
+J:\UTN .i\TP\TPINT_GRUPO_20_PR3\Vistas\bin\roslyn\csc.exe.config
+J:\UTN .i\TP\TPINT_GRUPO_20_PR3\Vistas\bin\roslyn\csc.rsp
+J:\UTN .i\TP\TPINT_GRUPO_20_PR3\Vistas\bin\roslyn\csi.exe
+J:\UTN .i\TP\TPINT_GRUPO_20_PR3\Vistas\bin\roslyn\csi.exe.config
+J:\UTN .i\TP\TPINT_GRUPO_20_PR3\Vistas\bin\roslyn\csi.rsp
+J:\UTN .i\TP\TPINT_GRUPO_20_PR3\Vistas\bin\roslyn\Microsoft.Build.Tasks.CodeAnalysis.dll
+J:\UTN .i\TP\TPINT_GRUPO_20_PR3\Vistas\bin\roslyn\Microsoft.CodeAnalysis.CSharp.dll
+J:\UTN .i\TP\TPINT_GRUPO_20_PR3\Vistas\bin\roslyn\Microsoft.CodeAnalysis.CSharp.Scripting.dll
+J:\UTN .i\TP\TPINT_GRUPO_20_PR3\Vistas\bin\roslyn\Microsoft.CodeAnalysis.dll
+J:\UTN .i\TP\TPINT_GRUPO_20_PR3\Vistas\bin\roslyn\Microsoft.CodeAnalysis.Scripting.dll
+J:\UTN .i\TP\TPINT_GRUPO_20_PR3\Vistas\bin\roslyn\Microsoft.CodeAnalysis.VisualBasic.dll
+J:\UTN .i\TP\TPINT_GRUPO_20_PR3\Vistas\bin\roslyn\Microsoft.CSharp.Core.targets
+J:\UTN .i\TP\TPINT_GRUPO_20_PR3\Vistas\bin\roslyn\Microsoft.DiaSymReader.Native.amd64.dll
+J:\UTN .i\TP\TPINT_GRUPO_20_PR3\Vistas\bin\roslyn\Microsoft.DiaSymReader.Native.x86.dll
+J:\UTN .i\TP\TPINT_GRUPO_20_PR3\Vistas\bin\roslyn\Microsoft.Managed.Core.targets
+J:\UTN .i\TP\TPINT_GRUPO_20_PR3\Vistas\bin\roslyn\Microsoft.VisualBasic.Core.targets
+J:\UTN .i\TP\TPINT_GRUPO_20_PR3\Vistas\bin\roslyn\Microsoft.Win32.Primitives.dll
+J:\UTN .i\TP\TPINT_GRUPO_20_PR3\Vistas\bin\roslyn\System.AppContext.dll
+J:\UTN .i\TP\TPINT_GRUPO_20_PR3\Vistas\bin\roslyn\System.Collections.Immutable.dll
+J:\UTN .i\TP\TPINT_GRUPO_20_PR3\Vistas\bin\roslyn\System.Console.dll
+J:\UTN .i\TP\TPINT_GRUPO_20_PR3\Vistas\bin\roslyn\System.Diagnostics.DiagnosticSource.dll
+J:\UTN .i\TP\TPINT_GRUPO_20_PR3\Vistas\bin\roslyn\System.Diagnostics.FileVersionInfo.dll
+J:\UTN .i\TP\TPINT_GRUPO_20_PR3\Vistas\bin\roslyn\System.Diagnostics.StackTrace.dll
+J:\UTN .i\TP\TPINT_GRUPO_20_PR3\Vistas\bin\roslyn\System.Globalization.Calendars.dll
+J:\UTN .i\TP\TPINT_GRUPO_20_PR3\Vistas\bin\roslyn\System.IO.Compression.dll
+J:\UTN .i\TP\TPINT_GRUPO_20_PR3\Vistas\bin\roslyn\System.IO.Compression.ZipFile.dll
+J:\UTN .i\TP\TPINT_GRUPO_20_PR3\Vistas\bin\roslyn\System.IO.FileSystem.dll
+J:\UTN .i\TP\TPINT_GRUPO_20_PR3\Vistas\bin\roslyn\System.IO.FileSystem.Primitives.dll
+J:\UTN .i\TP\TPINT_GRUPO_20_PR3\Vistas\bin\roslyn\System.Net.Http.dll
+J:\UTN .i\TP\TPINT_GRUPO_20_PR3\Vistas\bin\roslyn\System.Net.Sockets.dll
+J:\UTN .i\TP\TPINT_GRUPO_20_PR3\Vistas\bin\roslyn\System.Reflection.Metadata.dll
+J:\UTN .i\TP\TPINT_GRUPO_20_PR3\Vistas\bin\roslyn\System.Runtime.InteropServices.RuntimeInformation.dll
+J:\UTN .i\TP\TPINT_GRUPO_20_PR3\Vistas\bin\roslyn\System.Security.Cryptography.Algorithms.dll
+J:\UTN .i\TP\TPINT_GRUPO_20_PR3\Vistas\bin\roslyn\System.Security.Cryptography.Encoding.dll
+J:\UTN .i\TP\TPINT_GRUPO_20_PR3\Vistas\bin\roslyn\System.Security.Cryptography.Primitives.dll
+J:\UTN .i\TP\TPINT_GRUPO_20_PR3\Vistas\bin\roslyn\System.Security.Cryptography.X509Certificates.dll
+J:\UTN .i\TP\TPINT_GRUPO_20_PR3\Vistas\bin\roslyn\System.Text.Encoding.CodePages.dll
+J:\UTN .i\TP\TPINT_GRUPO_20_PR3\Vistas\bin\roslyn\System.Threading.Tasks.Extensions.dll
+J:\UTN .i\TP\TPINT_GRUPO_20_PR3\Vistas\bin\roslyn\System.ValueTuple.dll
+J:\UTN .i\TP\TPINT_GRUPO_20_PR3\Vistas\bin\roslyn\System.Xml.ReaderWriter.dll
+J:\UTN .i\TP\TPINT_GRUPO_20_PR3\Vistas\bin\roslyn\System.Xml.XmlDocument.dll
+J:\UTN .i\TP\TPINT_GRUPO_20_PR3\Vistas\bin\roslyn\System.Xml.XPath.dll
+J:\UTN .i\TP\TPINT_GRUPO_20_PR3\Vistas\bin\roslyn\System.Xml.XPath.XDocument.dll
+J:\UTN .i\TP\TPINT_GRUPO_20_PR3\Vistas\bin\roslyn\vbc.exe
+J:\UTN .i\TP\TPINT_GRUPO_20_PR3\Vistas\bin\roslyn\vbc.exe.config
+J:\UTN .i\TP\TPINT_GRUPO_20_PR3\Vistas\bin\roslyn\vbc.rsp
+J:\UTN .i\TP\TPINT_GRUPO_20_PR3\Vistas\bin\roslyn\VBCSCompiler.exe
+J:\UTN .i\TP\TPINT_GRUPO_20_PR3\Vistas\bin\roslyn\VBCSCompiler.exe.config
+J:\UTN .i\TP\TPINT_GRUPO_20_PR3\Vistas\bin\Entidades.dll
+J:\UTN .i\TP\TPINT_GRUPO_20_PR3\Vistas\bin\Microsoft.CodeDom.Providers.DotNetCompilerPlatform.dll
+J:\UTN .i\TP\TPINT_GRUPO_20_PR3\Vistas\bin\Negocio.dll
+J:\UTN .i\TP\TPINT_GRUPO_20_PR3\Vistas\bin\Entidades.pdb
+J:\UTN .i\TP\TPINT_GRUPO_20_PR3\Vistas\bin\Negocio.pdb
+J:\UTN .i\TP\TPINT_GRUPO_20_PR3\Vistas\bin\Microsoft.CodeDom.Providers.DotNetCompilerPlatform.xml
+J:\UTN .i\TP\TPINT_GRUPO_20_PR3\Vistas\obj\Debug\Vistas.csproj.AssemblyReference.cache
+J:\UTN .i\TP\TPINT_GRUPO_20_PR3\Vistas\obj\Debug\Vistas.csproj.CoreCompileInputs.cache
+J:\UTN .i\TP\TPINT_GRUPO_20_PR3\Vistas\obj\Debug\Vistas.csproj.Up2Date
+J:\UTN .i\TP\TPINT_GRUPO_20_PR3\Vistas\obj\Debug\Vistas.dll
+J:\UTN .i\TP\TPINT_GRUPO_20_PR3\Vistas\obj\Debug\Vistas.pdb
+D:\Usuario\Downloads\TPINT_GRUPO_20_PR3_V4\TPINT_GRUPO_20_PR3_V4\Vistas\bin\Vistas.dll.config
+D:\Usuario\Downloads\TPINT_GRUPO_20_PR3_V4\TPINT_GRUPO_20_PR3_V4\Vistas\bin\Vistas.dll
+D:\Usuario\Downloads\TPINT_GRUPO_20_PR3_V4\TPINT_GRUPO_20_PR3_V4\Vistas\bin\Vistas.pdb
+D:\Usuario\Downloads\TPINT_GRUPO_20_PR3_V4\TPINT_GRUPO_20_PR3_V4\Vistas\bin\roslyn\csc.exe
+D:\Usuario\Downloads\TPINT_GRUPO_20_PR3_V4\TPINT_GRUPO_20_PR3_V4\Vistas\bin\roslyn\csc.exe.config
+D:\Usuario\Downloads\TPINT_GRUPO_20_PR3_V4\TPINT_GRUPO_20_PR3_V4\Vistas\bin\roslyn\csc.rsp
+D:\Usuario\Downloads\TPINT_GRUPO_20_PR3_V4\TPINT_GRUPO_20_PR3_V4\Vistas\bin\roslyn\csi.exe
+D:\Usuario\Downloads\TPINT_GRUPO_20_PR3_V4\TPINT_GRUPO_20_PR3_V4\Vistas\bin\roslyn\csi.exe.config
+D:\Usuario\Downloads\TPINT_GRUPO_20_PR3_V4\TPINT_GRUPO_20_PR3_V4\Vistas\bin\roslyn\csi.rsp
+D:\Usuario\Downloads\TPINT_GRUPO_20_PR3_V4\TPINT_GRUPO_20_PR3_V4\Vistas\bin\roslyn\Microsoft.Build.Tasks.CodeAnalysis.dll
+D:\Usuario\Downloads\TPINT_GRUPO_20_PR3_V4\TPINT_GRUPO_20_PR3_V4\Vistas\bin\roslyn\Microsoft.CodeAnalysis.CSharp.dll
+D:\Usuario\Downloads\TPINT_GRUPO_20_PR3_V4\TPINT_GRUPO_20_PR3_V4\Vistas\bin\roslyn\Microsoft.CodeAnalysis.CSharp.Scripting.dll
+D:\Usuario\Downloads\TPINT_GRUPO_20_PR3_V4\TPINT_GRUPO_20_PR3_V4\Vistas\bin\roslyn\Microsoft.CodeAnalysis.dll
+D:\Usuario\Downloads\TPINT_GRUPO_20_PR3_V4\TPINT_GRUPO_20_PR3_V4\Vistas\bin\roslyn\Microsoft.CodeAnalysis.Scripting.dll
+D:\Usuario\Downloads\TPINT_GRUPO_20_PR3_V4\TPINT_GRUPO_20_PR3_V4\Vistas\bin\roslyn\Microsoft.CodeAnalysis.VisualBasic.dll
+D:\Usuario\Downloads\TPINT_GRUPO_20_PR3_V4\TPINT_GRUPO_20_PR3_V4\Vistas\bin\roslyn\Microsoft.CSharp.Core.targets
+D:\Usuario\Downloads\TPINT_GRUPO_20_PR3_V4\TPINT_GRUPO_20_PR3_V4\Vistas\bin\roslyn\Microsoft.DiaSymReader.Native.amd64.dll
+D:\Usuario\Downloads\TPINT_GRUPO_20_PR3_V4\TPINT_GRUPO_20_PR3_V4\Vistas\bin\roslyn\Microsoft.DiaSymReader.Native.x86.dll
+D:\Usuario\Downloads\TPINT_GRUPO_20_PR3_V4\TPINT_GRUPO_20_PR3_V4\Vistas\bin\roslyn\Microsoft.Managed.Core.targets
+D:\Usuario\Downloads\TPINT_GRUPO_20_PR3_V4\TPINT_GRUPO_20_PR3_V4\Vistas\bin\roslyn\Microsoft.VisualBasic.Core.targets
+D:\Usuario\Downloads\TPINT_GRUPO_20_PR3_V4\TPINT_GRUPO_20_PR3_V4\Vistas\bin\roslyn\Microsoft.Win32.Primitives.dll
+D:\Usuario\Downloads\TPINT_GRUPO_20_PR3_V4\TPINT_GRUPO_20_PR3_V4\Vistas\bin\roslyn\System.AppContext.dll
+D:\Usuario\Downloads\TPINT_GRUPO_20_PR3_V4\TPINT_GRUPO_20_PR3_V4\Vistas\bin\roslyn\System.Collections.Immutable.dll
+D:\Usuario\Downloads\TPINT_GRUPO_20_PR3_V4\TPINT_GRUPO_20_PR3_V4\Vistas\bin\roslyn\System.Console.dll
+D:\Usuario\Downloads\TPINT_GRUPO_20_PR3_V4\TPINT_GRUPO_20_PR3_V4\Vistas\bin\roslyn\System.Diagnostics.DiagnosticSource.dll
+D:\Usuario\Downloads\TPINT_GRUPO_20_PR3_V4\TPINT_GRUPO_20_PR3_V4\Vistas\bin\roslyn\System.Diagnostics.FileVersionInfo.dll
+D:\Usuario\Downloads\TPINT_GRUPO_20_PR3_V4\TPINT_GRUPO_20_PR3_V4\Vistas\bin\roslyn\System.Diagnostics.StackTrace.dll
+D:\Usuario\Downloads\TPINT_GRUPO_20_PR3_V4\TPINT_GRUPO_20_PR3_V4\Vistas\bin\roslyn\System.Globalization.Calendars.dll
+D:\Usuario\Downloads\TPINT_GRUPO_20_PR3_V4\TPINT_GRUPO_20_PR3_V4\Vistas\bin\roslyn\System.IO.Compression.dll
+D:\Usuario\Downloads\TPINT_GRUPO_20_PR3_V4\TPINT_GRUPO_20_PR3_V4\Vistas\bin\roslyn\System.IO.Compression.ZipFile.dll
+D:\Usuario\Downloads\TPINT_GRUPO_20_PR3_V4\TPINT_GRUPO_20_PR3_V4\Vistas\bin\roslyn\System.IO.FileSystem.dll
+D:\Usuario\Downloads\TPINT_GRUPO_20_PR3_V4\TPINT_GRUPO_20_PR3_V4\Vistas\bin\roslyn\System.IO.FileSystem.Primitives.dll
+D:\Usuario\Downloads\TPINT_GRUPO_20_PR3_V4\TPINT_GRUPO_20_PR3_V4\Vistas\bin\roslyn\System.Net.Http.dll
+D:\Usuario\Downloads\TPINT_GRUPO_20_PR3_V4\TPINT_GRUPO_20_PR3_V4\Vistas\bin\roslyn\System.Net.Sockets.dll
+D:\Usuario\Downloads\TPINT_GRUPO_20_PR3_V4\TPINT_GRUPO_20_PR3_V4\Vistas\bin\roslyn\System.Reflection.Metadata.dll
+D:\Usuario\Downloads\TPINT_GRUPO_20_PR3_V4\TPINT_GRUPO_20_PR3_V4\Vistas\bin\roslyn\System.Runtime.InteropServices.RuntimeInformation.dll
+D:\Usuario\Downloads\TPINT_GRUPO_20_PR3_V4\TPINT_GRUPO_20_PR3_V4\Vistas\bin\roslyn\System.Security.Cryptography.Algorithms.dll
+D:\Usuario\Downloads\TPINT_GRUPO_20_PR3_V4\TPINT_GRUPO_20_PR3_V4\Vistas\bin\roslyn\System.Security.Cryptography.Encoding.dll
+D:\Usuario\Downloads\TPINT_GRUPO_20_PR3_V4\TPINT_GRUPO_20_PR3_V4\Vistas\bin\roslyn\System.Security.Cryptography.Primitives.dll
+D:\Usuario\Downloads\TPINT_GRUPO_20_PR3_V4\TPINT_GRUPO_20_PR3_V4\Vistas\bin\roslyn\System.Security.Cryptography.X509Certificates.dll
+D:\Usuario\Downloads\TPINT_GRUPO_20_PR3_V4\TPINT_GRUPO_20_PR3_V4\Vistas\bin\roslyn\System.Text.Encoding.CodePages.dll
+D:\Usuario\Downloads\TPINT_GRUPO_20_PR3_V4\TPINT_GRUPO_20_PR3_V4\Vistas\bin\roslyn\System.Threading.Tasks.Extensions.dll
+D:\Usuario\Downloads\TPINT_GRUPO_20_PR3_V4\TPINT_GRUPO_20_PR3_V4\Vistas\bin\roslyn\System.ValueTuple.dll
+D:\Usuario\Downloads\TPINT_GRUPO_20_PR3_V4\TPINT_GRUPO_20_PR3_V4\Vistas\bin\roslyn\System.Xml.ReaderWriter.dll
+D:\Usuario\Downloads\TPINT_GRUPO_20_PR3_V4\TPINT_GRUPO_20_PR3_V4\Vistas\bin\roslyn\System.Xml.XmlDocument.dll
+D:\Usuario\Downloads\TPINT_GRUPO_20_PR3_V4\TPINT_GRUPO_20_PR3_V4\Vistas\bin\roslyn\System.Xml.XPath.dll
+D:\Usuario\Downloads\TPINT_GRUPO_20_PR3_V4\TPINT_GRUPO_20_PR3_V4\Vistas\bin\roslyn\System.Xml.XPath.XDocument.dll
+D:\Usuario\Downloads\TPINT_GRUPO_20_PR3_V4\TPINT_GRUPO_20_PR3_V4\Vistas\bin\roslyn\vbc.exe
+D:\Usuario\Downloads\TPINT_GRUPO_20_PR3_V4\TPINT_GRUPO_20_PR3_V4\Vistas\bin\roslyn\vbc.exe.config
+D:\Usuario\Downloads\TPINT_GRUPO_20_PR3_V4\TPINT_GRUPO_20_PR3_V4\Vistas\bin\roslyn\vbc.rsp
+D:\Usuario\Downloads\TPINT_GRUPO_20_PR3_V4\TPINT_GRUPO_20_PR3_V4\Vistas\bin\roslyn\VBCSCompiler.exe
+D:\Usuario\Downloads\TPINT_GRUPO_20_PR3_V4\TPINT_GRUPO_20_PR3_V4\Vistas\bin\roslyn\VBCSCompiler.exe.config
+D:\Usuario\Downloads\TPINT_GRUPO_20_PR3_V4\TPINT_GRUPO_20_PR3_V4\Vistas\bin\Entidades.dll
+D:\Usuario\Downloads\TPINT_GRUPO_20_PR3_V4\TPINT_GRUPO_20_PR3_V4\Vistas\bin\Microsoft.CodeDom.Providers.DotNetCompilerPlatform.dll
+D:\Usuario\Downloads\TPINT_GRUPO_20_PR3_V4\TPINT_GRUPO_20_PR3_V4\Vistas\bin\Negocio.dll
+D:\Usuario\Downloads\TPINT_GRUPO_20_PR3_V4\TPINT_GRUPO_20_PR3_V4\Vistas\bin\Entidades.pdb
+D:\Usuario\Downloads\TPINT_GRUPO_20_PR3_V4\TPINT_GRUPO_20_PR3_V4\Vistas\bin\Negocio.pdb
+D:\Usuario\Downloads\TPINT_GRUPO_20_PR3_V4\TPINT_GRUPO_20_PR3_V4\Vistas\bin\Microsoft.CodeDom.Providers.DotNetCompilerPlatform.xml
+D:\Usuario\Downloads\TPINT_GRUPO_20_PR3_V4\TPINT_GRUPO_20_PR3_V4\Vistas\obj\Debug\Vistas.csproj.AssemblyReference.cache
+D:\Usuario\Downloads\TPINT_GRUPO_20_PR3_V4\TPINT_GRUPO_20_PR3_V4\Vistas\obj\Debug\Vistas.csproj.CoreCompileInputs.cache
+D:\Usuario\Downloads\TPINT_GRUPO_20_PR3_V4\TPINT_GRUPO_20_PR3_V4\Vistas\obj\Debug\Vistas.csproj.Up2Date
+D:\Usuario\Downloads\TPINT_GRUPO_20_PR3_V4\TPINT_GRUPO_20_PR3_V4\Vistas\obj\Debug\Vistas.dll
+D:\Usuario\Downloads\TPINT_GRUPO_20_PR3_V4\TPINT_GRUPO_20_PR3_V4\Vistas\obj\Debug\Vistas.pdb
+D:\Usuario\Downloads\TPINT_GRUPO_20_PR3_V4\TPINT_GRUPO_20_PR3_V4\Vistas\bin\Datos.dll
+D:\Usuario\Downloads\TPINT_GRUPO_20_PR3_V4\TPINT_GRUPO_20_PR3_V4\Vistas\bin\Datos.pdb
+C:\Users\rmbar\Desktop\TPINT_GRUPO_20_PR3_V6\TPINT_GRUPO_20_PR3_V6\Vistas\bin\Vistas.dll.config
+C:\Users\rmbar\Desktop\TPINT_GRUPO_20_PR3_V6\TPINT_GRUPO_20_PR3_V6\Vistas\bin\Vistas.dll
+C:\Users\rmbar\Desktop\TPINT_GRUPO_20_PR3_V6\TPINT_GRUPO_20_PR3_V6\Vistas\bin\Vistas.pdb
+C:\Users\rmbar\Desktop\TPINT_GRUPO_20_PR3_V6\TPINT_GRUPO_20_PR3_V6\Vistas\bin\roslyn\csc.exe
+C:\Users\rmbar\Desktop\TPINT_GRUPO_20_PR3_V6\TPINT_GRUPO_20_PR3_V6\Vistas\bin\roslyn\csc.exe.config
+C:\Users\rmbar\Desktop\TPINT_GRUPO_20_PR3_V6\TPINT_GRUPO_20_PR3_V6\Vistas\bin\roslyn\csc.rsp
+C:\Users\rmbar\Desktop\TPINT_GRUPO_20_PR3_V6\TPINT_GRUPO_20_PR3_V6\Vistas\bin\roslyn\csi.exe
+C:\Users\rmbar\Desktop\TPINT_GRUPO_20_PR3_V6\TPINT_GRUPO_20_PR3_V6\Vistas\bin\roslyn\csi.exe.config
+C:\Users\rmbar\Desktop\TPINT_GRUPO_20_PR3_V6\TPINT_GRUPO_20_PR3_V6\Vistas\bin\roslyn\csi.rsp
+C:\Users\rmbar\Desktop\TPINT_GRUPO_20_PR3_V6\TPINT_GRUPO_20_PR3_V6\Vistas\bin\roslyn\Microsoft.Build.Tasks.CodeAnalysis.dll
+C:\Users\rmbar\Desktop\TPINT_GRUPO_20_PR3_V6\TPINT_GRUPO_20_PR3_V6\Vistas\bin\roslyn\Microsoft.CodeAnalysis.CSharp.dll
+C:\Users\rmbar\Desktop\TPINT_GRUPO_20_PR3_V6\TPINT_GRUPO_20_PR3_V6\Vistas\bin\roslyn\Microsoft.CodeAnalysis.CSharp.Scripting.dll
+C:\Users\rmbar\Desktop\TPINT_GRUPO_20_PR3_V6\TPINT_GRUPO_20_PR3_V6\Vistas\bin\roslyn\Microsoft.CodeAnalysis.dll
+C:\Users\rmbar\Desktop\TPINT_GRUPO_20_PR3_V6\TPINT_GRUPO_20_PR3_V6\Vistas\bin\roslyn\Microsoft.CodeAnalysis.Scripting.dll
+C:\Users\rmbar\Desktop\TPINT_GRUPO_20_PR3_V6\TPINT_GRUPO_20_PR3_V6\Vistas\bin\roslyn\Microsoft.CodeAnalysis.VisualBasic.dll
+C:\Users\rmbar\Desktop\TPINT_GRUPO_20_PR3_V6\TPINT_GRUPO_20_PR3_V6\Vistas\bin\roslyn\Microsoft.CSharp.Core.targets
+C:\Users\rmbar\Desktop\TPINT_GRUPO_20_PR3_V6\TPINT_GRUPO_20_PR3_V6\Vistas\bin\roslyn\Microsoft.DiaSymReader.Native.amd64.dll
+C:\Users\rmbar\Desktop\TPINT_GRUPO_20_PR3_V6\TPINT_GRUPO_20_PR3_V6\Vistas\bin\roslyn\Microsoft.DiaSymReader.Native.x86.dll
+C:\Users\rmbar\Desktop\TPINT_GRUPO_20_PR3_V6\TPINT_GRUPO_20_PR3_V6\Vistas\bin\roslyn\Microsoft.Managed.Core.targets
+C:\Users\rmbar\Desktop\TPINT_GRUPO_20_PR3_V6\TPINT_GRUPO_20_PR3_V6\Vistas\bin\roslyn\Microsoft.VisualBasic.Core.targets
+C:\Users\rmbar\Desktop\TPINT_GRUPO_20_PR3_V6\TPINT_GRUPO_20_PR3_V6\Vistas\bin\roslyn\Microsoft.Win32.Primitives.dll
+C:\Users\rmbar\Desktop\TPINT_GRUPO_20_PR3_V6\TPINT_GRUPO_20_PR3_V6\Vistas\bin\roslyn\System.AppContext.dll
+C:\Users\rmbar\Desktop\TPINT_GRUPO_20_PR3_V6\TPINT_GRUPO_20_PR3_V6\Vistas\bin\roslyn\System.Collections.Immutable.dll
+C:\Users\rmbar\Desktop\TPINT_GRUPO_20_PR3_V6\TPINT_GRUPO_20_PR3_V6\Vistas\bin\roslyn\System.Console.dll
+C:\Users\rmbar\Desktop\TPINT_GRUPO_20_PR3_V6\TPINT_GRUPO_20_PR3_V6\Vistas\bin\roslyn\System.Diagnostics.DiagnosticSource.dll
+C:\Users\rmbar\Desktop\TPINT_GRUPO_20_PR3_V6\TPINT_GRUPO_20_PR3_V6\Vistas\bin\roslyn\System.Diagnostics.FileVersionInfo.dll
+C:\Users\rmbar\Desktop\TPINT_GRUPO_20_PR3_V6\TPINT_GRUPO_20_PR3_V6\Vistas\bin\roslyn\System.Diagnostics.StackTrace.dll
+C:\Users\rmbar\Desktop\TPINT_GRUPO_20_PR3_V6\TPINT_GRUPO_20_PR3_V6\Vistas\bin\roslyn\System.Globalization.Calendars.dll
+C:\Users\rmbar\Desktop\TPINT_GRUPO_20_PR3_V6\TPINT_GRUPO_20_PR3_V6\Vistas\bin\roslyn\System.IO.Compression.dll
+C:\Users\rmbar\Desktop\TPINT_GRUPO_20_PR3_V6\TPINT_GRUPO_20_PR3_V6\Vistas\bin\roslyn\System.IO.Compression.ZipFile.dll
+C:\Users\rmbar\Desktop\TPINT_GRUPO_20_PR3_V6\TPINT_GRUPO_20_PR3_V6\Vistas\bin\roslyn\System.IO.FileSystem.dll
+C:\Users\rmbar\Desktop\TPINT_GRUPO_20_PR3_V6\TPINT_GRUPO_20_PR3_V6\Vistas\bin\roslyn\System.IO.FileSystem.Primitives.dll
+C:\Users\rmbar\Desktop\TPINT_GRUPO_20_PR3_V6\TPINT_GRUPO_20_PR3_V6\Vistas\bin\roslyn\System.Net.Http.dll
+C:\Users\rmbar\Desktop\TPINT_GRUPO_20_PR3_V6\TPINT_GRUPO_20_PR3_V6\Vistas\bin\roslyn\System.Net.Sockets.dll
+C:\Users\rmbar\Desktop\TPINT_GRUPO_20_PR3_V6\TPINT_GRUPO_20_PR3_V6\Vistas\bin\roslyn\System.Reflection.Metadata.dll
+C:\Users\rmbar\Desktop\TPINT_GRUPO_20_PR3_V6\TPINT_GRUPO_20_PR3_V6\Vistas\bin\roslyn\System.Runtime.InteropServices.RuntimeInformation.dll
+C:\Users\rmbar\Desktop\TPINT_GRUPO_20_PR3_V6\TPINT_GRUPO_20_PR3_V6\Vistas\bin\roslyn\System.Security.Cryptography.Algorithms.dll
+C:\Users\rmbar\Desktop\TPINT_GRUPO_20_PR3_V6\TPINT_GRUPO_20_PR3_V6\Vistas\bin\roslyn\System.Security.Cryptography.Encoding.dll
+C:\Users\rmbar\Desktop\TPINT_GRUPO_20_PR3_V6\TPINT_GRUPO_20_PR3_V6\Vistas\bin\roslyn\System.Security.Cryptography.Primitives.dll
+C:\Users\rmbar\Desktop\TPINT_GRUPO_20_PR3_V6\TPINT_GRUPO_20_PR3_V6\Vistas\bin\roslyn\System.Security.Cryptography.X509Certificates.dll
+C:\Users\rmbar\Desktop\TPINT_GRUPO_20_PR3_V6\TPINT_GRUPO_20_PR3_V6\Vistas\bin\roslyn\System.Text.Encoding.CodePages.dll
+C:\Users\rmbar\Desktop\TPINT_GRUPO_20_PR3_V6\TPINT_GRUPO_20_PR3_V6\Vistas\bin\roslyn\System.Threading.Tasks.Extensions.dll
+C:\Users\rmbar\Desktop\TPINT_GRUPO_20_PR3_V6\TPINT_GRUPO_20_PR3_V6\Vistas\bin\roslyn\System.ValueTuple.dll
+C:\Users\rmbar\Desktop\TPINT_GRUPO_20_PR3_V6\TPINT_GRUPO_20_PR3_V6\Vistas\bin\roslyn\System.Xml.ReaderWriter.dll
+C:\Users\rmbar\Desktop\TPINT_GRUPO_20_PR3_V6\TPINT_GRUPO_20_PR3_V6\Vistas\bin\roslyn\System.Xml.XmlDocument.dll
+C:\Users\rmbar\Desktop\TPINT_GRUPO_20_PR3_V6\TPINT_GRUPO_20_PR3_V6\Vistas\bin\roslyn\System.Xml.XPath.dll
+C:\Users\rmbar\Desktop\TPINT_GRUPO_20_PR3_V6\TPINT_GRUPO_20_PR3_V6\Vistas\bin\roslyn\System.Xml.XPath.XDocument.dll
+C:\Users\rmbar\Desktop\TPINT_GRUPO_20_PR3_V6\TPINT_GRUPO_20_PR3_V6\Vistas\bin\roslyn\vbc.exe
+C:\Users\rmbar\Desktop\TPINT_GRUPO_20_PR3_V6\TPINT_GRUPO_20_PR3_V6\Vistas\bin\roslyn\vbc.exe.config
+C:\Users\rmbar\Desktop\TPINT_GRUPO_20_PR3_V6\TPINT_GRUPO_20_PR3_V6\Vistas\bin\roslyn\vbc.rsp
+C:\Users\rmbar\Desktop\TPINT_GRUPO_20_PR3_V6\TPINT_GRUPO_20_PR3_V6\Vistas\bin\roslyn\VBCSCompiler.exe
+C:\Users\rmbar\Desktop\TPINT_GRUPO_20_PR3_V6\TPINT_GRUPO_20_PR3_V6\Vistas\bin\roslyn\VBCSCompiler.exe.config
+C:\Users\rmbar\Desktop\TPINT_GRUPO_20_PR3_V6\TPINT_GRUPO_20_PR3_V6\Vistas\bin\Entidades.dll
+C:\Users\rmbar\Desktop\TPINT_GRUPO_20_PR3_V6\TPINT_GRUPO_20_PR3_V6\Vistas\bin\Microsoft.CodeDom.Providers.DotNetCompilerPlatform.dll
+C:\Users\rmbar\Desktop\TPINT_GRUPO_20_PR3_V6\TPINT_GRUPO_20_PR3_V6\Vistas\bin\Negocio.dll
+C:\Users\rmbar\Desktop\TPINT_GRUPO_20_PR3_V6\TPINT_GRUPO_20_PR3_V6\Vistas\bin\Datos.dll
+C:\Users\rmbar\Desktop\TPINT_GRUPO_20_PR3_V6\TPINT_GRUPO_20_PR3_V6\Vistas\bin\Entidades.pdb
+C:\Users\rmbar\Desktop\TPINT_GRUPO_20_PR3_V6\TPINT_GRUPO_20_PR3_V6\Vistas\bin\Negocio.pdb
+C:\Users\rmbar\Desktop\TPINT_GRUPO_20_PR3_V6\TPINT_GRUPO_20_PR3_V6\Vistas\bin\Microsoft.CodeDom.Providers.DotNetCompilerPlatform.xml
+C:\Users\rmbar\Desktop\TPINT_GRUPO_20_PR3_V6\TPINT_GRUPO_20_PR3_V6\Vistas\bin\Datos.pdb
+C:\Users\rmbar\Desktop\TPINT_GRUPO_20_PR3_V6\TPINT_GRUPO_20_PR3_V6\Vistas\obj\Debug\Vistas.csproj.AssemblyReference.cache
+C:\Users\rmbar\Desktop\TPINT_GRUPO_20_PR3_V6\TPINT_GRUPO_20_PR3_V6\Vistas\obj\Debug\Vistas.csproj.CoreCompileInputs.cache
+C:\Users\rmbar\Desktop\TPINT_GRUPO_20_PR3_V6\TPINT_GRUPO_20_PR3_V6\Vistas\obj\Debug\Vistas.csproj.Up2Date
+C:\Users\rmbar\Desktop\TPINT_GRUPO_20_PR3_V6\TPINT_GRUPO_20_PR3_V6\Vistas\obj\Debug\Vistas.dll
+C:\Users\rmbar\Desktop\TPINT_GRUPO_20_PR3_V6\TPINT_GRUPO_20_PR3_V6\Vistas\obj\Debug\Vistas.pdb
+C:\Users\lauta\Downloads\TPINT_GRUPO_20_PR3_V6\Vistas\bin\Vistas.dll.config
+C:\Users\lauta\Downloads\TPINT_GRUPO_20_PR3_V6\Vistas\bin\Vistas.dll
+C:\Users\lauta\Downloads\TPINT_GRUPO_20_PR3_V6\Vistas\bin\Vistas.pdb
+C:\Users\lauta\Downloads\TPINT_GRUPO_20_PR3_V6\Vistas\bin\roslyn\csc.exe
+C:\Users\lauta\Downloads\TPINT_GRUPO_20_PR3_V6\Vistas\bin\roslyn\csc.exe.config
+C:\Users\lauta\Downloads\TPINT_GRUPO_20_PR3_V6\Vistas\bin\roslyn\csc.rsp
+C:\Users\lauta\Downloads\TPINT_GRUPO_20_PR3_V6\Vistas\bin\roslyn\csi.exe
+C:\Users\lauta\Downloads\TPINT_GRUPO_20_PR3_V6\Vistas\bin\roslyn\csi.exe.config
+C:\Users\lauta\Downloads\TPINT_GRUPO_20_PR3_V6\Vistas\bin\roslyn\csi.rsp
+C:\Users\lauta\Downloads\TPINT_GRUPO_20_PR3_V6\Vistas\bin\roslyn\Microsoft.Build.Tasks.CodeAnalysis.dll
+C:\Users\lauta\Downloads\TPINT_GRUPO_20_PR3_V6\Vistas\bin\roslyn\Microsoft.CodeAnalysis.CSharp.dll
+C:\Users\lauta\Downloads\TPINT_GRUPO_20_PR3_V6\Vistas\bin\roslyn\Microsoft.CodeAnalysis.CSharp.Scripting.dll
+C:\Users\lauta\Downloads\TPINT_GRUPO_20_PR3_V6\Vistas\bin\roslyn\Microsoft.CodeAnalysis.dll
+C:\Users\lauta\Downloads\TPINT_GRUPO_20_PR3_V6\Vistas\bin\roslyn\Microsoft.CodeAnalysis.Scripting.dll
+C:\Users\lauta\Downloads\TPINT_GRUPO_20_PR3_V6\Vistas\bin\roslyn\Microsoft.CodeAnalysis.VisualBasic.dll
+C:\Users\lauta\Downloads\TPINT_GRUPO_20_PR3_V6\Vistas\bin\roslyn\Microsoft.CSharp.Core.targets
+C:\Users\lauta\Downloads\TPINT_GRUPO_20_PR3_V6\Vistas\bin\roslyn\Microsoft.DiaSymReader.Native.amd64.dll
+C:\Users\lauta\Downloads\TPINT_GRUPO_20_PR3_V6\Vistas\bin\roslyn\Microsoft.DiaSymReader.Native.x86.dll
+C:\Users\lauta\Downloads\TPINT_GRUPO_20_PR3_V6\Vistas\bin\roslyn\Microsoft.Managed.Core.targets
+C:\Users\lauta\Downloads\TPINT_GRUPO_20_PR3_V6\Vistas\bin\roslyn\Microsoft.VisualBasic.Core.targets
+C:\Users\lauta\Downloads\TPINT_GRUPO_20_PR3_V6\Vistas\bin\roslyn\Microsoft.Win32.Primitives.dll
+C:\Users\lauta\Downloads\TPINT_GRUPO_20_PR3_V6\Vistas\bin\roslyn\System.AppContext.dll
+C:\Users\lauta\Downloads\TPINT_GRUPO_20_PR3_V6\Vistas\bin\roslyn\System.Collections.Immutable.dll
+C:\Users\lauta\Downloads\TPINT_GRUPO_20_PR3_V6\Vistas\bin\roslyn\System.Console.dll
+C:\Users\lauta\Downloads\TPINT_GRUPO_20_PR3_V6\Vistas\bin\roslyn\System.Diagnostics.DiagnosticSource.dll
+C:\Users\lauta\Downloads\TPINT_GRUPO_20_PR3_V6\Vistas\bin\roslyn\System.Diagnostics.FileVersionInfo.dll
+C:\Users\lauta\Downloads\TPINT_GRUPO_20_PR3_V6\Vistas\bin\roslyn\System.Diagnostics.StackTrace.dll
+C:\Users\lauta\Downloads\TPINT_GRUPO_20_PR3_V6\Vistas\bin\roslyn\System.Globalization.Calendars.dll
+C:\Users\lauta\Downloads\TPINT_GRUPO_20_PR3_V6\Vistas\bin\roslyn\System.IO.Compression.dll
+C:\Users\lauta\Downloads\TPINT_GRUPO_20_PR3_V6\Vistas\bin\roslyn\System.IO.Compression.ZipFile.dll
+C:\Users\lauta\Downloads\TPINT_GRUPO_20_PR3_V6\Vistas\bin\roslyn\System.IO.FileSystem.dll
+C:\Users\lauta\Downloads\TPINT_GRUPO_20_PR3_V6\Vistas\bin\roslyn\System.IO.FileSystem.Primitives.dll
+C:\Users\lauta\Downloads\TPINT_GRUPO_20_PR3_V6\Vistas\bin\roslyn\System.Net.Http.dll
+C:\Users\lauta\Downloads\TPINT_GRUPO_20_PR3_V6\Vistas\bin\roslyn\System.Net.Sockets.dll
+C:\Users\lauta\Downloads\TPINT_GRUPO_20_PR3_V6\Vistas\bin\roslyn\System.Reflection.Metadata.dll
+C:\Users\lauta\Downloads\TPINT_GRUPO_20_PR3_V6\Vistas\bin\roslyn\System.Runtime.InteropServices.RuntimeInformation.dll
+C:\Users\lauta\Downloads\TPINT_GRUPO_20_PR3_V6\Vistas\bin\roslyn\System.Security.Cryptography.Algorithms.dll
+C:\Users\lauta\Downloads\TPINT_GRUPO_20_PR3_V6\Vistas\bin\roslyn\System.Security.Cryptography.Encoding.dll
+C:\Users\lauta\Downloads\TPINT_GRUPO_20_PR3_V6\Vistas\bin\roslyn\System.Security.Cryptography.Primitives.dll
+C:\Users\lauta\Downloads\TPINT_GRUPO_20_PR3_V6\Vistas\bin\roslyn\System.Security.Cryptography.X509Certificates.dll
+C:\Users\lauta\Downloads\TPINT_GRUPO_20_PR3_V6\Vistas\bin\roslyn\System.Text.Encoding.CodePages.dll
+C:\Users\lauta\Downloads\TPINT_GRUPO_20_PR3_V6\Vistas\bin\roslyn\System.Threading.Tasks.Extensions.dll
+C:\Users\lauta\Downloads\TPINT_GRUPO_20_PR3_V6\Vistas\bin\roslyn\System.ValueTuple.dll
+C:\Users\lauta\Downloads\TPINT_GRUPO_20_PR3_V6\Vistas\bin\roslyn\System.Xml.ReaderWriter.dll
+C:\Users\lauta\Downloads\TPINT_GRUPO_20_PR3_V6\Vistas\bin\roslyn\System.Xml.XmlDocument.dll
+C:\Users\lauta\Downloads\TPINT_GRUPO_20_PR3_V6\Vistas\bin\roslyn\System.Xml.XPath.dll
+C:\Users\lauta\Downloads\TPINT_GRUPO_20_PR3_V6\Vistas\bin\roslyn\System.Xml.XPath.XDocument.dll
+C:\Users\lauta\Downloads\TPINT_GRUPO_20_PR3_V6\Vistas\bin\roslyn\vbc.exe
+C:\Users\lauta\Downloads\TPINT_GRUPO_20_PR3_V6\Vistas\bin\roslyn\vbc.exe.config
+C:\Users\lauta\Downloads\TPINT_GRUPO_20_PR3_V6\Vistas\bin\roslyn\vbc.rsp
+C:\Users\lauta\Downloads\TPINT_GRUPO_20_PR3_V6\Vistas\bin\roslyn\VBCSCompiler.exe
+C:\Users\lauta\Downloads\TPINT_GRUPO_20_PR3_V6\Vistas\bin\roslyn\VBCSCompiler.exe.config
+C:\Users\lauta\Downloads\TPINT_GRUPO_20_PR3_V6\Vistas\bin\Entidades.dll
+C:\Users\lauta\Downloads\TPINT_GRUPO_20_PR3_V6\Vistas\bin\Microsoft.CodeDom.Providers.DotNetCompilerPlatform.dll
+C:\Users\lauta\Downloads\TPINT_GRUPO_20_PR3_V6\Vistas\bin\Negocio.dll
+C:\Users\lauta\Downloads\TPINT_GRUPO_20_PR3_V6\Vistas\bin\Datos.dll
+C:\Users\lauta\Downloads\TPINT_GRUPO_20_PR3_V6\Vistas\bin\Entidades.pdb
+C:\Users\lauta\Downloads\TPINT_GRUPO_20_PR3_V6\Vistas\bin\Negocio.pdb
+C:\Users\lauta\Downloads\TPINT_GRUPO_20_PR3_V6\Vistas\bin\Microsoft.CodeDom.Providers.DotNetCompilerPlatform.xml
+C:\Users\lauta\Downloads\TPINT_GRUPO_20_PR3_V6\Vistas\bin\Datos.pdb
+C:\Users\lauta\Downloads\TPINT_GRUPO_20_PR3_V6\Vistas\obj\Debug\Vistas.csproj.AssemblyReference.cache
+C:\Users\lauta\Downloads\TPINT_GRUPO_20_PR3_V6\Vistas\obj\Debug\Vistas.csproj.CoreCompileInputs.cache
+C:\Users\lauta\Downloads\TPINT_GRUPO_20_PR3_V6\Vistas\obj\Debug\Vistas.csproj.Up2Date
+C:\Users\lauta\Downloads\TPINT_GRUPO_20_PR3_V6\Vistas\obj\Debug\Vistas.dll
+C:\Users\lauta\Downloads\TPINT_GRUPO_20_PR3_V6\Vistas\obj\Debug\Vistas.pdb
+C:\Users\lauta\Downloads\TPINT_GRUPO_20_TURNO\Vistas\obj\Debug\Vistas.csproj.AssemblyReference.cache
+C:\Users\lauta\Downloads\TPINT_GRUPO_20_TURNO\Vistas\obj\Debug\Vistas.csproj.CoreCompileInputs.cache
+C:\Users\lauta\Downloads\TPINT_GRUPO_20_TURNO\Vistas\obj\Debug\Vistas.dll
+C:\Users\lauta\Downloads\TPINT_GRUPO_20_TURNO\Vistas\obj\Debug\Vistas.pdb
+C:\Users\lauta\Downloads\TPINT_GRUPO_20_TURNO\Vistas\bin\Vistas.dll.config
+C:\Users\lauta\Downloads\TPINT_GRUPO_20_TURNO\Vistas\bin\Vistas.dll
+C:\Users\lauta\Downloads\TPINT_GRUPO_20_TURNO\Vistas\bin\Vistas.pdb
+C:\Users\lauta\Downloads\TPINT_GRUPO_20_TURNO\Vistas\bin\roslyn\csc.exe
+C:\Users\lauta\Downloads\TPINT_GRUPO_20_TURNO\Vistas\bin\roslyn\csc.exe.config
+C:\Users\lauta\Downloads\TPINT_GRUPO_20_TURNO\Vistas\bin\roslyn\csc.rsp
+C:\Users\lauta\Downloads\TPINT_GRUPO_20_TURNO\Vistas\bin\roslyn\csi.exe
+C:\Users\lauta\Downloads\TPINT_GRUPO_20_TURNO\Vistas\bin\roslyn\csi.exe.config
+C:\Users\lauta\Downloads\TPINT_GRUPO_20_TURNO\Vistas\bin\roslyn\csi.rsp
+C:\Users\lauta\Downloads\TPINT_GRUPO_20_TURNO\Vistas\bin\roslyn\Microsoft.Build.Tasks.CodeAnalysis.dll
+C:\Users\lauta\Downloads\TPINT_GRUPO_20_TURNO\Vistas\bin\roslyn\Microsoft.CodeAnalysis.CSharp.dll
+C:\Users\lauta\Downloads\TPINT_GRUPO_20_TURNO\Vistas\bin\roslyn\Microsoft.CodeAnalysis.CSharp.Scripting.dll
+C:\Users\lauta\Downloads\TPINT_GRUPO_20_TURNO\Vistas\bin\roslyn\Microsoft.CodeAnalysis.dll
+C:\Users\lauta\Downloads\TPINT_GRUPO_20_TURNO\Vistas\bin\roslyn\Microsoft.CodeAnalysis.Scripting.dll
+C:\Users\lauta\Downloads\TPINT_GRUPO_20_TURNO\Vistas\bin\roslyn\Microsoft.CodeAnalysis.VisualBasic.dll
+C:\Users\lauta\Downloads\TPINT_GRUPO_20_TURNO\Vistas\bin\roslyn\Microsoft.CSharp.Core.targets
+C:\Users\lauta\Downloads\TPINT_GRUPO_20_TURNO\Vistas\bin\roslyn\Microsoft.DiaSymReader.Native.amd64.dll
+C:\Users\lauta\Downloads\TPINT_GRUPO_20_TURNO\Vistas\bin\roslyn\Microsoft.DiaSymReader.Native.x86.dll
+C:\Users\lauta\Downloads\TPINT_GRUPO_20_TURNO\Vistas\bin\roslyn\Microsoft.Managed.Core.targets
+C:\Users\lauta\Downloads\TPINT_GRUPO_20_TURNO\Vistas\bin\roslyn\Microsoft.VisualBasic.Core.targets
+C:\Users\lauta\Downloads\TPINT_GRUPO_20_TURNO\Vistas\bin\roslyn\Microsoft.Win32.Primitives.dll
+C:\Users\lauta\Downloads\TPINT_GRUPO_20_TURNO\Vistas\bin\roslyn\System.AppContext.dll
+C:\Users\lauta\Downloads\TPINT_GRUPO_20_TURNO\Vistas\bin\roslyn\System.Collections.Immutable.dll
+C:\Users\lauta\Downloads\TPINT_GRUPO_20_TURNO\Vistas\bin\roslyn\System.Console.dll
+C:\Users\lauta\Downloads\TPINT_GRUPO_20_TURNO\Vistas\bin\roslyn\System.Diagnostics.DiagnosticSource.dll
+C:\Users\lauta\Downloads\TPINT_GRUPO_20_TURNO\Vistas\bin\roslyn\System.Diagnostics.FileVersionInfo.dll
+C:\Users\lauta\Downloads\TPINT_GRUPO_20_TURNO\Vistas\bin\roslyn\System.Diagnostics.StackTrace.dll
+C:\Users\lauta\Downloads\TPINT_GRUPO_20_TURNO\Vistas\bin\roslyn\System.Globalization.Calendars.dll
+C:\Users\lauta\Downloads\TPINT_GRUPO_20_TURNO\Vistas\bin\roslyn\System.IO.Compression.dll
+C:\Users\lauta\Downloads\TPINT_GRUPO_20_TURNO\Vistas\bin\roslyn\System.IO.Compression.ZipFile.dll
+C:\Users\lauta\Downloads\TPINT_GRUPO_20_TURNO\Vistas\bin\roslyn\System.IO.FileSystem.dll
+C:\Users\lauta\Downloads\TPINT_GRUPO_20_TURNO\Vistas\bin\roslyn\System.IO.FileSystem.Primitives.dll
+C:\Users\lauta\Downloads\TPINT_GRUPO_20_TURNO\Vistas\bin\roslyn\System.Net.Http.dll
+C:\Users\lauta\Downloads\TPINT_GRUPO_20_TURNO\Vistas\bin\roslyn\System.Net.Sockets.dll
+C:\Users\lauta\Downloads\TPINT_GRUPO_20_TURNO\Vistas\bin\roslyn\System.Reflection.Metadata.dll
+C:\Users\lauta\Downloads\TPINT_GRUPO_20_TURNO\Vistas\bin\roslyn\System.Runtime.InteropServices.RuntimeInformation.dll
+C:\Users\lauta\Downloads\TPINT_GRUPO_20_TURNO\Vistas\bin\roslyn\System.Security.Cryptography.Algorithms.dll
+C:\Users\lauta\Downloads\TPINT_GRUPO_20_TURNO\Vistas\bin\roslyn\System.Security.Cryptography.Encoding.dll
+C:\Users\lauta\Downloads\TPINT_GRUPO_20_TURNO\Vistas\bin\roslyn\System.Security.Cryptography.Primitives.dll
+C:\Users\lauta\Downloads\TPINT_GRUPO_20_TURNO\Vistas\bin\roslyn\System.Security.Cryptography.X509Certificates.dll
+C:\Users\lauta\Downloads\TPINT_GRUPO_20_TURNO\Vistas\bin\roslyn\System.Text.Encoding.CodePages.dll
+C:\Users\lauta\Downloads\TPINT_GRUPO_20_TURNO\Vistas\bin\roslyn\System.Threading.Tasks.Extensions.dll
+C:\Users\lauta\Downloads\TPINT_GRUPO_20_TURNO\Vistas\bin\roslyn\System.ValueTuple.dll
+C:\Users\lauta\Downloads\TPINT_GRUPO_20_TURNO\Vistas\bin\roslyn\System.Xml.ReaderWriter.dll
+C:\Users\lauta\Downloads\TPINT_GRUPO_20_TURNO\Vistas\bin\roslyn\System.Xml.XmlDocument.dll
+C:\Users\lauta\Downloads\TPINT_GRUPO_20_TURNO\Vistas\bin\roslyn\System.Xml.XPath.dll
+C:\Users\lauta\Downloads\TPINT_GRUPO_20_TURNO\Vistas\bin\roslyn\System.Xml.XPath.XDocument.dll
+C:\Users\lauta\Downloads\TPINT_GRUPO_20_TURNO\Vistas\bin\roslyn\vbc.exe
+C:\Users\lauta\Downloads\TPINT_GRUPO_20_TURNO\Vistas\bin\roslyn\vbc.exe.config
+C:\Users\lauta\Downloads\TPINT_GRUPO_20_TURNO\Vistas\bin\roslyn\vbc.rsp
+C:\Users\lauta\Downloads\TPINT_GRUPO_20_TURNO\Vistas\bin\roslyn\VBCSCompiler.exe
+C:\Users\lauta\Downloads\TPINT_GRUPO_20_TURNO\Vistas\bin\roslyn\VBCSCompiler.exe.config
+C:\Users\lauta\Downloads\TPINT_GRUPO_20_TURNO\Vistas\bin\Entidades.dll
+C:\Users\lauta\Downloads\TPINT_GRUPO_20_TURNO\Vistas\bin\Microsoft.CodeDom.Providers.DotNetCompilerPlatform.dll
+C:\Users\lauta\Downloads\TPINT_GRUPO_20_TURNO\Vistas\bin\Negocio.dll
+C:\Users\lauta\Downloads\TPINT_GRUPO_20_TURNO\Vistas\bin\Datos.dll
+C:\Users\lauta\Downloads\TPINT_GRUPO_20_TURNO\Vistas\bin\Entidades.pdb
+C:\Users\lauta\Downloads\TPINT_GRUPO_20_TURNO\Vistas\bin\Negocio.pdb
+C:\Users\lauta\Downloads\TPINT_GRUPO_20_TURNO\Vistas\bin\Microsoft.CodeDom.Providers.DotNetCompilerPlatform.xml
+C:\Users\lauta\Downloads\TPINT_GRUPO_20_TURNO\Vistas\bin\Datos.pdb
+C:\Users\lauta\Downloads\TPINT_GRUPO_20_TURNO\Vistas\obj\Debug\Vistas.csproj.Up2Date
+C:\Users\rmbar\Desktop\TPINT_GRUPO_20\TPINT_GRUPO_20\Vistas\bin\Vistas.dll.config
+C:\Users\rmbar\Desktop\TPINT_GRUPO_20\TPINT_GRUPO_20\Vistas\bin\Vistas.dll
+C:\Users\rmbar\Desktop\TPINT_GRUPO_20\TPINT_GRUPO_20\Vistas\bin\Vistas.pdb
+C:\Users\rmbar\Desktop\TPINT_GRUPO_20\TPINT_GRUPO_20\Vistas\bin\roslyn\csc.exe
+C:\Users\rmbar\Desktop\TPINT_GRUPO_20\TPINT_GRUPO_20\Vistas\bin\roslyn\csc.exe.config
+C:\Users\rmbar\Desktop\TPINT_GRUPO_20\TPINT_GRUPO_20\Vistas\bin\roslyn\csc.rsp
+C:\Users\rmbar\Desktop\TPINT_GRUPO_20\TPINT_GRUPO_20\Vistas\bin\roslyn\csi.exe
+C:\Users\rmbar\Desktop\TPINT_GRUPO_20\TPINT_GRUPO_20\Vistas\bin\roslyn\csi.exe.config
+C:\Users\rmbar\Desktop\TPINT_GRUPO_20\TPINT_GRUPO_20\Vistas\bin\roslyn\csi.rsp
+C:\Users\rmbar\Desktop\TPINT_GRUPO_20\TPINT_GRUPO_20\Vistas\bin\roslyn\Microsoft.Build.Tasks.CodeAnalysis.dll
+C:\Users\rmbar\Desktop\TPINT_GRUPO_20\TPINT_GRUPO_20\Vistas\bin\roslyn\Microsoft.CodeAnalysis.CSharp.dll
+C:\Users\rmbar\Desktop\TPINT_GRUPO_20\TPINT_GRUPO_20\Vistas\bin\roslyn\Microsoft.CodeAnalysis.CSharp.Scripting.dll
+C:\Users\rmbar\Desktop\TPINT_GRUPO_20\TPINT_GRUPO_20\Vistas\bin\roslyn\Microsoft.CodeAnalysis.dll
+C:\Users\rmbar\Desktop\TPINT_GRUPO_20\TPINT_GRUPO_20\Vistas\bin\roslyn\Microsoft.CodeAnalysis.Scripting.dll
+C:\Users\rmbar\Desktop\TPINT_GRUPO_20\TPINT_GRUPO_20\Vistas\bin\roslyn\Microsoft.CodeAnalysis.VisualBasic.dll
+C:\Users\rmbar\Desktop\TPINT_GRUPO_20\TPINT_GRUPO_20\Vistas\bin\roslyn\Microsoft.CSharp.Core.targets
+C:\Users\rmbar\Desktop\TPINT_GRUPO_20\TPINT_GRUPO_20\Vistas\bin\roslyn\Microsoft.DiaSymReader.Native.amd64.dll
+C:\Users\rmbar\Desktop\TPINT_GRUPO_20\TPINT_GRUPO_20\Vistas\bin\roslyn\Microsoft.DiaSymReader.Native.x86.dll
+C:\Users\rmbar\Desktop\TPINT_GRUPO_20\TPINT_GRUPO_20\Vistas\bin\roslyn\Microsoft.Managed.Core.targets
+C:\Users\rmbar\Desktop\TPINT_GRUPO_20\TPINT_GRUPO_20\Vistas\bin\roslyn\Microsoft.VisualBasic.Core.targets
+C:\Users\rmbar\Desktop\TPINT_GRUPO_20\TPINT_GRUPO_20\Vistas\bin\roslyn\Microsoft.Win32.Primitives.dll
+C:\Users\rmbar\Desktop\TPINT_GRUPO_20\TPINT_GRUPO_20\Vistas\bin\roslyn\System.AppContext.dll
+C:\Users\rmbar\Desktop\TPINT_GRUPO_20\TPINT_GRUPO_20\Vistas\bin\roslyn\System.Collections.Immutable.dll
+C:\Users\rmbar\Desktop\TPINT_GRUPO_20\TPINT_GRUPO_20\Vistas\bin\roslyn\System.Console.dll
+C:\Users\rmbar\Desktop\TPINT_GRUPO_20\TPINT_GRUPO_20\Vistas\bin\roslyn\System.Diagnostics.DiagnosticSource.dll
+C:\Users\rmbar\Desktop\TPINT_GRUPO_20\TPINT_GRUPO_20\Vistas\bin\roslyn\System.Diagnostics.FileVersionInfo.dll
+C:\Users\rmbar\Desktop\TPINT_GRUPO_20\TPINT_GRUPO_20\Vistas\bin\roslyn\System.Diagnostics.StackTrace.dll
+C:\Users\rmbar\Desktop\TPINT_GRUPO_20\TPINT_GRUPO_20\Vistas\bin\roslyn\System.Globalization.Calendars.dll
+C:\Users\rmbar\Desktop\TPINT_GRUPO_20\TPINT_GRUPO_20\Vistas\bin\roslyn\System.IO.Compression.dll
+C:\Users\rmbar\Desktop\TPINT_GRUPO_20\TPINT_GRUPO_20\Vistas\bin\roslyn\System.IO.Compression.ZipFile.dll
+C:\Users\rmbar\Desktop\TPINT_GRUPO_20\TPINT_GRUPO_20\Vistas\bin\roslyn\System.IO.FileSystem.dll
+C:\Users\rmbar\Desktop\TPINT_GRUPO_20\TPINT_GRUPO_20\Vistas\bin\roslyn\System.IO.FileSystem.Primitives.dll
+C:\Users\rmbar\Desktop\TPINT_GRUPO_20\TPINT_GRUPO_20\Vistas\bin\roslyn\System.Net.Http.dll
+C:\Users\rmbar\Desktop\TPINT_GRUPO_20\TPINT_GRUPO_20\Vistas\bin\roslyn\System.Net.Sockets.dll
+C:\Users\rmbar\Desktop\TPINT_GRUPO_20\TPINT_GRUPO_20\Vistas\bin\roslyn\System.Reflection.Metadata.dll
+C:\Users\rmbar\Desktop\TPINT_GRUPO_20\TPINT_GRUPO_20\Vistas\bin\roslyn\System.Runtime.InteropServices.RuntimeInformation.dll
+C:\Users\rmbar\Desktop\TPINT_GRUPO_20\TPINT_GRUPO_20\Vistas\bin\roslyn\System.Security.Cryptography.Algorithms.dll
+C:\Users\rmbar\Desktop\TPINT_GRUPO_20\TPINT_GRUPO_20\Vistas\bin\roslyn\System.Security.Cryptography.Encoding.dll
+C:\Users\rmbar\Desktop\TPINT_GRUPO_20\TPINT_GRUPO_20\Vistas\bin\roslyn\System.Security.Cryptography.Primitives.dll
+C:\Users\rmbar\Desktop\TPINT_GRUPO_20\TPINT_GRUPO_20\Vistas\bin\roslyn\System.Security.Cryptography.X509Certificates.dll
+C:\Users\rmbar\Desktop\TPINT_GRUPO_20\TPINT_GRUPO_20\Vistas\bin\roslyn\System.Text.Encoding.CodePages.dll
+C:\Users\rmbar\Desktop\TPINT_GRUPO_20\TPINT_GRUPO_20\Vistas\bin\roslyn\System.Threading.Tasks.Extensions.dll
+C:\Users\rmbar\Desktop\TPINT_GRUPO_20\TPINT_GRUPO_20\Vistas\bin\roslyn\System.ValueTuple.dll
+C:\Users\rmbar\Desktop\TPINT_GRUPO_20\TPINT_GRUPO_20\Vistas\bin\roslyn\System.Xml.ReaderWriter.dll
+C:\Users\rmbar\Desktop\TPINT_GRUPO_20\TPINT_GRUPO_20\Vistas\bin\roslyn\System.Xml.XmlDocument.dll
+C:\Users\rmbar\Desktop\TPINT_GRUPO_20\TPINT_GRUPO_20\Vistas\bin\roslyn\System.Xml.XPath.dll
+C:\Users\rmbar\Desktop\TPINT_GRUPO_20\TPINT_GRUPO_20\Vistas\bin\roslyn\System.Xml.XPath.XDocument.dll
+C:\Users\rmbar\Desktop\TPINT_GRUPO_20\TPINT_GRUPO_20\Vistas\bin\roslyn\vbc.exe
+C:\Users\rmbar\Desktop\TPINT_GRUPO_20\TPINT_GRUPO_20\Vistas\bin\roslyn\vbc.exe.config
+C:\Users\rmbar\Desktop\TPINT_GRUPO_20\TPINT_GRUPO_20\Vistas\bin\roslyn\vbc.rsp
+C:\Users\rmbar\Desktop\TPINT_GRUPO_20\TPINT_GRUPO_20\Vistas\bin\roslyn\VBCSCompiler.exe
+C:\Users\rmbar\Desktop\TPINT_GRUPO_20\TPINT_GRUPO_20\Vistas\bin\roslyn\VBCSCompiler.exe.config
+C:\Users\rmbar\Desktop\TPINT_GRUPO_20\TPINT_GRUPO_20\Vistas\bin\Entidades.dll
+C:\Users\rmbar\Desktop\TPINT_GRUPO_20\TPINT_GRUPO_20\Vistas\bin\Microsoft.CodeDom.Providers.DotNetCompilerPlatform.dll
+C:\Users\rmbar\Desktop\TPINT_GRUPO_20\TPINT_GRUPO_20\Vistas\bin\Negocio.dll
+C:\Users\rmbar\Desktop\TPINT_GRUPO_20\TPINT_GRUPO_20\Vistas\bin\Datos.dll
+C:\Users\rmbar\Desktop\TPINT_GRUPO_20\TPINT_GRUPO_20\Vistas\bin\Entidades.pdb
+C:\Users\rmbar\Desktop\TPINT_GRUPO_20\TPINT_GRUPO_20\Vistas\bin\Negocio.pdb
+C:\Users\rmbar\Desktop\TPINT_GRUPO_20\TPINT_GRUPO_20\Vistas\bin\Microsoft.CodeDom.Providers.DotNetCompilerPlatform.xml
+C:\Users\rmbar\Desktop\TPINT_GRUPO_20\TPINT_GRUPO_20\Vistas\bin\Datos.pdb
+C:\Users\rmbar\Desktop\TPINT_GRUPO_20\TPINT_GRUPO_20\Vistas\obj\Debug\Vistas.csproj.AssemblyReference.cache
+C:\Users\rmbar\Desktop\TPINT_GRUPO_20\TPINT_GRUPO_20\Vistas\obj\Debug\Vistas.csproj.CoreCompileInputs.cache
+C:\Users\rmbar\Desktop\TPINT_GRUPO_20\TPINT_GRUPO_20\Vistas\obj\Debug\Vistas.csproj.Up2Date
+C:\Users\rmbar\Desktop\TPINT_GRUPO_20\TPINT_GRUPO_20\Vistas\obj\Debug\Vistas.dll
+C:\Users\rmbar\Desktop\TPINT_GRUPO_20\TPINT_GRUPO_20\Vistas\obj\Debug\Vistas.pdb
+C:\Users\rmbar\Desktop\TPINT_GRUPO_20\Vistas\obj\Debug\Vistas.csproj.AssemblyReference.cache
+C:\Users\rmbar\Desktop\TPINT_GRUPO_20\Vistas\obj\Debug\Vistas.csproj.CoreCompileInputs.cache
+C:\Users\rmbar\Desktop\TPINT_GRUPO_20\Vistas\bin\Vistas.dll.config
+C:\Users\rmbar\Desktop\TPINT_GRUPO_20\Vistas\bin\Vistas.dll
+C:\Users\rmbar\Desktop\TPINT_GRUPO_20\Vistas\bin\Vistas.pdb
+C:\Users\rmbar\Desktop\TPINT_GRUPO_20\Vistas\bin\roslyn\csc.exe
+C:\Users\rmbar\Desktop\TPINT_GRUPO_20\Vistas\bin\roslyn\csc.exe.config
+C:\Users\rmbar\Desktop\TPINT_GRUPO_20\Vistas\bin\roslyn\csc.rsp
+C:\Users\rmbar\Desktop\TPINT_GRUPO_20\Vistas\bin\roslyn\csi.exe
+C:\Users\rmbar\Desktop\TPINT_GRUPO_20\Vistas\bin\roslyn\csi.exe.config
+C:\Users\rmbar\Desktop\TPINT_GRUPO_20\Vistas\bin\roslyn\csi.rsp
+C:\Users\rmbar\Desktop\TPINT_GRUPO_20\Vistas\bin\roslyn\Microsoft.Build.Tasks.CodeAnalysis.dll
+C:\Users\rmbar\Desktop\TPINT_GRUPO_20\Vistas\bin\roslyn\Microsoft.CodeAnalysis.CSharp.dll
+C:\Users\rmbar\Desktop\TPINT_GRUPO_20\Vistas\bin\roslyn\Microsoft.CodeAnalysis.CSharp.Scripting.dll
+C:\Users\rmbar\Desktop\TPINT_GRUPO_20\Vistas\bin\roslyn\Microsoft.CodeAnalysis.dll
+C:\Users\rmbar\Desktop\TPINT_GRUPO_20\Vistas\bin\roslyn\Microsoft.CodeAnalysis.Scripting.dll
+C:\Users\rmbar\Desktop\TPINT_GRUPO_20\Vistas\bin\roslyn\Microsoft.CodeAnalysis.VisualBasic.dll
+C:\Users\rmbar\Desktop\TPINT_GRUPO_20\Vistas\bin\roslyn\Microsoft.CSharp.Core.targets
+C:\Users\rmbar\Desktop\TPINT_GRUPO_20\Vistas\bin\roslyn\Microsoft.DiaSymReader.Native.amd64.dll
+C:\Users\rmbar\Desktop\TPINT_GRUPO_20\Vistas\bin\roslyn\Microsoft.DiaSymReader.Native.x86.dll
+C:\Users\rmbar\Desktop\TPINT_GRUPO_20\Vistas\bin\roslyn\Microsoft.Managed.Core.targets
+C:\Users\rmbar\Desktop\TPINT_GRUPO_20\Vistas\bin\roslyn\Microsoft.VisualBasic.Core.targets
+C:\Users\rmbar\Desktop\TPINT_GRUPO_20\Vistas\bin\roslyn\Microsoft.Win32.Primitives.dll
+C:\Users\rmbar\Desktop\TPINT_GRUPO_20\Vistas\bin\roslyn\System.AppContext.dll
+C:\Users\rmbar\Desktop\TPINT_GRUPO_20\Vistas\bin\roslyn\System.Collections.Immutable.dll
+C:\Users\rmbar\Desktop\TPINT_GRUPO_20\Vistas\bin\roslyn\System.Console.dll
+C:\Users\rmbar\Desktop\TPINT_GRUPO_20\Vistas\bin\roslyn\System.Diagnostics.DiagnosticSource.dll
+C:\Users\rmbar\Desktop\TPINT_GRUPO_20\Vistas\bin\roslyn\System.Diagnostics.FileVersionInfo.dll
+C:\Users\rmbar\Desktop\TPINT_GRUPO_20\Vistas\bin\roslyn\System.Diagnostics.StackTrace.dll
+C:\Users\rmbar\Desktop\TPINT_GRUPO_20\Vistas\bin\roslyn\System.Globalization.Calendars.dll
+C:\Users\rmbar\Desktop\TPINT_GRUPO_20\Vistas\bin\roslyn\System.IO.Compression.dll
+C:\Users\rmbar\Desktop\TPINT_GRUPO_20\Vistas\bin\roslyn\System.IO.Compression.ZipFile.dll
+C:\Users\rmbar\Desktop\TPINT_GRUPO_20\Vistas\bin\roslyn\System.IO.FileSystem.dll
+C:\Users\rmbar\Desktop\TPINT_GRUPO_20\Vistas\bin\roslyn\System.IO.FileSystem.Primitives.dll
+C:\Users\rmbar\Desktop\TPINT_GRUPO_20\Vistas\bin\roslyn\System.Net.Http.dll
+C:\Users\rmbar\Desktop\TPINT_GRUPO_20\Vistas\bin\roslyn\System.Net.Sockets.dll
+C:\Users\rmbar\Desktop\TPINT_GRUPO_20\Vistas\bin\roslyn\System.Reflection.Metadata.dll
+C:\Users\rmbar\Desktop\TPINT_GRUPO_20\Vistas\bin\roslyn\System.Runtime.InteropServices.RuntimeInformation.dll
+C:\Users\rmbar\Desktop\TPINT_GRUPO_20\Vistas\bin\roslyn\System.Security.Cryptography.Algorithms.dll
+C:\Users\rmbar\Desktop\TPINT_GRUPO_20\Vistas\bin\roslyn\System.Security.Cryptography.Encoding.dll
+C:\Users\rmbar\Desktop\TPINT_GRUPO_20\Vistas\bin\roslyn\System.Security.Cryptography.Primitives.dll
+C:\Users\rmbar\Desktop\TPINT_GRUPO_20\Vistas\bin\roslyn\System.Security.Cryptography.X509Certificates.dll
+C:\Users\rmbar\Desktop\TPINT_GRUPO_20\Vistas\bin\roslyn\System.Text.Encoding.CodePages.dll
+C:\Users\rmbar\Desktop\TPINT_GRUPO_20\Vistas\bin\roslyn\System.Threading.Tasks.Extensions.dll
+C:\Users\rmbar\Desktop\TPINT_GRUPO_20\Vistas\bin\roslyn\System.ValueTuple.dll
+C:\Users\rmbar\Desktop\TPINT_GRUPO_20\Vistas\bin\roslyn\System.Xml.ReaderWriter.dll
+C:\Users\rmbar\Desktop\TPINT_GRUPO_20\Vistas\bin\roslyn\System.Xml.XmlDocument.dll
+C:\Users\rmbar\Desktop\TPINT_GRUPO_20\Vistas\bin\roslyn\System.Xml.XPath.dll
+C:\Users\rmbar\Desktop\TPINT_GRUPO_20\Vistas\bin\roslyn\System.Xml.XPath.XDocument.dll
+C:\Users\rmbar\Desktop\TPINT_GRUPO_20\Vistas\bin\roslyn\vbc.exe
+C:\Users\rmbar\Desktop\TPINT_GRUPO_20\Vistas\bin\roslyn\vbc.exe.config
+C:\Users\rmbar\Desktop\TPINT_GRUPO_20\Vistas\bin\roslyn\vbc.rsp
+C:\Users\rmbar\Desktop\TPINT_GRUPO_20\Vistas\bin\roslyn\VBCSCompiler.exe
+C:\Users\rmbar\Desktop\TPINT_GRUPO_20\Vistas\bin\roslyn\VBCSCompiler.exe.config
+C:\Users\rmbar\Desktop\TPINT_GRUPO_20\Vistas\bin\Entidades.dll
+C:\Users\rmbar\Desktop\TPINT_GRUPO_20\Vistas\bin\Microsoft.CodeDom.Providers.DotNetCompilerPlatform.dll
+C:\Users\rmbar\Desktop\TPINT_GRUPO_20\Vistas\bin\Negocio.dll
+C:\Users\rmbar\Desktop\TPINT_GRUPO_20\Vistas\bin\Datos.dll
+C:\Users\rmbar\Desktop\TPINT_GRUPO_20\Vistas\bin\Entidades.pdb
+C:\Users\rmbar\Desktop\TPINT_GRUPO_20\Vistas\bin\Negocio.pdb
+C:\Users\rmbar\Desktop\TPINT_GRUPO_20\Vistas\bin\Microsoft.CodeDom.Providers.DotNetCompilerPlatform.xml
+C:\Users\rmbar\Desktop\TPINT_GRUPO_20\Vistas\bin\Datos.pdb
+C:\Users\rmbar\Desktop\TPINT_GRUPO_20\Vistas\obj\Debug\Vistas.csproj.Up2Date
+C:\Users\rmbar\Desktop\TPINT_GRUPO_20\Vistas\obj\Debug\Vistas.dll
+C:\Users\rmbar\Desktop\TPINT_GRUPO_20\Vistas\obj\Debug\Vistas.pdb
+D:\Usuario\Downloads\TPINT_GRUPO_20_V1\TPINT_GRUPO_20\Vistas\bin\Vistas.dll.config
+D:\Usuario\Downloads\TPINT_GRUPO_20_V1\TPINT_GRUPO_20\Vistas\bin\Vistas.dll
+D:\Usuario\Downloads\TPINT_GRUPO_20_V1\TPINT_GRUPO_20\Vistas\bin\Vistas.pdb
+D:\Usuario\Downloads\TPINT_GRUPO_20_V1\TPINT_GRUPO_20\Vistas\bin\roslyn\csc.exe
+D:\Usuario\Downloads\TPINT_GRUPO_20_V1\TPINT_GRUPO_20\Vistas\bin\roslyn\csc.exe.config
+D:\Usuario\Downloads\TPINT_GRUPO_20_V1\TPINT_GRUPO_20\Vistas\bin\roslyn\csc.rsp
+D:\Usuario\Downloads\TPINT_GRUPO_20_V1\TPINT_GRUPO_20\Vistas\bin\roslyn\csi.exe
+D:\Usuario\Downloads\TPINT_GRUPO_20_V1\TPINT_GRUPO_20\Vistas\bin\roslyn\csi.exe.config
+D:\Usuario\Downloads\TPINT_GRUPO_20_V1\TPINT_GRUPO_20\Vistas\bin\roslyn\csi.rsp
+D:\Usuario\Downloads\TPINT_GRUPO_20_V1\TPINT_GRUPO_20\Vistas\bin\roslyn\Microsoft.Build.Tasks.CodeAnalysis.dll
+D:\Usuario\Downloads\TPINT_GRUPO_20_V1\TPINT_GRUPO_20\Vistas\bin\roslyn\Microsoft.CodeAnalysis.CSharp.dll
+D:\Usuario\Downloads\TPINT_GRUPO_20_V1\TPINT_GRUPO_20\Vistas\bin\roslyn\Microsoft.CodeAnalysis.CSharp.Scripting.dll
+D:\Usuario\Downloads\TPINT_GRUPO_20_V1\TPINT_GRUPO_20\Vistas\bin\roslyn\Microsoft.CodeAnalysis.dll
+D:\Usuario\Downloads\TPINT_GRUPO_20_V1\TPINT_GRUPO_20\Vistas\bin\roslyn\Microsoft.CodeAnalysis.Scripting.dll
+D:\Usuario\Downloads\TPINT_GRUPO_20_V1\TPINT_GRUPO_20\Vistas\bin\roslyn\Microsoft.CodeAnalysis.VisualBasic.dll
+D:\Usuario\Downloads\TPINT_GRUPO_20_V1\TPINT_GRUPO_20\Vistas\bin\roslyn\Microsoft.CSharp.Core.targets
+D:\Usuario\Downloads\TPINT_GRUPO_20_V1\TPINT_GRUPO_20\Vistas\bin\roslyn\Microsoft.DiaSymReader.Native.amd64.dll
+D:\Usuario\Downloads\TPINT_GRUPO_20_V1\TPINT_GRUPO_20\Vistas\bin\roslyn\Microsoft.DiaSymReader.Native.x86.dll
+D:\Usuario\Downloads\TPINT_GRUPO_20_V1\TPINT_GRUPO_20\Vistas\bin\roslyn\Microsoft.Managed.Core.targets
+D:\Usuario\Downloads\TPINT_GRUPO_20_V1\TPINT_GRUPO_20\Vistas\bin\roslyn\Microsoft.VisualBasic.Core.targets
+D:\Usuario\Downloads\TPINT_GRUPO_20_V1\TPINT_GRUPO_20\Vistas\bin\roslyn\Microsoft.Win32.Primitives.dll
+D:\Usuario\Downloads\TPINT_GRUPO_20_V1\TPINT_GRUPO_20\Vistas\bin\roslyn\System.AppContext.dll
+D:\Usuario\Downloads\TPINT_GRUPO_20_V1\TPINT_GRUPO_20\Vistas\bin\roslyn\System.Collections.Immutable.dll
+D:\Usuario\Downloads\TPINT_GRUPO_20_V1\TPINT_GRUPO_20\Vistas\bin\roslyn\System.Console.dll
+D:\Usuario\Downloads\TPINT_GRUPO_20_V1\TPINT_GRUPO_20\Vistas\bin\roslyn\System.Diagnostics.DiagnosticSource.dll
+D:\Usuario\Downloads\TPINT_GRUPO_20_V1\TPINT_GRUPO_20\Vistas\bin\roslyn\System.Diagnostics.FileVersionInfo.dll
+D:\Usuario\Downloads\TPINT_GRUPO_20_V1\TPINT_GRUPO_20\Vistas\bin\roslyn\System.Diagnostics.StackTrace.dll
+D:\Usuario\Downloads\TPINT_GRUPO_20_V1\TPINT_GRUPO_20\Vistas\bin\roslyn\System.Globalization.Calendars.dll
+D:\Usuario\Downloads\TPINT_GRUPO_20_V1\TPINT_GRUPO_20\Vistas\bin\roslyn\System.IO.Compression.dll
+D:\Usuario\Downloads\TPINT_GRUPO_20_V1\TPINT_GRUPO_20\Vistas\bin\roslyn\System.IO.Compression.ZipFile.dll
+D:\Usuario\Downloads\TPINT_GRUPO_20_V1\TPINT_GRUPO_20\Vistas\bin\roslyn\System.IO.FileSystem.dll
+D:\Usuario\Downloads\TPINT_GRUPO_20_V1\TPINT_GRUPO_20\Vistas\bin\roslyn\System.IO.FileSystem.Primitives.dll
+D:\Usuario\Downloads\TPINT_GRUPO_20_V1\TPINT_GRUPO_20\Vistas\bin\roslyn\System.Net.Http.dll
+D:\Usuario\Downloads\TPINT_GRUPO_20_V1\TPINT_GRUPO_20\Vistas\bin\roslyn\System.Net.Sockets.dll
+D:\Usuario\Downloads\TPINT_GRUPO_20_V1\TPINT_GRUPO_20\Vistas\bin\roslyn\System.Reflection.Metadata.dll
+D:\Usuario\Downloads\TPINT_GRUPO_20_V1\TPINT_GRUPO_20\Vistas\bin\roslyn\System.Runtime.InteropServices.RuntimeInformation.dll
+D:\Usuario\Downloads\TPINT_GRUPO_20_V1\TPINT_GRUPO_20\Vistas\bin\roslyn\System.Security.Cryptography.Algorithms.dll
+D:\Usuario\Downloads\TPINT_GRUPO_20_V1\TPINT_GRUPO_20\Vistas\bin\roslyn\System.Security.Cryptography.Encoding.dll
+D:\Usuario\Downloads\TPINT_GRUPO_20_V1\TPINT_GRUPO_20\Vistas\bin\roslyn\System.Security.Cryptography.Primitives.dll
+D:\Usuario\Downloads\TPINT_GRUPO_20_V1\TPINT_GRUPO_20\Vistas\bin\roslyn\System.Security.Cryptography.X509Certificates.dll
+D:\Usuario\Downloads\TPINT_GRUPO_20_V1\TPINT_GRUPO_20\Vistas\bin\roslyn\System.Text.Encoding.CodePages.dll
+D:\Usuario\Downloads\TPINT_GRUPO_20_V1\TPINT_GRUPO_20\Vistas\bin\roslyn\System.Threading.Tasks.Extensions.dll
+D:\Usuario\Downloads\TPINT_GRUPO_20_V1\TPINT_GRUPO_20\Vistas\bin\roslyn\System.ValueTuple.dll
+D:\Usuario\Downloads\TPINT_GRUPO_20_V1\TPINT_GRUPO_20\Vistas\bin\roslyn\System.Xml.ReaderWriter.dll
+D:\Usuario\Downloads\TPINT_GRUPO_20_V1\TPINT_GRUPO_20\Vistas\bin\roslyn\System.Xml.XmlDocument.dll
+D:\Usuario\Downloads\TPINT_GRUPO_20_V1\TPINT_GRUPO_20\Vistas\bin\roslyn\System.Xml.XPath.dll
+D:\Usuario\Downloads\TPINT_GRUPO_20_V1\TPINT_GRUPO_20\Vistas\bin\roslyn\System.Xml.XPath.XDocument.dll
+D:\Usuario\Downloads\TPINT_GRUPO_20_V1\TPINT_GRUPO_20\Vistas\bin\roslyn\vbc.exe
+D:\Usuario\Downloads\TPINT_GRUPO_20_V1\TPINT_GRUPO_20\Vistas\bin\roslyn\vbc.exe.config
+D:\Usuario\Downloads\TPINT_GRUPO_20_V1\TPINT_GRUPO_20\Vistas\bin\roslyn\vbc.rsp
+D:\Usuario\Downloads\TPINT_GRUPO_20_V1\TPINT_GRUPO_20\Vistas\bin\roslyn\VBCSCompiler.exe
+D:\Usuario\Downloads\TPINT_GRUPO_20_V1\TPINT_GRUPO_20\Vistas\bin\roslyn\VBCSCompiler.exe.config
+D:\Usuario\Downloads\TPINT_GRUPO_20_V1\TPINT_GRUPO_20\Vistas\bin\Entidades.dll
+D:\Usuario\Downloads\TPINT_GRUPO_20_V1\TPINT_GRUPO_20\Vistas\bin\Microsoft.CodeDom.Providers.DotNetCompilerPlatform.dll
+D:\Usuario\Downloads\TPINT_GRUPO_20_V1\TPINT_GRUPO_20\Vistas\bin\Negocio.dll
+D:\Usuario\Downloads\TPINT_GRUPO_20_V1\TPINT_GRUPO_20\Vistas\bin\Datos.dll
+D:\Usuario\Downloads\TPINT_GRUPO_20_V1\TPINT_GRUPO_20\Vistas\bin\Entidades.pdb
+D:\Usuario\Downloads\TPINT_GRUPO_20_V1\TPINT_GRUPO_20\Vistas\bin\Negocio.pdb
+D:\Usuario\Downloads\TPINT_GRUPO_20_V1\TPINT_GRUPO_20\Vistas\bin\Microsoft.CodeDom.Providers.DotNetCompilerPlatform.xml
+D:\Usuario\Downloads\TPINT_GRUPO_20_V1\TPINT_GRUPO_20\Vistas\bin\Datos.pdb
+D:\Usuario\Downloads\TPINT_GRUPO_20_V1\TPINT_GRUPO_20\Vistas\obj\Debug\Vistas.csproj.AssemblyReference.cache
+D:\Usuario\Downloads\TPINT_GRUPO_20_V1\TPINT_GRUPO_20\Vistas\obj\Debug\Vistas.csproj.CoreCompileInputs.cache
+D:\Usuario\Downloads\TPINT_GRUPO_20_V1\TPINT_GRUPO_20\Vistas\obj\Debug\Vistas.csproj.Up2Date
+D:\Usuario\Downloads\TPINT_GRUPO_20_V1\TPINT_GRUPO_20\Vistas\obj\Debug\Vistas.dll
+D:\Usuario\Downloads\TPINT_GRUPO_20_V1\TPINT_GRUPO_20\Vistas\obj\Debug\Vistas.pdb
+D:\Usuario\Downloads\TPINT_GRUPO_20_V1\TPINT_GRUPO_20_V1\TPINT_GRUPO_20\Vistas\bin\Vistas.dll.config
+D:\Usuario\Downloads\TPINT_GRUPO_20_V1\TPINT_GRUPO_20_V1\TPINT_GRUPO_20\Vistas\bin\Vistas.dll
+D:\Usuario\Downloads\TPINT_GRUPO_20_V1\TPINT_GRUPO_20_V1\TPINT_GRUPO_20\Vistas\bin\Vistas.pdb
+D:\Usuario\Downloads\TPINT_GRUPO_20_V1\TPINT_GRUPO_20_V1\TPINT_GRUPO_20\Vistas\bin\roslyn\csc.exe
+D:\Usuario\Downloads\TPINT_GRUPO_20_V1\TPINT_GRUPO_20_V1\TPINT_GRUPO_20\Vistas\bin\roslyn\csc.exe.config
+D:\Usuario\Downloads\TPINT_GRUPO_20_V1\TPINT_GRUPO_20_V1\TPINT_GRUPO_20\Vistas\bin\roslyn\csc.rsp
+D:\Usuario\Downloads\TPINT_GRUPO_20_V1\TPINT_GRUPO_20_V1\TPINT_GRUPO_20\Vistas\bin\roslyn\csi.exe
+D:\Usuario\Downloads\TPINT_GRUPO_20_V1\TPINT_GRUPO_20_V1\TPINT_GRUPO_20\Vistas\bin\roslyn\csi.exe.config
+D:\Usuario\Downloads\TPINT_GRUPO_20_V1\TPINT_GRUPO_20_V1\TPINT_GRUPO_20\Vistas\bin\roslyn\csi.rsp
+D:\Usuario\Downloads\TPINT_GRUPO_20_V1\TPINT_GRUPO_20_V1\TPINT_GRUPO_20\Vistas\bin\roslyn\Microsoft.Build.Tasks.CodeAnalysis.dll
+D:\Usuario\Downloads\TPINT_GRUPO_20_V1\TPINT_GRUPO_20_V1\TPINT_GRUPO_20\Vistas\bin\roslyn\Microsoft.CodeAnalysis.CSharp.dll
+D:\Usuario\Downloads\TPINT_GRUPO_20_V1\TPINT_GRUPO_20_V1\TPINT_GRUPO_20\Vistas\bin\roslyn\Microsoft.CodeAnalysis.CSharp.Scripting.dll
+D:\Usuario\Downloads\TPINT_GRUPO_20_V1\TPINT_GRUPO_20_V1\TPINT_GRUPO_20\Vistas\bin\roslyn\Microsoft.CodeAnalysis.dll
+D:\Usuario\Downloads\TPINT_GRUPO_20_V1\TPINT_GRUPO_20_V1\TPINT_GRUPO_20\Vistas\bin\roslyn\Microsoft.CodeAnalysis.Scripting.dll
+D:\Usuario\Downloads\TPINT_GRUPO_20_V1\TPINT_GRUPO_20_V1\TPINT_GRUPO_20\Vistas\bin\roslyn\Microsoft.CodeAnalysis.VisualBasic.dll
+D:\Usuario\Downloads\TPINT_GRUPO_20_V1\TPINT_GRUPO_20_V1\TPINT_GRUPO_20\Vistas\bin\roslyn\Microsoft.CSharp.Core.targets
+D:\Usuario\Downloads\TPINT_GRUPO_20_V1\TPINT_GRUPO_20_V1\TPINT_GRUPO_20\Vistas\bin\roslyn\Microsoft.DiaSymReader.Native.amd64.dll
+D:\Usuario\Downloads\TPINT_GRUPO_20_V1\TPINT_GRUPO_20_V1\TPINT_GRUPO_20\Vistas\bin\roslyn\Microsoft.DiaSymReader.Native.x86.dll
+D:\Usuario\Downloads\TPINT_GRUPO_20_V1\TPINT_GRUPO_20_V1\TPINT_GRUPO_20\Vistas\bin\roslyn\Microsoft.Managed.Core.targets
+D:\Usuario\Downloads\TPINT_GRUPO_20_V1\TPINT_GRUPO_20_V1\TPINT_GRUPO_20\Vistas\bin\roslyn\Microsoft.VisualBasic.Core.targets
+D:\Usuario\Downloads\TPINT_GRUPO_20_V1\TPINT_GRUPO_20_V1\TPINT_GRUPO_20\Vistas\bin\roslyn\Microsoft.Win32.Primitives.dll
+D:\Usuario\Downloads\TPINT_GRUPO_20_V1\TPINT_GRUPO_20_V1\TPINT_GRUPO_20\Vistas\bin\roslyn\System.AppContext.dll
+D:\Usuario\Downloads\TPINT_GRUPO_20_V1\TPINT_GRUPO_20_V1\TPINT_GRUPO_20\Vistas\bin\roslyn\System.Collections.Immutable.dll
+D:\Usuario\Downloads\TPINT_GRUPO_20_V1\TPINT_GRUPO_20_V1\TPINT_GRUPO_20\Vistas\bin\roslyn\System.Console.dll
+D:\Usuario\Downloads\TPINT_GRUPO_20_V1\TPINT_GRUPO_20_V1\TPINT_GRUPO_20\Vistas\bin\roslyn\System.Diagnostics.DiagnosticSource.dll
+D:\Usuario\Downloads\TPINT_GRUPO_20_V1\TPINT_GRUPO_20_V1\TPINT_GRUPO_20\Vistas\bin\roslyn\System.Diagnostics.FileVersionInfo.dll
+D:\Usuario\Downloads\TPINT_GRUPO_20_V1\TPINT_GRUPO_20_V1\TPINT_GRUPO_20\Vistas\bin\roslyn\System.Diagnostics.StackTrace.dll
+D:\Usuario\Downloads\TPINT_GRUPO_20_V1\TPINT_GRUPO_20_V1\TPINT_GRUPO_20\Vistas\bin\roslyn\System.Globalization.Calendars.dll
+D:\Usuario\Downloads\TPINT_GRUPO_20_V1\TPINT_GRUPO_20_V1\TPINT_GRUPO_20\Vistas\bin\roslyn\System.IO.Compression.dll
+D:\Usuario\Downloads\TPINT_GRUPO_20_V1\TPINT_GRUPO_20_V1\TPINT_GRUPO_20\Vistas\bin\roslyn\System.IO.Compression.ZipFile.dll
+D:\Usuario\Downloads\TPINT_GRUPO_20_V1\TPINT_GRUPO_20_V1\TPINT_GRUPO_20\Vistas\bin\roslyn\System.IO.FileSystem.dll
+D:\Usuario\Downloads\TPINT_GRUPO_20_V1\TPINT_GRUPO_20_V1\TPINT_GRUPO_20\Vistas\bin\roslyn\System.IO.FileSystem.Primitives.dll
+D:\Usuario\Downloads\TPINT_GRUPO_20_V1\TPINT_GRUPO_20_V1\TPINT_GRUPO_20\Vistas\bin\roslyn\System.Net.Http.dll
+D:\Usuario\Downloads\TPINT_GRUPO_20_V1\TPINT_GRUPO_20_V1\TPINT_GRUPO_20\Vistas\bin\roslyn\System.Net.Sockets.dll
+D:\Usuario\Downloads\TPINT_GRUPO_20_V1\TPINT_GRUPO_20_V1\TPINT_GRUPO_20\Vistas\bin\roslyn\System.Reflection.Metadata.dll
+D:\Usuario\Downloads\TPINT_GRUPO_20_V1\TPINT_GRUPO_20_V1\TPINT_GRUPO_20\Vistas\bin\roslyn\System.Runtime.InteropServices.RuntimeInformation.dll
+D:\Usuario\Downloads\TPINT_GRUPO_20_V1\TPINT_GRUPO_20_V1\TPINT_GRUPO_20\Vistas\bin\roslyn\System.Security.Cryptography.Algorithms.dll
+D:\Usuario\Downloads\TPINT_GRUPO_20_V1\TPINT_GRUPO_20_V1\TPINT_GRUPO_20\Vistas\bin\roslyn\System.Security.Cryptography.Encoding.dll
+D:\Usuario\Downloads\TPINT_GRUPO_20_V1\TPINT_GRUPO_20_V1\TPINT_GRUPO_20\Vistas\bin\roslyn\System.Security.Cryptography.Primitives.dll
+D:\Usuario\Downloads\TPINT_GRUPO_20_V1\TPINT_GRUPO_20_V1\TPINT_GRUPO_20\Vistas\bin\roslyn\System.Security.Cryptography.X509Certificates.dll
+D:\Usuario\Downloads\TPINT_GRUPO_20_V1\TPINT_GRUPO_20_V1\TPINT_GRUPO_20\Vistas\bin\roslyn\System.Text.Encoding.CodePages.dll
+D:\Usuario\Downloads\TPINT_GRUPO_20_V1\TPINT_GRUPO_20_V1\TPINT_GRUPO_20\Vistas\bin\roslyn\System.Threading.Tasks.Extensions.dll
+D:\Usuario\Downloads\TPINT_GRUPO_20_V1\TPINT_GRUPO_20_V1\TPINT_GRUPO_20\Vistas\bin\roslyn\System.ValueTuple.dll
+D:\Usuario\Downloads\TPINT_GRUPO_20_V1\TPINT_GRUPO_20_V1\TPINT_GRUPO_20\Vistas\bin\roslyn\System.Xml.ReaderWriter.dll
+D:\Usuario\Downloads\TPINT_GRUPO_20_V1\TPINT_GRUPO_20_V1\TPINT_GRUPO_20\Vistas\bin\roslyn\System.Xml.XmlDocument.dll
+D:\Usuario\Downloads\TPINT_GRUPO_20_V1\TPINT_GRUPO_20_V1\TPINT_GRUPO_20\Vistas\bin\roslyn\System.Xml.XPath.dll
+D:\Usuario\Downloads\TPINT_GRUPO_20_V1\TPINT_GRUPO_20_V1\TPINT_GRUPO_20\Vistas\bin\roslyn\System.Xml.XPath.XDocument.dll
+D:\Usuario\Downloads\TPINT_GRUPO_20_V1\TPINT_GRUPO_20_V1\TPINT_GRUPO_20\Vistas\bin\roslyn\vbc.exe
+D:\Usuario\Downloads\TPINT_GRUPO_20_V1\TPINT_GRUPO_20_V1\TPINT_GRUPO_20\Vistas\bin\roslyn\vbc.exe.config
+D:\Usuario\Downloads\TPINT_GRUPO_20_V1\TPINT_GRUPO_20_V1\TPINT_GRUPO_20\Vistas\bin\roslyn\vbc.rsp
+D:\Usuario\Downloads\TPINT_GRUPO_20_V1\TPINT_GRUPO_20_V1\TPINT_GRUPO_20\Vistas\bin\roslyn\VBCSCompiler.exe
+D:\Usuario\Downloads\TPINT_GRUPO_20_V1\TPINT_GRUPO_20_V1\TPINT_GRUPO_20\Vistas\bin\roslyn\VBCSCompiler.exe.config
+D:\Usuario\Downloads\TPINT_GRUPO_20_V1\TPINT_GRUPO_20_V1\TPINT_GRUPO_20\Vistas\bin\Entidades.dll
+D:\Usuario\Downloads\TPINT_GRUPO_20_V1\TPINT_GRUPO_20_V1\TPINT_GRUPO_20\Vistas\bin\Microsoft.CodeDom.Providers.DotNetCompilerPlatform.dll
+D:\Usuario\Downloads\TPINT_GRUPO_20_V1\TPINT_GRUPO_20_V1\TPINT_GRUPO_20\Vistas\bin\Negocio.dll
+D:\Usuario\Downloads\TPINT_GRUPO_20_V1\TPINT_GRUPO_20_V1\TPINT_GRUPO_20\Vistas\bin\Datos.dll
+D:\Usuario\Downloads\TPINT_GRUPO_20_V1\TPINT_GRUPO_20_V1\TPINT_GRUPO_20\Vistas\bin\Entidades.pdb
+D:\Usuario\Downloads\TPINT_GRUPO_20_V1\TPINT_GRUPO_20_V1\TPINT_GRUPO_20\Vistas\bin\Negocio.pdb
+D:\Usuario\Downloads\TPINT_GRUPO_20_V1\TPINT_GRUPO_20_V1\TPINT_GRUPO_20\Vistas\bin\Microsoft.CodeDom.Providers.DotNetCompilerPlatform.xml
+D:\Usuario\Downloads\TPINT_GRUPO_20_V1\TPINT_GRUPO_20_V1\TPINT_GRUPO_20\Vistas\bin\Datos.pdb
+D:\Usuario\Downloads\TPINT_GRUPO_20_V1\TPINT_GRUPO_20_V1\TPINT_GRUPO_20\Vistas\obj\Debug\Vistas.csproj.AssemblyReference.cache
+D:\Usuario\Downloads\TPINT_GRUPO_20_V1\TPINT_GRUPO_20_V1\TPINT_GRUPO_20\Vistas\obj\Debug\Vistas.csproj.CoreCompileInputs.cache
+D:\Usuario\Downloads\TPINT_GRUPO_20_V1\TPINT_GRUPO_20_V1\TPINT_GRUPO_20\Vistas\obj\Debug\Vistas.csproj.Up2Date
+D:\Usuario\Downloads\TPINT_GRUPO_20_V1\TPINT_GRUPO_20_V1\TPINT_GRUPO_20\Vistas\obj\Debug\Vistas.dll
+D:\Usuario\Downloads\TPINT_GRUPO_20_V1\TPINT_GRUPO_20_V1\TPINT_GRUPO_20\Vistas\obj\Debug\Vistas.pdb
+C:\Users\rmbar\Desktop\Isa\TPINT_GRUPO_20\Vistas\obj\Debug\Vistas.csproj.AssemblyReference.cache
+C:\Users\rmbar\Desktop\Isa\TPINT_GRUPO_20\Vistas\obj\Debug\Vistas.csproj.CoreCompileInputs.cache
+C:\Users\rmbar\Desktop\Isa\TPINT_GRUPO_20\Vistas\obj\Debug\Vistas.dll
+C:\Users\rmbar\Desktop\Isa\TPINT_GRUPO_20\Vistas\obj\Debug\Vistas.pdb
+C:\Users\rmbar\Desktop\Isa\TPINT_GRUPO_20\Vistas\bin\Vistas.dll.config
+C:\Users\rmbar\Desktop\Isa\TPINT_GRUPO_20\Vistas\bin\Vistas.dll
+C:\Users\rmbar\Desktop\Isa\TPINT_GRUPO_20\Vistas\bin\Vistas.pdb
+C:\Users\rmbar\Desktop\Isa\TPINT_GRUPO_20\Vistas\bin\roslyn\csc.exe
+C:\Users\rmbar\Desktop\Isa\TPINT_GRUPO_20\Vistas\bin\roslyn\csc.exe.config
+C:\Users\rmbar\Desktop\Isa\TPINT_GRUPO_20\Vistas\bin\roslyn\csc.rsp
+C:\Users\rmbar\Desktop\Isa\TPINT_GRUPO_20\Vistas\bin\roslyn\csi.exe
+C:\Users\rmbar\Desktop\Isa\TPINT_GRUPO_20\Vistas\bin\roslyn\csi.exe.config
+C:\Users\rmbar\Desktop\Isa\TPINT_GRUPO_20\Vistas\bin\roslyn\csi.rsp
+C:\Users\rmbar\Desktop\Isa\TPINT_GRUPO_20\Vistas\bin\roslyn\Microsoft.Build.Tasks.CodeAnalysis.dll
+C:\Users\rmbar\Desktop\Isa\TPINT_GRUPO_20\Vistas\bin\roslyn\Microsoft.CodeAnalysis.CSharp.dll
+C:\Users\rmbar\Desktop\Isa\TPINT_GRUPO_20\Vistas\bin\roslyn\Microsoft.CodeAnalysis.CSharp.Scripting.dll
+C:\Users\rmbar\Desktop\Isa\TPINT_GRUPO_20\Vistas\bin\roslyn\Microsoft.CodeAnalysis.dll
+C:\Users\rmbar\Desktop\Isa\TPINT_GRUPO_20\Vistas\bin\roslyn\Microsoft.CodeAnalysis.Scripting.dll
+C:\Users\rmbar\Desktop\Isa\TPINT_GRUPO_20\Vistas\bin\roslyn\Microsoft.CodeAnalysis.VisualBasic.dll
+C:\Users\rmbar\Desktop\Isa\TPINT_GRUPO_20\Vistas\bin\roslyn\Microsoft.CSharp.Core.targets
+C:\Users\rmbar\Desktop\Isa\TPINT_GRUPO_20\Vistas\bin\roslyn\Microsoft.DiaSymReader.Native.amd64.dll
+C:\Users\rmbar\Desktop\Isa\TPINT_GRUPO_20\Vistas\bin\roslyn\Microsoft.DiaSymReader.Native.x86.dll
+C:\Users\rmbar\Desktop\Isa\TPINT_GRUPO_20\Vistas\bin\roslyn\Microsoft.Managed.Core.targets
+C:\Users\rmbar\Desktop\Isa\TPINT_GRUPO_20\Vistas\bin\roslyn\Microsoft.VisualBasic.Core.targets
+C:\Users\rmbar\Desktop\Isa\TPINT_GRUPO_20\Vistas\bin\roslyn\Microsoft.Win32.Primitives.dll
+C:\Users\rmbar\Desktop\Isa\TPINT_GRUPO_20\Vistas\bin\roslyn\System.AppContext.dll
+C:\Users\rmbar\Desktop\Isa\TPINT_GRUPO_20\Vistas\bin\roslyn\System.Collections.Immutable.dll
+C:\Users\rmbar\Desktop\Isa\TPINT_GRUPO_20\Vistas\bin\roslyn\System.Console.dll
+C:\Users\rmbar\Desktop\Isa\TPINT_GRUPO_20\Vistas\bin\roslyn\System.Diagnostics.DiagnosticSource.dll
+C:\Users\rmbar\Desktop\Isa\TPINT_GRUPO_20\Vistas\bin\roslyn\System.Diagnostics.FileVersionInfo.dll
+C:\Users\rmbar\Desktop\Isa\TPINT_GRUPO_20\Vistas\bin\roslyn\System.Diagnostics.StackTrace.dll
+C:\Users\rmbar\Desktop\Isa\TPINT_GRUPO_20\Vistas\bin\roslyn\System.Globalization.Calendars.dll
+C:\Users\rmbar\Desktop\Isa\TPINT_GRUPO_20\Vistas\bin\roslyn\System.IO.Compression.dll
+C:\Users\rmbar\Desktop\Isa\TPINT_GRUPO_20\Vistas\bin\roslyn\System.IO.Compression.ZipFile.dll
+C:\Users\rmbar\Desktop\Isa\TPINT_GRUPO_20\Vistas\bin\roslyn\System.IO.FileSystem.dll
+C:\Users\rmbar\Desktop\Isa\TPINT_GRUPO_20\Vistas\bin\roslyn\System.IO.FileSystem.Primitives.dll
+C:\Users\rmbar\Desktop\Isa\TPINT_GRUPO_20\Vistas\bin\roslyn\System.Net.Http.dll
+C:\Users\rmbar\Desktop\Isa\TPINT_GRUPO_20\Vistas\bin\roslyn\System.Net.Sockets.dll
+C:\Users\rmbar\Desktop\Isa\TPINT_GRUPO_20\Vistas\bin\roslyn\System.Reflection.Metadata.dll
+C:\Users\rmbar\Desktop\Isa\TPINT_GRUPO_20\Vistas\bin\roslyn\System.Runtime.InteropServices.RuntimeInformation.dll
+C:\Users\rmbar\Desktop\Isa\TPINT_GRUPO_20\Vistas\bin\roslyn\System.Security.Cryptography.Algorithms.dll
+C:\Users\rmbar\Desktop\Isa\TPINT_GRUPO_20\Vistas\bin\roslyn\System.Security.Cryptography.Encoding.dll
+C:\Users\rmbar\Desktop\Isa\TPINT_GRUPO_20\Vistas\bin\roslyn\System.Security.Cryptography.Primitives.dll
+C:\Users\rmbar\Desktop\Isa\TPINT_GRUPO_20\Vistas\bin\roslyn\System.Security.Cryptography.X509Certificates.dll
+C:\Users\rmbar\Desktop\Isa\TPINT_GRUPO_20\Vistas\bin\roslyn\System.Text.Encoding.CodePages.dll
+C:\Users\rmbar\Desktop\Isa\TPINT_GRUPO_20\Vistas\bin\roslyn\System.Threading.Tasks.Extensions.dll
+C:\Users\rmbar\Desktop\Isa\TPINT_GRUPO_20\Vistas\bin\roslyn\System.ValueTuple.dll
+C:\Users\rmbar\Desktop\Isa\TPINT_GRUPO_20\Vistas\bin\roslyn\System.Xml.ReaderWriter.dll
+C:\Users\rmbar\Desktop\Isa\TPINT_GRUPO_20\Vistas\bin\roslyn\System.Xml.XmlDocument.dll
+C:\Users\rmbar\Desktop\Isa\TPINT_GRUPO_20\Vistas\bin\roslyn\System.Xml.XPath.dll
+C:\Users\rmbar\Desktop\Isa\TPINT_GRUPO_20\Vistas\bin\roslyn\System.Xml.XPath.XDocument.dll
+C:\Users\rmbar\Desktop\Isa\TPINT_GRUPO_20\Vistas\bin\roslyn\vbc.exe
+C:\Users\rmbar\Desktop\Isa\TPINT_GRUPO_20\Vistas\bin\roslyn\vbc.exe.config
+C:\Users\rmbar\Desktop\Isa\TPINT_GRUPO_20\Vistas\bin\roslyn\vbc.rsp
+C:\Users\rmbar\Desktop\Isa\TPINT_GRUPO_20\Vistas\bin\roslyn\VBCSCompiler.exe
+C:\Users\rmbar\Desktop\Isa\TPINT_GRUPO_20\Vistas\bin\roslyn\VBCSCompiler.exe.config
+C:\Users\rmbar\Desktop\Isa\TPINT_GRUPO_20\Vistas\bin\Entidades.dll
+C:\Users\rmbar\Desktop\Isa\TPINT_GRUPO_20\Vistas\bin\Microsoft.CodeDom.Providers.DotNetCompilerPlatform.dll
+C:\Users\rmbar\Desktop\Isa\TPINT_GRUPO_20\Vistas\bin\Negocio.dll
+C:\Users\rmbar\Desktop\Isa\TPINT_GRUPO_20\Vistas\bin\Datos.dll
+C:\Users\rmbar\Desktop\Isa\TPINT_GRUPO_20\Vistas\bin\Entidades.pdb
+C:\Users\rmbar\Desktop\Isa\TPINT_GRUPO_20\Vistas\bin\Negocio.pdb
+C:\Users\rmbar\Desktop\Isa\TPINT_GRUPO_20\Vistas\bin\Microsoft.CodeDom.Providers.DotNetCompilerPlatform.xml
+C:\Users\rmbar\Desktop\Isa\TPINT_GRUPO_20\Vistas\bin\Datos.pdb
+C:\Users\rmbar\Desktop\Isa\TPINT_GRUPO_20\Vistas\obj\Debug\Vistas.csproj.Up2Date
+C:\Users\thewa\OneDrive\Escritorio\Nueva carpeta\TPINT_GRUPO_20\Vistas\bin\Vistas.dll.config
+C:\Users\thewa\OneDrive\Escritorio\Nueva carpeta\TPINT_GRUPO_20\Vistas\bin\Vistas.dll
+C:\Users\thewa\OneDrive\Escritorio\Nueva carpeta\TPINT_GRUPO_20\Vistas\bin\Vistas.pdb
+C:\Users\thewa\OneDrive\Escritorio\Nueva carpeta\TPINT_GRUPO_20\Vistas\bin\roslyn\csc.exe
+C:\Users\thewa\OneDrive\Escritorio\Nueva carpeta\TPINT_GRUPO_20\Vistas\bin\roslyn\csc.exe.config
+C:\Users\thewa\OneDrive\Escritorio\Nueva carpeta\TPINT_GRUPO_20\Vistas\bin\roslyn\csc.rsp
+C:\Users\thewa\OneDrive\Escritorio\Nueva carpeta\TPINT_GRUPO_20\Vistas\bin\roslyn\csi.exe
+C:\Users\thewa\OneDrive\Escritorio\Nueva carpeta\TPINT_GRUPO_20\Vistas\bin\roslyn\csi.exe.config
+C:\Users\thewa\OneDrive\Escritorio\Nueva carpeta\TPINT_GRUPO_20\Vistas\bin\roslyn\csi.rsp
+C:\Users\thewa\OneDrive\Escritorio\Nueva carpeta\TPINT_GRUPO_20\Vistas\bin\roslyn\Microsoft.Build.Tasks.CodeAnalysis.dll
+C:\Users\thewa\OneDrive\Escritorio\Nueva carpeta\TPINT_GRUPO_20\Vistas\bin\roslyn\Microsoft.CodeAnalysis.CSharp.dll
+C:\Users\thewa\OneDrive\Escritorio\Nueva carpeta\TPINT_GRUPO_20\Vistas\bin\roslyn\Microsoft.CodeAnalysis.CSharp.Scripting.dll
+C:\Users\thewa\OneDrive\Escritorio\Nueva carpeta\TPINT_GRUPO_20\Vistas\bin\roslyn\Microsoft.CodeAnalysis.dll
+C:\Users\thewa\OneDrive\Escritorio\Nueva carpeta\TPINT_GRUPO_20\Vistas\bin\roslyn\Microsoft.CodeAnalysis.Scripting.dll
+C:\Users\thewa\OneDrive\Escritorio\Nueva carpeta\TPINT_GRUPO_20\Vistas\bin\roslyn\Microsoft.CodeAnalysis.VisualBasic.dll
+C:\Users\thewa\OneDrive\Escritorio\Nueva carpeta\TPINT_GRUPO_20\Vistas\bin\roslyn\Microsoft.CSharp.Core.targets
+C:\Users\thewa\OneDrive\Escritorio\Nueva carpeta\TPINT_GRUPO_20\Vistas\bin\roslyn\Microsoft.DiaSymReader.Native.amd64.dll
+C:\Users\thewa\OneDrive\Escritorio\Nueva carpeta\TPINT_GRUPO_20\Vistas\bin\roslyn\Microsoft.DiaSymReader.Native.x86.dll
+C:\Users\thewa\OneDrive\Escritorio\Nueva carpeta\TPINT_GRUPO_20\Vistas\bin\roslyn\Microsoft.Managed.Core.targets
+C:\Users\thewa\OneDrive\Escritorio\Nueva carpeta\TPINT_GRUPO_20\Vistas\bin\roslyn\Microsoft.VisualBasic.Core.targets
+C:\Users\thewa\OneDrive\Escritorio\Nueva carpeta\TPINT_GRUPO_20\Vistas\bin\roslyn\Microsoft.Win32.Primitives.dll
+C:\Users\thewa\OneDrive\Escritorio\Nueva carpeta\TPINT_GRUPO_20\Vistas\bin\roslyn\System.AppContext.dll
+C:\Users\thewa\OneDrive\Escritorio\Nueva carpeta\TPINT_GRUPO_20\Vistas\bin\roslyn\System.Collections.Immutable.dll
+C:\Users\thewa\OneDrive\Escritorio\Nueva carpeta\TPINT_GRUPO_20\Vistas\bin\roslyn\System.Console.dll
+C:\Users\thewa\OneDrive\Escritorio\Nueva carpeta\TPINT_GRUPO_20\Vistas\bin\roslyn\System.Diagnostics.DiagnosticSource.dll
+C:\Users\thewa\OneDrive\Escritorio\Nueva carpeta\TPINT_GRUPO_20\Vistas\bin\roslyn\System.Diagnostics.FileVersionInfo.dll
+C:\Users\thewa\OneDrive\Escritorio\Nueva carpeta\TPINT_GRUPO_20\Vistas\bin\roslyn\System.Diagnostics.StackTrace.dll
+C:\Users\thewa\OneDrive\Escritorio\Nueva carpeta\TPINT_GRUPO_20\Vistas\bin\roslyn\System.Globalization.Calendars.dll
+C:\Users\thewa\OneDrive\Escritorio\Nueva carpeta\TPINT_GRUPO_20\Vistas\bin\roslyn\System.IO.Compression.dll
+C:\Users\thewa\OneDrive\Escritorio\Nueva carpeta\TPINT_GRUPO_20\Vistas\bin\roslyn\System.IO.Compression.ZipFile.dll
+C:\Users\thewa\OneDrive\Escritorio\Nueva carpeta\TPINT_GRUPO_20\Vistas\bin\roslyn\System.IO.FileSystem.dll
+C:\Users\thewa\OneDrive\Escritorio\Nueva carpeta\TPINT_GRUPO_20\Vistas\bin\roslyn\System.IO.FileSystem.Primitives.dll
+C:\Users\thewa\OneDrive\Escritorio\Nueva carpeta\TPINT_GRUPO_20\Vistas\bin\roslyn\System.Net.Http.dll
+C:\Users\thewa\OneDrive\Escritorio\Nueva carpeta\TPINT_GRUPO_20\Vistas\bin\roslyn\System.Net.Sockets.dll
+C:\Users\thewa\OneDrive\Escritorio\Nueva carpeta\TPINT_GRUPO_20\Vistas\bin\roslyn\System.Reflection.Metadata.dll
+C:\Users\thewa\OneDrive\Escritorio\Nueva carpeta\TPINT_GRUPO_20\Vistas\bin\roslyn\System.Runtime.InteropServices.RuntimeInformation.dll
+C:\Users\thewa\OneDrive\Escritorio\Nueva carpeta\TPINT_GRUPO_20\Vistas\bin\roslyn\System.Security.Cryptography.Algorithms.dll
+C:\Users\thewa\OneDrive\Escritorio\Nueva carpeta\TPINT_GRUPO_20\Vistas\bin\roslyn\System.Security.Cryptography.Encoding.dll
+C:\Users\thewa\OneDrive\Escritorio\Nueva carpeta\TPINT_GRUPO_20\Vistas\bin\roslyn\System.Security.Cryptography.Primitives.dll
+C:\Users\thewa\OneDrive\Escritorio\Nueva carpeta\TPINT_GRUPO_20\Vistas\bin\roslyn\System.Security.Cryptography.X509Certificates.dll
+C:\Users\thewa\OneDrive\Escritorio\Nueva carpeta\TPINT_GRUPO_20\Vistas\bin\roslyn\System.Text.Encoding.CodePages.dll
+C:\Users\thewa\OneDrive\Escritorio\Nueva carpeta\TPINT_GRUPO_20\Vistas\bin\roslyn\System.Threading.Tasks.Extensions.dll
+C:\Users\thewa\OneDrive\Escritorio\Nueva carpeta\TPINT_GRUPO_20\Vistas\bin\roslyn\System.ValueTuple.dll
+C:\Users\thewa\OneDrive\Escritorio\Nueva carpeta\TPINT_GRUPO_20\Vistas\bin\roslyn\System.Xml.ReaderWriter.dll
+C:\Users\thewa\OneDrive\Escritorio\Nueva carpeta\TPINT_GRUPO_20\Vistas\bin\roslyn\System.Xml.XmlDocument.dll
+C:\Users\thewa\OneDrive\Escritorio\Nueva carpeta\TPINT_GRUPO_20\Vistas\bin\roslyn\System.Xml.XPath.dll
+C:\Users\thewa\OneDrive\Escritorio\Nueva carpeta\TPINT_GRUPO_20\Vistas\bin\roslyn\System.Xml.XPath.XDocument.dll
+C:\Users\thewa\OneDrive\Escritorio\Nueva carpeta\TPINT_GRUPO_20\Vistas\bin\roslyn\vbc.exe
+C:\Users\thewa\OneDrive\Escritorio\Nueva carpeta\TPINT_GRUPO_20\Vistas\bin\roslyn\vbc.exe.config
+C:\Users\thewa\OneDrive\Escritorio\Nueva carpeta\TPINT_GRUPO_20\Vistas\bin\roslyn\vbc.rsp
+C:\Users\thewa\OneDrive\Escritorio\Nueva carpeta\TPINT_GRUPO_20\Vistas\bin\roslyn\VBCSCompiler.exe
+C:\Users\thewa\OneDrive\Escritorio\Nueva carpeta\TPINT_GRUPO_20\Vistas\bin\roslyn\VBCSCompiler.exe.config
+C:\Users\thewa\OneDrive\Escritorio\Nueva carpeta\TPINT_GRUPO_20\Vistas\bin\Entidades.dll
+C:\Users\thewa\OneDrive\Escritorio\Nueva carpeta\TPINT_GRUPO_20\Vistas\bin\Microsoft.CodeDom.Providers.DotNetCompilerPlatform.dll
+C:\Users\thewa\OneDrive\Escritorio\Nueva carpeta\TPINT_GRUPO_20\Vistas\bin\Negocio.dll
+C:\Users\thewa\OneDrive\Escritorio\Nueva carpeta\TPINT_GRUPO_20\Vistas\bin\Datos.dll
+C:\Users\thewa\OneDrive\Escritorio\Nueva carpeta\TPINT_GRUPO_20\Vistas\bin\Entidades.pdb
+C:\Users\thewa\OneDrive\Escritorio\Nueva carpeta\TPINT_GRUPO_20\Vistas\bin\Negocio.pdb
+C:\Users\thewa\OneDrive\Escritorio\Nueva carpeta\TPINT_GRUPO_20\Vistas\bin\Microsoft.CodeDom.Providers.DotNetCompilerPlatform.xml
+C:\Users\thewa\OneDrive\Escritorio\Nueva carpeta\TPINT_GRUPO_20\Vistas\bin\Datos.pdb
+C:\Users\thewa\OneDrive\Escritorio\Nueva carpeta\TPINT_GRUPO_20\Vistas\obj\Debug\Vistas.csproj.AssemblyReference.cache
+C:\Users\thewa\OneDrive\Escritorio\Nueva carpeta\TPINT_GRUPO_20\Vistas\obj\Debug\Vistas.csproj.CoreCompileInputs.cache
+C:\Users\thewa\OneDrive\Escritorio\Nueva carpeta\TPINT_GRUPO_20\Vistas\obj\Debug\Vistas.csproj.Up2Date
+C:\Users\thewa\OneDrive\Escritorio\Nueva carpeta\TPINT_GRUPO_20\Vistas\obj\Debug\Vistas.dll
+C:\Users\thewa\OneDrive\Escritorio\Nueva carpeta\TPINT_GRUPO_20\Vistas\obj\Debug\Vistas.pdb
+C:\Users\rmbar\Desktop\Bruno\TPINT_GRUPO_20\Vistas\bin\Vistas.dll.config
+C:\Users\rmbar\Desktop\Bruno\TPINT_GRUPO_20\Vistas\bin\Vistas.dll
+C:\Users\rmbar\Desktop\Bruno\TPINT_GRUPO_20\Vistas\bin\Vistas.pdb
+C:\Users\rmbar\Desktop\Bruno\TPINT_GRUPO_20\Vistas\bin\roslyn\csc.exe
+C:\Users\rmbar\Desktop\Bruno\TPINT_GRUPO_20\Vistas\bin\roslyn\csc.exe.config
+C:\Users\rmbar\Desktop\Bruno\TPINT_GRUPO_20\Vistas\bin\roslyn\csc.rsp
+C:\Users\rmbar\Desktop\Bruno\TPINT_GRUPO_20\Vistas\bin\roslyn\csi.exe
+C:\Users\rmbar\Desktop\Bruno\TPINT_GRUPO_20\Vistas\bin\roslyn\csi.exe.config
+C:\Users\rmbar\Desktop\Bruno\TPINT_GRUPO_20\Vistas\bin\roslyn\csi.rsp
+C:\Users\rmbar\Desktop\Bruno\TPINT_GRUPO_20\Vistas\bin\roslyn\Microsoft.Build.Tasks.CodeAnalysis.dll
+C:\Users\rmbar\Desktop\Bruno\TPINT_GRUPO_20\Vistas\bin\roslyn\Microsoft.CodeAnalysis.CSharp.dll
+C:\Users\rmbar\Desktop\Bruno\TPINT_GRUPO_20\Vistas\bin\roslyn\Microsoft.CodeAnalysis.CSharp.Scripting.dll
+C:\Users\rmbar\Desktop\Bruno\TPINT_GRUPO_20\Vistas\bin\roslyn\Microsoft.CodeAnalysis.dll
+C:\Users\rmbar\Desktop\Bruno\TPINT_GRUPO_20\Vistas\bin\roslyn\Microsoft.CodeAnalysis.Scripting.dll
+C:\Users\rmbar\Desktop\Bruno\TPINT_GRUPO_20\Vistas\bin\roslyn\Microsoft.CodeAnalysis.VisualBasic.dll
+C:\Users\rmbar\Desktop\Bruno\TPINT_GRUPO_20\Vistas\bin\roslyn\Microsoft.CSharp.Core.targets
+C:\Users\rmbar\Desktop\Bruno\TPINT_GRUPO_20\Vistas\bin\roslyn\Microsoft.DiaSymReader.Native.amd64.dll
+C:\Users\rmbar\Desktop\Bruno\TPINT_GRUPO_20\Vistas\bin\roslyn\Microsoft.DiaSymReader.Native.x86.dll
+C:\Users\rmbar\Desktop\Bruno\TPINT_GRUPO_20\Vistas\bin\roslyn\Microsoft.Managed.Core.targets
+C:\Users\rmbar\Desktop\Bruno\TPINT_GRUPO_20\Vistas\bin\roslyn\Microsoft.VisualBasic.Core.targets
+C:\Users\rmbar\Desktop\Bruno\TPINT_GRUPO_20\Vistas\bin\roslyn\Microsoft.Win32.Primitives.dll
+C:\Users\rmbar\Desktop\Bruno\TPINT_GRUPO_20\Vistas\bin\roslyn\System.AppContext.dll
+C:\Users\rmbar\Desktop\Bruno\TPINT_GRUPO_20\Vistas\bin\roslyn\System.Collections.Immutable.dll
+C:\Users\rmbar\Desktop\Bruno\TPINT_GRUPO_20\Vistas\bin\roslyn\System.Console.dll
+C:\Users\rmbar\Desktop\Bruno\TPINT_GRUPO_20\Vistas\bin\roslyn\System.Diagnostics.DiagnosticSource.dll
+C:\Users\rmbar\Desktop\Bruno\TPINT_GRUPO_20\Vistas\bin\roslyn\System.Diagnostics.FileVersionInfo.dll
+C:\Users\rmbar\Desktop\Bruno\TPINT_GRUPO_20\Vistas\bin\roslyn\System.Diagnostics.StackTrace.dll
+C:\Users\rmbar\Desktop\Bruno\TPINT_GRUPO_20\Vistas\bin\roslyn\System.Globalization.Calendars.dll
+C:\Users\rmbar\Desktop\Bruno\TPINT_GRUPO_20\Vistas\bin\roslyn\System.IO.Compression.dll
+C:\Users\rmbar\Desktop\Bruno\TPINT_GRUPO_20\Vistas\bin\roslyn\System.IO.Compression.ZipFile.dll
+C:\Users\rmbar\Desktop\Bruno\TPINT_GRUPO_20\Vistas\bin\roslyn\System.IO.FileSystem.dll
+C:\Users\rmbar\Desktop\Bruno\TPINT_GRUPO_20\Vistas\bin\roslyn\System.IO.FileSystem.Primitives.dll
+C:\Users\rmbar\Desktop\Bruno\TPINT_GRUPO_20\Vistas\bin\roslyn\System.Net.Http.dll
+C:\Users\rmbar\Desktop\Bruno\TPINT_GRUPO_20\Vistas\bin\roslyn\System.Net.Sockets.dll
+C:\Users\rmbar\Desktop\Bruno\TPINT_GRUPO_20\Vistas\bin\roslyn\System.Reflection.Metadata.dll
+C:\Users\rmbar\Desktop\Bruno\TPINT_GRUPO_20\Vistas\bin\roslyn\System.Runtime.InteropServices.RuntimeInformation.dll
+C:\Users\rmbar\Desktop\Bruno\TPINT_GRUPO_20\Vistas\bin\roslyn\System.Security.Cryptography.Algorithms.dll
+C:\Users\rmbar\Desktop\Bruno\TPINT_GRUPO_20\Vistas\bin\roslyn\System.Security.Cryptography.Encoding.dll
+C:\Users\rmbar\Desktop\Bruno\TPINT_GRUPO_20\Vistas\bin\roslyn\System.Security.Cryptography.Primitives.dll
+C:\Users\rmbar\Desktop\Bruno\TPINT_GRUPO_20\Vistas\bin\roslyn\System.Security.Cryptography.X509Certificates.dll
+C:\Users\rmbar\Desktop\Bruno\TPINT_GRUPO_20\Vistas\bin\roslyn\System.Text.Encoding.CodePages.dll
+C:\Users\rmbar\Desktop\Bruno\TPINT_GRUPO_20\Vistas\bin\roslyn\System.Threading.Tasks.Extensions.dll
+C:\Users\rmbar\Desktop\Bruno\TPINT_GRUPO_20\Vistas\bin\roslyn\System.ValueTuple.dll
+C:\Users\rmbar\Desktop\Bruno\TPINT_GRUPO_20\Vistas\bin\roslyn\System.Xml.ReaderWriter.dll
+C:\Users\rmbar\Desktop\Bruno\TPINT_GRUPO_20\Vistas\bin\roslyn\System.Xml.XmlDocument.dll
+C:\Users\rmbar\Desktop\Bruno\TPINT_GRUPO_20\Vistas\bin\roslyn\System.Xml.XPath.dll
+C:\Users\rmbar\Desktop\Bruno\TPINT_GRUPO_20\Vistas\bin\roslyn\System.Xml.XPath.XDocument.dll
+C:\Users\rmbar\Desktop\Bruno\TPINT_GRUPO_20\Vistas\bin\roslyn\vbc.exe
+C:\Users\rmbar\Desktop\Bruno\TPINT_GRUPO_20\Vistas\bin\roslyn\vbc.exe.config
+C:\Users\rmbar\Desktop\Bruno\TPINT_GRUPO_20\Vistas\bin\roslyn\vbc.rsp
+C:\Users\rmbar\Desktop\Bruno\TPINT_GRUPO_20\Vistas\bin\roslyn\VBCSCompiler.exe
+C:\Users\rmbar\Desktop\Bruno\TPINT_GRUPO_20\Vistas\bin\roslyn\VBCSCompiler.exe.config
+C:\Users\rmbar\Desktop\Bruno\TPINT_GRUPO_20\Vistas\bin\Entidades.dll
+C:\Users\rmbar\Desktop\Bruno\TPINT_GRUPO_20\Vistas\bin\Microsoft.CodeDom.Providers.DotNetCompilerPlatform.dll
+C:\Users\rmbar\Desktop\Bruno\TPINT_GRUPO_20\Vistas\bin\Negocio.dll
+C:\Users\rmbar\Desktop\Bruno\TPINT_GRUPO_20\Vistas\bin\Datos.dll
+C:\Users\rmbar\Desktop\Bruno\TPINT_GRUPO_20\Vistas\bin\Entidades.pdb
+C:\Users\rmbar\Desktop\Bruno\TPINT_GRUPO_20\Vistas\bin\Negocio.pdb
+C:\Users\rmbar\Desktop\Bruno\TPINT_GRUPO_20\Vistas\bin\Microsoft.CodeDom.Providers.DotNetCompilerPlatform.xml
+C:\Users\rmbar\Desktop\Bruno\TPINT_GRUPO_20\Vistas\bin\Datos.pdb
+C:\Users\rmbar\Desktop\Bruno\TPINT_GRUPO_20\Vistas\obj\Debug\Vistas.csproj.AssemblyReference.cache
+C:\Users\rmbar\Desktop\Bruno\TPINT_GRUPO_20\Vistas\obj\Debug\Vistas.csproj.CoreCompileInputs.cache
+C:\Users\rmbar\Desktop\Bruno\TPINT_GRUPO_20\Vistas\obj\Debug\Vistas.csproj.Up2Date
+C:\Users\rmbar\Desktop\Bruno\TPINT_GRUPO_20\Vistas\obj\Debug\Vistas.dll
+C:\Users\rmbar\Desktop\Bruno\TPINT_GRUPO_20\Vistas\obj\Debug\Vistas.pdb
+C:\Users\rmbar\Desktop\TP\TPINT_GRUPO_20\Vistas\bin\Vistas.dll.config
+C:\Users\rmbar\Desktop\TP\TPINT_GRUPO_20\Vistas\bin\Vistas.dll
+C:\Users\rmbar\Desktop\TP\TPINT_GRUPO_20\Vistas\bin\Vistas.pdb
+C:\Users\rmbar\Desktop\TP\TPINT_GRUPO_20\Vistas\bin\roslyn\csc.exe
+C:\Users\rmbar\Desktop\TP\TPINT_GRUPO_20\Vistas\bin\roslyn\csc.exe.config
+C:\Users\rmbar\Desktop\TP\TPINT_GRUPO_20\Vistas\bin\roslyn\csc.rsp
+C:\Users\rmbar\Desktop\TP\TPINT_GRUPO_20\Vistas\bin\roslyn\csi.exe
+C:\Users\rmbar\Desktop\TP\TPINT_GRUPO_20\Vistas\bin\roslyn\csi.exe.config
+C:\Users\rmbar\Desktop\TP\TPINT_GRUPO_20\Vistas\bin\roslyn\csi.rsp
+C:\Users\rmbar\Desktop\TP\TPINT_GRUPO_20\Vistas\bin\roslyn\Microsoft.Build.Tasks.CodeAnalysis.dll
+C:\Users\rmbar\Desktop\TP\TPINT_GRUPO_20\Vistas\bin\roslyn\Microsoft.CodeAnalysis.CSharp.dll
+C:\Users\rmbar\Desktop\TP\TPINT_GRUPO_20\Vistas\bin\roslyn\Microsoft.CodeAnalysis.CSharp.Scripting.dll
+C:\Users\rmbar\Desktop\TP\TPINT_GRUPO_20\Vistas\bin\roslyn\Microsoft.CodeAnalysis.dll
+C:\Users\rmbar\Desktop\TP\TPINT_GRUPO_20\Vistas\bin\roslyn\Microsoft.CodeAnalysis.Scripting.dll
+C:\Users\rmbar\Desktop\TP\TPINT_GRUPO_20\Vistas\bin\roslyn\Microsoft.CodeAnalysis.VisualBasic.dll
+C:\Users\rmbar\Desktop\TP\TPINT_GRUPO_20\Vistas\bin\roslyn\Microsoft.CSharp.Core.targets
+C:\Users\rmbar\Desktop\TP\TPINT_GRUPO_20\Vistas\bin\roslyn\Microsoft.DiaSymReader.Native.amd64.dll
+C:\Users\rmbar\Desktop\TP\TPINT_GRUPO_20\Vistas\bin\roslyn\Microsoft.DiaSymReader.Native.x86.dll
+C:\Users\rmbar\Desktop\TP\TPINT_GRUPO_20\Vistas\bin\roslyn\Microsoft.Managed.Core.targets
+C:\Users\rmbar\Desktop\TP\TPINT_GRUPO_20\Vistas\bin\roslyn\Microsoft.VisualBasic.Core.targets
+C:\Users\rmbar\Desktop\TP\TPINT_GRUPO_20\Vistas\bin\roslyn\Microsoft.Win32.Primitives.dll
+C:\Users\rmbar\Desktop\TP\TPINT_GRUPO_20\Vistas\bin\roslyn\System.AppContext.dll
+C:\Users\rmbar\Desktop\TP\TPINT_GRUPO_20\Vistas\bin\roslyn\System.Collections.Immutable.dll
+C:\Users\rmbar\Desktop\TP\TPINT_GRUPO_20\Vistas\bin\roslyn\System.Console.dll
+C:\Users\rmbar\Desktop\TP\TPINT_GRUPO_20\Vistas\bin\roslyn\System.Diagnostics.DiagnosticSource.dll
+C:\Users\rmbar\Desktop\TP\TPINT_GRUPO_20\Vistas\bin\roslyn\System.Diagnostics.FileVersionInfo.dll
+C:\Users\rmbar\Desktop\TP\TPINT_GRUPO_20\Vistas\bin\roslyn\System.Diagnostics.StackTrace.dll
+C:\Users\rmbar\Desktop\TP\TPINT_GRUPO_20\Vistas\bin\roslyn\System.Globalization.Calendars.dll
+C:\Users\rmbar\Desktop\TP\TPINT_GRUPO_20\Vistas\bin\roslyn\System.IO.Compression.dll
+C:\Users\rmbar\Desktop\TP\TPINT_GRUPO_20\Vistas\bin\roslyn\System.IO.Compression.ZipFile.dll
+C:\Users\rmbar\Desktop\TP\TPINT_GRUPO_20\Vistas\bin\roslyn\System.IO.FileSystem.dll
+C:\Users\rmbar\Desktop\TP\TPINT_GRUPO_20\Vistas\bin\roslyn\System.IO.FileSystem.Primitives.dll
+C:\Users\rmbar\Desktop\TP\TPINT_GRUPO_20\Vistas\bin\roslyn\System.Net.Http.dll
+C:\Users\rmbar\Desktop\TP\TPINT_GRUPO_20\Vistas\bin\roslyn\System.Net.Sockets.dll
+C:\Users\rmbar\Desktop\TP\TPINT_GRUPO_20\Vistas\bin\roslyn\System.Reflection.Metadata.dll
+C:\Users\rmbar\Desktop\TP\TPINT_GRUPO_20\Vistas\bin\roslyn\System.Runtime.InteropServices.RuntimeInformation.dll
+C:\Users\rmbar\Desktop\TP\TPINT_GRUPO_20\Vistas\bin\roslyn\System.Security.Cryptography.Algorithms.dll
+C:\Users\rmbar\Desktop\TP\TPINT_GRUPO_20\Vistas\bin\roslyn\System.Security.Cryptography.Encoding.dll
+C:\Users\rmbar\Desktop\TP\TPINT_GRUPO_20\Vistas\bin\roslyn\System.Security.Cryptography.Primitives.dll
+C:\Users\rmbar\Desktop\TP\TPINT_GRUPO_20\Vistas\bin\roslyn\System.Security.Cryptography.X509Certificates.dll
+C:\Users\rmbar\Desktop\TP\TPINT_GRUPO_20\Vistas\bin\roslyn\System.Text.Encoding.CodePages.dll
+C:\Users\rmbar\Desktop\TP\TPINT_GRUPO_20\Vistas\bin\roslyn\System.Threading.Tasks.Extensions.dll
+C:\Users\rmbar\Desktop\TP\TPINT_GRUPO_20\Vistas\bin\roslyn\System.ValueTuple.dll
+C:\Users\rmbar\Desktop\TP\TPINT_GRUPO_20\Vistas\bin\roslyn\System.Xml.ReaderWriter.dll
+C:\Users\rmbar\Desktop\TP\TPINT_GRUPO_20\Vistas\bin\roslyn\System.Xml.XmlDocument.dll
+C:\Users\rmbar\Desktop\TP\TPINT_GRUPO_20\Vistas\bin\roslyn\System.Xml.XPath.dll
+C:\Users\rmbar\Desktop\TP\TPINT_GRUPO_20\Vistas\bin\roslyn\System.Xml.XPath.XDocument.dll
+C:\Users\rmbar\Desktop\TP\TPINT_GRUPO_20\Vistas\bin\roslyn\vbc.exe
+C:\Users\rmbar\Desktop\TP\TPINT_GRUPO_20\Vistas\bin\roslyn\vbc.exe.config
+C:\Users\rmbar\Desktop\TP\TPINT_GRUPO_20\Vistas\bin\roslyn\vbc.rsp
+C:\Users\rmbar\Desktop\TP\TPINT_GRUPO_20\Vistas\bin\roslyn\VBCSCompiler.exe
+C:\Users\rmbar\Desktop\TP\TPINT_GRUPO_20\Vistas\bin\roslyn\VBCSCompiler.exe.config
+C:\Users\rmbar\Desktop\TP\TPINT_GRUPO_20\Vistas\bin\Entidades.dll
+C:\Users\rmbar\Desktop\TP\TPINT_GRUPO_20\Vistas\bin\Microsoft.CodeDom.Providers.DotNetCompilerPlatform.dll
+C:\Users\rmbar\Desktop\TP\TPINT_GRUPO_20\Vistas\bin\Negocio.dll
+C:\Users\rmbar\Desktop\TP\TPINT_GRUPO_20\Vistas\bin\Datos.dll
+C:\Users\rmbar\Desktop\TP\TPINT_GRUPO_20\Vistas\bin\Entidades.pdb
+C:\Users\rmbar\Desktop\TP\TPINT_GRUPO_20\Vistas\bin\Negocio.pdb
+C:\Users\rmbar\Desktop\TP\TPINT_GRUPO_20\Vistas\bin\Microsoft.CodeDom.Providers.DotNetCompilerPlatform.xml
+C:\Users\rmbar\Desktop\TP\TPINT_GRUPO_20\Vistas\bin\Datos.pdb
+C:\Users\rmbar\Desktop\TP\TPINT_GRUPO_20\Vistas\obj\Debug\Vistas.csproj.AssemblyReference.cache
+C:\Users\rmbar\Desktop\TP\TPINT_GRUPO_20\Vistas\obj\Debug\Vistas.csproj.CoreCompileInputs.cache
+C:\Users\rmbar\Desktop\TP\TPINT_GRUPO_20\Vistas\obj\Debug\Vistas.csproj.Up2Date
+C:\Users\rmbar\Desktop\TP\TPINT_GRUPO_20\Vistas\obj\Debug\Vistas.dll
+C:\Users\rmbar\Desktop\TP\TPINT_GRUPO_20\Vistas\obj\Debug\Vistas.pdb

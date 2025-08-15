@@ -1,0 +1,218 @@
+﻿/* IMPORT FONT */
+@import url('https://fonts.googleapis.com/css2?family=Poppins:wght@300;400;500;600;700&display=swap');
+
+/* COLOR VARIABLES */
+:root {
+    --primary-color: #0D1936;
+    --secondary-color: #535354;
+    --background-color: #EFEFEF;
+    --white-color: #FFF;
+    --black-color: #000;
+    --input-border-color: #E3E4E6;
+    --accent-color: #28a745;
+    --accent-hover: #218838;
+    --shadow-color: rgba(0, 0, 0, 0.1);
+    --transition: 0.3s ease-in-out;
+}
+
+/* GLOBAL STYLES */
+* {
+    margin: 0;
+    padding: 0;
+    box-sizing: border-box;
+    font-family: 'Poppins', sans-serif;
+}
+
+body {
+    display: flex;
+    flex-direction: column;
+    min-height: 100vh;
+    background-color: var(--background-color);
+}
+
+/* HEADER */
+.header-box {
+    position: fixed;
+    top: 0;
+    height: 105px;
+    width: 100%;
+    display: flex;
+    justify-content: space-around;
+    align-items: center;
+    background-color: var(--primary-color);
+    color: var(--white-color);
+    font-size: 22px;
+    font-weight: 600;
+}
+
+.btnVolver {
+    text-decoration: none;
+    color: var(--accent-color);
+}
+
+    .btnVolver:hover {
+        color: var(--accent-hover);
+        border-color: var(--primary-color);
+    }
+
+
+/* FOOTER */
+.footer-box {
+    position: fixed;
+    bottom: 0;
+    height: 50px;
+    width: 100%;
+    background-color: var(--primary-color);
+    color: var(--white-color);
+    text-align: center;
+    font-size: 14px;
+    line-height: 50px;
+}
+
+/* MAIN */
+.main-content {
+    flex: 1;
+    width: 100%;
+    padding-top: 120px;
+    padding-bottom: 50px;
+}
+
+.form-content {
+    display: flex;
+    flex-direction: column;
+    gap: 50px;
+}
+
+.form-datos {
+    display: flex;
+    flex-direction: row;
+}
+
+.form-section {
+    display: flex;
+    flex-direction: column;
+    width: 100%;
+    padding: 25px 100px;
+    margin-right: 50px;
+    margin-left: 50px;
+    background-color: var(--white-color);
+    border-radius: 15px;
+    border: 1px solid var(--primary-color);
+    box-shadow: 0 8px 15px var(--shadow-color);
+    gap: 20px;
+}
+
+.form-section-bottom {
+    display: flex;
+    flex-direction: column;
+    width: 95%;
+    padding: 25px 100px;
+    margin-left: 50px;
+    background-color: var(--white-color);
+    border-radius: 15px;
+    border: 1px solid var(--primary-color);
+    box-shadow: 0 8px 15px var(--shadow-color);
+    gap: 20px;
+}
+
+.form-contacto {
+    display: flex;
+    flex-direction: row;
+    gap: 20px;
+    justify-content: center;
+}
+
+.form-horarios {
+    display: flex;
+    flex-direction: row;
+    gap: 20px;
+    justify-content: center;
+}
+
+.grupo-horarios {
+    display: flex;
+    flex-direction: column;
+    justify-content: center;
+}
+
+.grupo-horas {
+    display: flex;
+    flex-direction: row;
+    justify-content: center;
+}
+
+.form-validator {
+    display: flex;
+    flex-direction: row;
+}
+
+.form-nombre {
+    display: flex;
+    flex-direction: row;
+    gap: 40px;
+}
+
+
+.input-field {
+    padding: 8px 15px;
+    font-size: 16px;
+    color: var(--black-color);
+    background: transparent;
+    border: 1px solid var(--input-border-color);
+    outline: none;
+    transition: var(--transition);
+}
+
+    .input-field:focus {
+        border-color: var(--primary-color);
+    }
+
+.btnAgregar {
+    padding-top: 10px;
+    display: flex;
+    flex-direction: row;
+    width: 100%;
+    justify-content: center;
+}
+
+.btnAgregar2 {
+    display: flex;
+    flex-direction: row;
+    width: 100%;
+    justify-content: center;
+    padding-bottom: 20px;
+}
+
+#btnCrearUsuario {
+    align-items: center;
+    background-color: var(--accent-color);
+    color: var(--white-color);
+    border: none;
+    padding: 12px 20px;
+    cursor: pointer;
+    font-size: 16px;
+    font-weight: 600;
+    transition: background-color var(--transition);
+    height: 45px;
+}
+
+    #btnCrearUsuario:hover {
+        background-color: var(--accent-hover);
+    }
+
+#btnAgregarHorarios {
+    align-items: center;
+    background-color: var(--accent-color);
+    color: var(--white-color);
+    border: none;
+    padding: 12px 20px;
+    cursor: pointer;
+    font-size: 16px;
+    font-weight: 600;
+    transition: background-color var(--transition);
+    height: 45px;
+}
+
+    #btnAgregarHorarios:hover {
+        background-color: var(--accent-hover);
+    }

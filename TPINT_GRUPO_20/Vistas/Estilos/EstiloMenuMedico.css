@@ -1,0 +1,231 @@
+﻿/* IMPORT FONT */
+@import url('https://fonts.googleapis.com/css2?family=Poppins:wght@300;400;500;600;700&display=swap');
+
+/* COLOR VARIABLES */
+:root {
+    --primary-color: #0D1936;
+    --secondary-color: #535354;
+    --background-color: #EFEFEF;
+    --white-color: #FFF;
+    --black-color: #000;
+    --input-border-color: #E3E4E6;
+    --shadow-color: rgba(0, 0, 0, 0.1);
+    --transition: 0.3s;
+}
+
+/* GLOBAL STYLES */
+* {
+    margin: 0;
+    padding: 0;
+    box-sizing: border-box;
+    font-family: 'Poppins', sans-serif;
+}
+
+body {
+    display: flex;
+    flex-direction: column;
+    min-height: 100vh;
+    background-color: var(--background-color);
+}
+
+/* HEADER */
+.header-box {
+    display: flex;
+    justify-content: space-around;
+    align-items: center;
+    background-color: var(--primary-color);
+    color: var(--white-color);
+    padding: 20px 0;
+    font-size: 22px;
+    font-weight: 600;
+}
+
+/* FOOTER */
+.footer-box {
+    background-color: var(--primary-color);
+    color: var(--white-color);
+    text-align: center;
+    padding: 15px 0;
+    font-size: 14px;
+}
+
+/* MAIN */
+.main-content {
+    flex: 1;
+    display: flex;
+    flex-direction: column;
+    justify-content: center;
+    align-items: center;
+    background-color: var(--background-color);
+}
+
+.box-login {
+    position: relative;
+    width: 1000px;
+    background-color: var(--white-color);
+    border-radius: 15px;
+    padding: 120px 32px 64px;
+    border: 1px solid var(--primary-color);
+    box-shadow: 0 8px 15px var(--shadow-color);
+    display: flex;
+    flex-direction: column; 
+    align-items: center;
+    margin: 0 auto; 
+}
+
+.form-header {
+    position: absolute;
+    top: 0;
+    left: 50%;
+    transform: translateX(-50%);
+    display: flex;
+    justify-content: center;
+    align-items: center;
+    width: 300px;
+    height: 70px;
+    background-color: var(--primary-color);
+    border-radius: 0 0 20px 20px;
+    color: var(--white-color);
+    font-weight: 600;
+}
+
+.filtro-fila {
+    display: flex;
+    flex-wrap: nowrap;
+    align-items: center;
+    gap: 15px;
+    margin-bottom: 30px;
+    max-width: 1000px;
+    width: 100%;
+    justify-content: center;
+}
+
+.filtro-fila .input-filtro {
+    flex: 0 0 280px;
+    height: 50px;
+    border-radius: 30px;
+    border: 1px solid var(--primary-color);
+    padding: 0 20px;
+    font-size: 16px;
+    font-family: 'Poppins', sans-serif;
+    color: var(--primary-color);
+    outline: none;
+    transition: border-color 0.3s ease;
+}
+
+.filtro-fila .input-filtro:focus {
+    border-color: #122859;
+    box-shadow: 0 0 8px rgba(18, 40, 89, 0.4);
+}
+
+.filtro-fila .btn-submit {
+    flex: 0 0 auto;
+    height: 50px;
+    padding: 0 24px;
+    border-radius: 30px;
+    font-size: 16px;
+    font-weight: 500;
+    background-color: var(--primary-color);
+    color: white;
+    border: none;
+    cursor: pointer;
+    transition: background-color 0.3s ease;
+    white-space: nowrap;
+}
+
+.filtro-fila .btn-submit:hover {
+    background-color: #122859;
+}
+
+.grid-container {
+    width: 100%;
+    max-width: 1000px;
+    margin: 0 auto 30px auto;
+    display: flex;
+    justify-content: center; 
+}
+
+.boton-cerrar-sesion {
+    display: flex;
+    justify-content: center;
+    width: 100%;
+    margin-top: 30px;
+}
+
+
+.btn-submit {
+    width: 220px;
+    height: 50px; 
+    display: flex; 
+    align-items: center; 
+    justify-content: center;
+    gap: 10px; 
+    background-color: var(--primary-color);
+    color: var(--white-color);
+    font-size: 16px;
+    font-weight: 500;
+    border: none;
+    border-radius: 30px;
+    cursor: pointer;
+    transition: background-color var(--transition), box-shadow var(--transition);
+    box-shadow: 0 4px 6px rgba(13, 25, 54, 0.4);
+    user-select: none; 
+    white-space: nowrap; 
+}
+
+    .btn-submit:hover,
+    .btn-submit:focus {
+        background-color: #122859;
+        box-shadow: 0 6px 10px rgba(18, 40, 89, 0.6);
+        outline: none;
+    }
+
+    .btn-submit:active {
+        background-color: #0a1430; 
+        box-shadow: inset 0 3px 5px rgba(0,0,0,0.3);
+    }
+
+.textbox-observacion {
+    width: 90%;
+    height: 60px;
+    resize: vertical;
+    padding: 6px;
+    font-size: 14px;
+    border-radius: 5px;
+    border: 1px solid #ccc;
+    box-sizing: border-box;
+    margin-bottom: 6px;
+}
+
+.btn-guardar-observacion {
+    margin-top: 8px;
+    margin-bottom: 12px; 
+    background-color: #4da6ff;
+    border: none;
+    padding: 6px 12px;
+    font-size: 14px;
+    border-radius: 4px;
+    cursor: pointer;
+    color: white;
+    text-align: center;
+    display: block;
+    margin-left: auto;
+    margin-right: auto;
+}
+
+    .btn-guardar-observacion:hover {
+        background-color: #3399ff;
+    }
+
+.contenedor-observacion {
+    display: flex;
+    flex-direction: column;
+    align-items: center;
+    justify-content: center;
+}
+
+.boton-confirmar-password {
+    margin-top: 20px;
+    display: flex;
+    justify-content: center;
+}

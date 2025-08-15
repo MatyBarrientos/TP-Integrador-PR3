@@ -1,0 +1,179 @@
+﻿/* IMPORT FONT */
+@import url('https://fonts.googleapis.com/css2?family=Poppins:wght@300;400;500;600;700&display=swap');
+
+/* COLOR VARIABLES */
+:root {
+    --primary-color: #0D1936;
+    --secondary-color: #535354;
+    --background-color: #EFEFEF;
+    --white-color: #FFF;
+    --black-color: #000;
+    --input-border-color: #E3E4E6;
+    --accent-color: #28a745;
+    --accent-hover: #218838;
+    --shadow-color: rgba(0, 0, 0, 0.1);
+    --transition: 0.3s ease-in-out;
+}
+
+/* GLOBAL STYLES */
+* {
+    margin: 0;
+    padding: 0;
+    box-sizing: border-box;
+    font-family: 'Poppins', sans-serif;
+}
+
+body {
+    display: flex;
+    flex-direction: column;
+    min-height: 100vh;
+    background-color: var(--background-color);
+}
+
+/* HEADER */
+.header-box {
+    position: fixed;
+    top: 0;
+    height: 105px;
+    width: 100%;
+    display: flex;
+    justify-content: space-around;
+    align-items: center;
+    background-color: var(--primary-color);
+    color: var(--white-color);
+    font-size: 22px;
+    font-weight: 600;
+}
+
+.btnVolver {
+    text-decoration: none;
+    color: var(--accent-color);
+}
+
+    .btnVolver:hover {
+        color: var(--accent-hover);
+        border-color: var(--primary-color);
+    }
+
+
+/* FOOTER */
+.footer-box {
+    position: fixed;
+    bottom: 0;
+    height: 50px;
+    width: 100%;
+    background-color: var(--primary-color);
+    color: var(--white-color);
+    text-align: center;
+    font-size: 14px;
+    line-height: 50px;
+}
+
+/* MAIN */
+.main-content {
+    flex: 1;
+    width: 100%;
+    padding-top: 120px;
+    padding-bottom: 50px;
+    display: flex;
+    flex-direction: column;
+    align-items: center;
+    background-color: var(--background-color);
+}
+
+    .main-content h2 {
+        font-size: 24px;
+        margin-bottom: 30px;
+        font-weight: 600;
+        color: var(--primary-color);
+    }
+
+/* FORMULARIO */
+.box-reportes {
+    width: 100%;
+    max-width: 500px;
+    display: flex;
+    flex-direction: column;
+}
+
+.box-select {
+    display: flex;
+    flex-direction: column;
+    margin-bottom: 20px;
+}
+
+    .box-select label {
+        margin-bottom: 5px;
+        font-weight: 500;
+        color: var(--primary-color);
+    }
+
+    .box-select input,
+    .box-select select,
+    .box-select textarea {
+        padding: 10px;
+        font-size: 16px;
+        border: 1px solid var(--input-border);
+        border-radius: 8px;
+        transition: border var(--transition);
+    }
+
+        .box-select input:focus,
+        .box-select select:focus {
+            border-color: var(--primary-color);
+            outline: none;
+        }
+
+/* BOTÓN */
+#btnReporte {
+    background-color: var(--accent-color);
+    color: var(--white-color);
+    padding: 12px;
+    font-size: 16px;
+    font-weight: 600;
+    border: none;
+    border-radius: 8px;
+    cursor: pointer;
+    transition: background-color var(--transition);
+}
+
+    #btnReporte:hover {
+        background-color: var(--accent-hover);
+    }
+
+/* MENSAJE */
+#lblResultado {
+    margin-top: 20px;
+    font-size: 16px;
+    font-weight: 500;
+    color: var(--primary-color);
+    text-align: center;
+}
+
+/* GRIDVIEW */
+#GridViewReporte {
+    margin-top: 30px;
+    width: 100%;
+    max-width: 700px;
+    border-collapse: collapse;
+    background-color: var(--white-color);
+    box-shadow: 0 2px 8px var(--shadow);
+    border-radius: 8px;
+    overflow: hidden;
+}
+
+    #GridViewReporte th,
+    #GridViewReporte td {
+        padding: 10px 15px;
+        border: 1px solid var(--input-border);
+        text-align: left;
+    }
+
+    #GridViewReporte th {
+        background-color: var(--primary-color);
+        color: white;
+        font-weight: 600;
+    }
+
+
+

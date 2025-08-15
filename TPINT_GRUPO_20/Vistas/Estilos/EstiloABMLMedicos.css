@@ -1,0 +1,191 @@
+﻿/* IMPORT FONT */
+@import url('https://fonts.googleapis.com/css2?family=Poppins:wght@300;400;500;600;700&display=swap');
+
+/* COLOR VARIABLES */
+:root {
+    --primary-color: #0D1936;
+    --secondary-color: #535354;
+    --background-color: #EFEFEF;
+    --white-color: #FFF;
+    --black-color: #000;
+    --input-border-color: #E3E4E6;
+    --shadow-color: rgba(0, 0, 0, 0.1);
+    --transition: 0.3s;
+}
+
+/* GLOBAL STYLES */
+* {
+    margin: 0;
+    padding: 0;
+    box-sizing: border-box;
+    font-family: 'Poppins', sans-serif;
+}
+
+body {
+    display: flex;
+    flex-direction: column;
+    min-height: 100vh;
+    background-color: var(--background-color);
+}
+
+/* HEADER */
+.header-box {
+    position: fixed;
+    top: 0;
+    left: 0;
+    right: 0;
+    display: flex;
+    justify-content: space-around;
+    align-items: center;
+    background-color: var(--primary-color);
+    color: var(--white-color);
+    padding: 20px 0;
+    font-size: 22px;
+    font-weight: 600;
+}
+
+/* FOOTER */
+.footer-box {
+    position: fixed;
+    bottom: 0;
+    left: 0;
+    right: 0;
+    height: 50px;
+    background-color: var(--primary-color);
+    color: var(--white-color);
+    text-align: center;
+    font-size: 14px;
+    line-height: 50px;
+    z-index: 1000;
+}
+
+/* MAIN */
+.main-content {
+    flex: 1;
+    margin-top: 100px;
+    margin-bottom: 60px;
+    width: 100%;
+}
+
+.filtro-box {
+    width: 100%;
+    max-width: 100%;
+    background-color: var(--white-color);
+    padding: 1rem 2rem;
+    box-shadow: 0 4px 10px var(--shadow-color);
+    margin-bottom: 2rem;
+}
+
+.titulo-seccion {
+    text-align: center;
+    margin-bottom: 1rem;
+}
+
+.filtro-form {
+    display: flex;
+    justify-content: space-evenly;
+    align-items: center;
+    width: 94%;
+}
+
+    .filtro-form > div, .filtro-form > asp\:Button {
+        display: flex;
+        align-items: center;
+        gap: 0.5rem;
+    }
+
+.input-filtro {
+    height: 40px;
+    border-radius: 30px;
+    border: 1px solid var(--primary-color);
+    padding: 0 20px;
+    font-size: 16px;
+    color: var(--primary-color);
+    outline: none;
+    transition: border-color 0.3s ease;
+}
+
+/* GRIDVIEW */
+.grilla-box {
+    margin-top: 2rem;
+    display: flex;
+    justify-content: center;
+    overflow-x: auto;
+}
+
+.grilla-style {
+    border-collapse: collapse;
+    font-size: 14px;
+    color: var(--primary-color);
+    box-shadow: 0 2px 5px var(--shadow-color);
+    width: 100%;
+}
+
+    .grilla-style th, .grilla-style td {
+        border: 1px solid #ddd;
+        padding: 8px 12px;
+        text-align: left;
+        white-space: nowrap;
+        position: relative;
+    }
+
+    .grilla-style th {
+        background-color: var(--primary-color);
+        color: var(--white-color);
+        font-weight: 600;
+    }
+
+    .grilla-style input[type="text"],
+    .grilla-style select {
+        width: 100%;
+        padding: 8px 12px;
+        font-size: 14px;
+        border: 1px solid var(--input-border-color);
+        border-radius: 4px;
+        box-sizing: border-box;
+        transition: all 0.3s ease;
+        z-index: 1;
+        white-space: nowrap;
+        overflow: hidden;
+        text-overflow: ellipsis;
+    }
+
+        .grilla-style input[type="text"]:focus,
+        .grilla-style select:focus {
+            background-color: #fff;
+            box-shadow: 0 0 8px rgba(0, 0, 0, 0.2);
+            border-color: var(--primary-color);
+            outline: none;
+            position: absolute;
+            top: 0;
+            left: 0;
+            width: auto;
+            height: 100%;
+            min-width: 100%;
+        }
+
+
+/* BUTTONS */
+.btn-filtrar, .btn-mostrar, .btn-volver {
+    background-color: var(--primary-color);
+    color: var(--white-color);
+    border: none;
+    padding: 8px 14px;
+    border-radius: 6px;
+    font-weight: 600;
+    cursor: pointer;
+    font-size: 14px;
+    transition: background-color var(--transition);
+}
+
+    .btn-filtrar:hover,
+    .btn-mostrar:hover,
+    .btn-volver:hover {
+        background-color: #0a1450;
+    }
+
+
+a.btn-volver {
+    text-decoration: none;
+    background-color: var(--secondary-color);
+}

@@ -1,0 +1,126 @@
+C:\Users\Bruno\OneDrive - frgp.utn.edu.ar\Escritorio\TRABAJO PRACTICO INTEGRADOR\TPINT_GRUPO_20_PR3\Datos\bin\Debug\Datos.dll
+C:\Users\Bruno\OneDrive - frgp.utn.edu.ar\Escritorio\TRABAJO PRACTICO INTEGRADOR\TPINT_GRUPO_20_PR3\Datos\bin\Debug\Datos.pdb
+C:\Users\Bruno\OneDrive - frgp.utn.edu.ar\Escritorio\TRABAJO PRACTICO INTEGRADOR\TPINT_GRUPO_20_PR3\Datos\bin\Debug\Entidades.dll
+C:\Users\Bruno\OneDrive - frgp.utn.edu.ar\Escritorio\TRABAJO PRACTICO INTEGRADOR\TPINT_GRUPO_20_PR3\Datos\bin\Debug\Entidades.pdb
+C:\Users\Bruno\OneDrive - frgp.utn.edu.ar\Escritorio\TRABAJO PRACTICO INTEGRADOR\TPINT_GRUPO_20_PR3\Datos\obj\Debug\Datos.csproj.AssemblyReference.cache
+C:\Users\Bruno\OneDrive - frgp.utn.edu.ar\Escritorio\TRABAJO PRACTICO INTEGRADOR\TPINT_GRUPO_20_PR3\Datos\obj\Debug\Datos.csproj.CoreCompileInputs.cache
+C:\Users\Bruno\OneDrive - frgp.utn.edu.ar\Escritorio\TRABAJO PRACTICO INTEGRADOR\TPINT_GRUPO_20_PR3\Datos\obj\Debug\Datos.csproj.Up2Date
+C:\Users\Bruno\OneDrive - frgp.utn.edu.ar\Escritorio\TRABAJO PRACTICO INTEGRADOR\TPINT_GRUPO_20_PR3\Datos\obj\Debug\Datos.dll
+C:\Users\Bruno\OneDrive - frgp.utn.edu.ar\Escritorio\TRABAJO PRACTICO INTEGRADOR\TPINT_GRUPO_20_PR3\Datos\obj\Debug\Datos.pdb
+C:\Users\Bruno\OneDrive - frgp.utn.edu.ar\Escritorio\TPINT_GRUPO_20_PR3\TPINT_GRUPO_20_PR3\Datos\bin\Debug\Datos.dll
+C:\Users\Bruno\OneDrive - frgp.utn.edu.ar\Escritorio\TPINT_GRUPO_20_PR3\TPINT_GRUPO_20_PR3\Datos\bin\Debug\Datos.pdb
+C:\Users\Bruno\OneDrive - frgp.utn.edu.ar\Escritorio\TPINT_GRUPO_20_PR3\TPINT_GRUPO_20_PR3\Datos\bin\Debug\Entidades.dll
+C:\Users\Bruno\OneDrive - frgp.utn.edu.ar\Escritorio\TPINT_GRUPO_20_PR3\TPINT_GRUPO_20_PR3\Datos\bin\Debug\Entidades.pdb
+C:\Users\Bruno\OneDrive - frgp.utn.edu.ar\Escritorio\TPINT_GRUPO_20_PR3\TPINT_GRUPO_20_PR3\Datos\obj\Debug\Datos.csproj.AssemblyReference.cache
+C:\Users\Bruno\OneDrive - frgp.utn.edu.ar\Escritorio\TPINT_GRUPO_20_PR3\TPINT_GRUPO_20_PR3\Datos\obj\Debug\Datos.csproj.CoreCompileInputs.cache
+C:\Users\Bruno\OneDrive - frgp.utn.edu.ar\Escritorio\TPINT_GRUPO_20_PR3\TPINT_GRUPO_20_PR3\Datos\obj\Debug\Datos.csproj.Up2Date
+C:\Users\Bruno\OneDrive - frgp.utn.edu.ar\Escritorio\TPINT_GRUPO_20_PR3\TPINT_GRUPO_20_PR3\Datos\obj\Debug\Datos.dll
+C:\Users\Bruno\OneDrive - frgp.utn.edu.ar\Escritorio\TPINT_GRUPO_20_PR3\TPINT_GRUPO_20_PR3\Datos\obj\Debug\Datos.pdb
+D:\Usuario\Downloads\TPINT_GRUPO_20_PR3_V4\TPINT_GRUPO_20_PR3_V4\Datos\bin\Debug\Datos.dll
+D:\Usuario\Downloads\TPINT_GRUPO_20_PR3_V4\TPINT_GRUPO_20_PR3_V4\Datos\bin\Debug\Datos.pdb
+D:\Usuario\Downloads\TPINT_GRUPO_20_PR3_V4\TPINT_GRUPO_20_PR3_V4\Datos\bin\Debug\Entidades.dll
+D:\Usuario\Downloads\TPINT_GRUPO_20_PR3_V4\TPINT_GRUPO_20_PR3_V4\Datos\bin\Debug\Entidades.pdb
+D:\Usuario\Downloads\TPINT_GRUPO_20_PR3_V4\TPINT_GRUPO_20_PR3_V4\Datos\obj\Debug\Datos.csproj.AssemblyReference.cache
+D:\Usuario\Downloads\TPINT_GRUPO_20_PR3_V4\TPINT_GRUPO_20_PR3_V4\Datos\obj\Debug\Datos.csproj.CoreCompileInputs.cache
+D:\Usuario\Downloads\TPINT_GRUPO_20_PR3_V4\TPINT_GRUPO_20_PR3_V4\Datos\obj\Debug\Datos.csproj.Up2Date
+D:\Usuario\Downloads\TPINT_GRUPO_20_PR3_V4\TPINT_GRUPO_20_PR3_V4\Datos\obj\Debug\Datos.dll
+D:\Usuario\Downloads\TPINT_GRUPO_20_PR3_V4\TPINT_GRUPO_20_PR3_V4\Datos\obj\Debug\Datos.pdb
+C:\Users\rmbar\Desktop\TPINT_GRUPO_20_PR3_V6\TPINT_GRUPO_20_PR3_V6\Datos\bin\Debug\Datos.dll
+C:\Users\rmbar\Desktop\TPINT_GRUPO_20_PR3_V6\TPINT_GRUPO_20_PR3_V6\Datos\bin\Debug\Datos.pdb
+C:\Users\rmbar\Desktop\TPINT_GRUPO_20_PR3_V6\TPINT_GRUPO_20_PR3_V6\Datos\bin\Debug\Entidades.dll
+C:\Users\rmbar\Desktop\TPINT_GRUPO_20_PR3_V6\TPINT_GRUPO_20_PR3_V6\Datos\bin\Debug\Entidades.pdb
+C:\Users\rmbar\Desktop\TPINT_GRUPO_20_PR3_V6\TPINT_GRUPO_20_PR3_V6\Datos\obj\Debug\Datos.csproj.AssemblyReference.cache
+C:\Users\rmbar\Desktop\TPINT_GRUPO_20_PR3_V6\TPINT_GRUPO_20_PR3_V6\Datos\obj\Debug\Datos.csproj.CoreCompileInputs.cache
+C:\Users\rmbar\Desktop\TPINT_GRUPO_20_PR3_V6\TPINT_GRUPO_20_PR3_V6\Datos\obj\Debug\Datos.csproj.Up2Date
+C:\Users\rmbar\Desktop\TPINT_GRUPO_20_PR3_V6\TPINT_GRUPO_20_PR3_V6\Datos\obj\Debug\Datos.dll
+C:\Users\rmbar\Desktop\TPINT_GRUPO_20_PR3_V6\TPINT_GRUPO_20_PR3_V6\Datos\obj\Debug\Datos.pdb
+C:\Users\lauta\Downloads\TPINT_GRUPO_20_PR3_V6\Datos\bin\Debug\Datos.dll
+C:\Users\lauta\Downloads\TPINT_GRUPO_20_PR3_V6\Datos\bin\Debug\Datos.pdb
+C:\Users\lauta\Downloads\TPINT_GRUPO_20_PR3_V6\Datos\bin\Debug\Entidades.dll
+C:\Users\lauta\Downloads\TPINT_GRUPO_20_PR3_V6\Datos\bin\Debug\Entidades.pdb
+C:\Users\lauta\Downloads\TPINT_GRUPO_20_PR3_V6\Datos\obj\Debug\Datos.csproj.AssemblyReference.cache
+C:\Users\lauta\Downloads\TPINT_GRUPO_20_PR3_V6\Datos\obj\Debug\Datos.csproj.CoreCompileInputs.cache
+C:\Users\lauta\Downloads\TPINT_GRUPO_20_PR3_V6\Datos\obj\Debug\Datos.csproj.Up2Date
+C:\Users\lauta\Downloads\TPINT_GRUPO_20_PR3_V6\Datos\obj\Debug\Datos.dll
+C:\Users\lauta\Downloads\TPINT_GRUPO_20_PR3_V6\Datos\obj\Debug\Datos.pdb
+C:\Users\lauta\Downloads\TPINT_GRUPO_20_TURNO\Datos\bin\Debug\Datos.dll
+C:\Users\lauta\Downloads\TPINT_GRUPO_20_TURNO\Datos\bin\Debug\Datos.pdb
+C:\Users\lauta\Downloads\TPINT_GRUPO_20_TURNO\Datos\bin\Debug\Entidades.dll
+C:\Users\lauta\Downloads\TPINT_GRUPO_20_TURNO\Datos\bin\Debug\Entidades.pdb
+C:\Users\lauta\Downloads\TPINT_GRUPO_20_TURNO\Datos\obj\Debug\Datos.csproj.AssemblyReference.cache
+C:\Users\lauta\Downloads\TPINT_GRUPO_20_TURNO\Datos\obj\Debug\Datos.csproj.CoreCompileInputs.cache
+C:\Users\lauta\Downloads\TPINT_GRUPO_20_TURNO\Datos\obj\Debug\Datos.csproj.Up2Date
+C:\Users\lauta\Downloads\TPINT_GRUPO_20_TURNO\Datos\obj\Debug\Datos.dll
+C:\Users\lauta\Downloads\TPINT_GRUPO_20_TURNO\Datos\obj\Debug\Datos.pdb
+C:\Users\rmbar\Desktop\TPINT_GRUPO_20\TPINT_GRUPO_20\Datos\bin\Debug\Datos.dll
+C:\Users\rmbar\Desktop\TPINT_GRUPO_20\TPINT_GRUPO_20\Datos\bin\Debug\Datos.pdb
+C:\Users\rmbar\Desktop\TPINT_GRUPO_20\TPINT_GRUPO_20\Datos\bin\Debug\Entidades.dll
+C:\Users\rmbar\Desktop\TPINT_GRUPO_20\TPINT_GRUPO_20\Datos\bin\Debug\Entidades.pdb
+C:\Users\rmbar\Desktop\TPINT_GRUPO_20\TPINT_GRUPO_20\Datos\obj\Debug\Datos.csproj.AssemblyReference.cache
+C:\Users\rmbar\Desktop\TPINT_GRUPO_20\TPINT_GRUPO_20\Datos\obj\Debug\Datos.csproj.CoreCompileInputs.cache
+C:\Users\rmbar\Desktop\TPINT_GRUPO_20\TPINT_GRUPO_20\Datos\obj\Debug\Datos.csproj.Up2Date
+C:\Users\rmbar\Desktop\TPINT_GRUPO_20\TPINT_GRUPO_20\Datos\obj\Debug\Datos.dll
+C:\Users\rmbar\Desktop\TPINT_GRUPO_20\TPINT_GRUPO_20\Datos\obj\Debug\Datos.pdb
+C:\Users\rmbar\Desktop\TPINT_GRUPO_20\Datos\bin\Debug\Datos.dll
+C:\Users\rmbar\Desktop\TPINT_GRUPO_20\Datos\bin\Debug\Datos.pdb
+C:\Users\rmbar\Desktop\TPINT_GRUPO_20\Datos\bin\Debug\Entidades.dll
+C:\Users\rmbar\Desktop\TPINT_GRUPO_20\Datos\bin\Debug\Entidades.pdb
+C:\Users\rmbar\Desktop\TPINT_GRUPO_20\Datos\obj\Debug\Datos.csproj.AssemblyReference.cache
+C:\Users\rmbar\Desktop\TPINT_GRUPO_20\Datos\obj\Debug\Datos.csproj.CoreCompileInputs.cache
+C:\Users\rmbar\Desktop\TPINT_GRUPO_20\Datos\obj\Debug\Datos.csproj.Up2Date
+C:\Users\rmbar\Desktop\TPINT_GRUPO_20\Datos\obj\Debug\Datos.dll
+C:\Users\rmbar\Desktop\TPINT_GRUPO_20\Datos\obj\Debug\Datos.pdb
+D:\Usuario\Downloads\TPINT_GRUPO_20_V1\TPINT_GRUPO_20\Datos\bin\Debug\Datos.dll
+D:\Usuario\Downloads\TPINT_GRUPO_20_V1\TPINT_GRUPO_20\Datos\bin\Debug\Datos.pdb
+D:\Usuario\Downloads\TPINT_GRUPO_20_V1\TPINT_GRUPO_20\Datos\bin\Debug\Entidades.dll
+D:\Usuario\Downloads\TPINT_GRUPO_20_V1\TPINT_GRUPO_20\Datos\bin\Debug\Entidades.pdb
+D:\Usuario\Downloads\TPINT_GRUPO_20_V1\TPINT_GRUPO_20\Datos\obj\Debug\Datos.csproj.AssemblyReference.cache
+D:\Usuario\Downloads\TPINT_GRUPO_20_V1\TPINT_GRUPO_20\Datos\obj\Debug\Datos.csproj.CoreCompileInputs.cache
+D:\Usuario\Downloads\TPINT_GRUPO_20_V1\TPINT_GRUPO_20\Datos\obj\Debug\Datos.csproj.Up2Date
+D:\Usuario\Downloads\TPINT_GRUPO_20_V1\TPINT_GRUPO_20\Datos\obj\Debug\Datos.dll
+D:\Usuario\Downloads\TPINT_GRUPO_20_V1\TPINT_GRUPO_20\Datos\obj\Debug\Datos.pdb
+D:\Usuario\Downloads\TPINT_GRUPO_20_V1\TPINT_GRUPO_20_V1\TPINT_GRUPO_20\Datos\bin\Debug\Datos.dll
+D:\Usuario\Downloads\TPINT_GRUPO_20_V1\TPINT_GRUPO_20_V1\TPINT_GRUPO_20\Datos\bin\Debug\Datos.pdb
+D:\Usuario\Downloads\TPINT_GRUPO_20_V1\TPINT_GRUPO_20_V1\TPINT_GRUPO_20\Datos\bin\Debug\Entidades.dll
+D:\Usuario\Downloads\TPINT_GRUPO_20_V1\TPINT_GRUPO_20_V1\TPINT_GRUPO_20\Datos\bin\Debug\Entidades.pdb
+D:\Usuario\Downloads\TPINT_GRUPO_20_V1\TPINT_GRUPO_20_V1\TPINT_GRUPO_20\Datos\obj\Debug\Datos.csproj.AssemblyReference.cache
+D:\Usuario\Downloads\TPINT_GRUPO_20_V1\TPINT_GRUPO_20_V1\TPINT_GRUPO_20\Datos\obj\Debug\Datos.csproj.CoreCompileInputs.cache
+D:\Usuario\Downloads\TPINT_GRUPO_20_V1\TPINT_GRUPO_20_V1\TPINT_GRUPO_20\Datos\obj\Debug\Datos.csproj.Up2Date
+D:\Usuario\Downloads\TPINT_GRUPO_20_V1\TPINT_GRUPO_20_V1\TPINT_GRUPO_20\Datos\obj\Debug\Datos.dll
+D:\Usuario\Downloads\TPINT_GRUPO_20_V1\TPINT_GRUPO_20_V1\TPINT_GRUPO_20\Datos\obj\Debug\Datos.pdb
+C:\Users\rmbar\Desktop\Isa\TPINT_GRUPO_20\Datos\bin\Debug\Datos.dll
+C:\Users\rmbar\Desktop\Isa\TPINT_GRUPO_20\Datos\bin\Debug\Datos.pdb
+C:\Users\rmbar\Desktop\Isa\TPINT_GRUPO_20\Datos\bin\Debug\Entidades.dll
+C:\Users\rmbar\Desktop\Isa\TPINT_GRUPO_20\Datos\bin\Debug\Entidades.pdb
+C:\Users\rmbar\Desktop\Isa\TPINT_GRUPO_20\Datos\obj\Debug\Datos.csproj.AssemblyReference.cache
+C:\Users\rmbar\Desktop\Isa\TPINT_GRUPO_20\Datos\obj\Debug\Datos.csproj.CoreCompileInputs.cache
+C:\Users\rmbar\Desktop\Isa\TPINT_GRUPO_20\Datos\obj\Debug\Datos.csproj.Up2Date
+C:\Users\rmbar\Desktop\Isa\TPINT_GRUPO_20\Datos\obj\Debug\Datos.dll
+C:\Users\rmbar\Desktop\Isa\TPINT_GRUPO_20\Datos\obj\Debug\Datos.pdb
+C:\Users\thewa\OneDrive\Escritorio\Nueva carpeta\TPINT_GRUPO_20\Datos\bin\Debug\Datos.dll
+C:\Users\thewa\OneDrive\Escritorio\Nueva carpeta\TPINT_GRUPO_20\Datos\bin\Debug\Datos.pdb
+C:\Users\thewa\OneDrive\Escritorio\Nueva carpeta\TPINT_GRUPO_20\Datos\bin\Debug\Entidades.dll
+C:\Users\thewa\OneDrive\Escritorio\Nueva carpeta\TPINT_GRUPO_20\Datos\bin\Debug\Entidades.pdb
+C:\Users\thewa\OneDrive\Escritorio\Nueva carpeta\TPINT_GRUPO_20\Datos\obj\Debug\Datos.csproj.AssemblyReference.cache
+C:\Users\thewa\OneDrive\Escritorio\Nueva carpeta\TPINT_GRUPO_20\Datos\obj\Debug\Datos.csproj.CoreCompileInputs.cache
+C:\Users\thewa\OneDrive\Escritorio\Nueva carpeta\TPINT_GRUPO_20\Datos\obj\Debug\Datos.csproj.Up2Date
+C:\Users\thewa\OneDrive\Escritorio\Nueva carpeta\TPINT_GRUPO_20\Datos\obj\Debug\Datos.dll
+C:\Users\thewa\OneDrive\Escritorio\Nueva carpeta\TPINT_GRUPO_20\Datos\obj\Debug\Datos.pdb
+C:\Users\rmbar\Desktop\Bruno\TPINT_GRUPO_20\Datos\bin\Debug\Datos.dll
+C:\Users\rmbar\Desktop\Bruno\TPINT_GRUPO_20\Datos\bin\Debug\Datos.pdb
+C:\Users\rmbar\Desktop\Bruno\TPINT_GRUPO_20\Datos\bin\Debug\Entidades.dll
+C:\Users\rmbar\Desktop\Bruno\TPINT_GRUPO_20\Datos\bin\Debug\Entidades.pdb
+C:\Users\rmbar\Desktop\Bruno\TPINT_GRUPO_20\Datos\obj\Debug\Datos.csproj.AssemblyReference.cache
+C:\Users\rmbar\Desktop\Bruno\TPINT_GRUPO_20\Datos\obj\Debug\Datos.csproj.CoreCompileInputs.cache
+C:\Users\rmbar\Desktop\Bruno\TPINT_GRUPO_20\Datos\obj\Debug\Datos.csproj.Up2Date
+C:\Users\rmbar\Desktop\Bruno\TPINT_GRUPO_20\Datos\obj\Debug\Datos.dll
+C:\Users\rmbar\Desktop\Bruno\TPINT_GRUPO_20\Datos\obj\Debug\Datos.pdb
+C:\Users\rmbar\Desktop\TP\TPINT_GRUPO_20\Datos\bin\Debug\Datos.dll
+C:\Users\rmbar\Desktop\TP\TPINT_GRUPO_20\Datos\bin\Debug\Datos.pdb
+C:\Users\rmbar\Desktop\TP\TPINT_GRUPO_20\Datos\bin\Debug\Entidades.dll
+C:\Users\rmbar\Desktop\TP\TPINT_GRUPO_20\Datos\bin\Debug\Entidades.pdb
+C:\Users\rmbar\Desktop\TP\TPINT_GRUPO_20\Datos\obj\Debug\Datos.csproj.AssemblyReference.cache
+C:\Users\rmbar\Desktop\TP\TPINT_GRUPO_20\Datos\obj\Debug\Datos.csproj.CoreCompileInputs.cache
+C:\Users\rmbar\Desktop\TP\TPINT_GRUPO_20\Datos\obj\Debug\Datos.csproj.Up2Date
+C:\Users\rmbar\Desktop\TP\TPINT_GRUPO_20\Datos\obj\Debug\Datos.dll
+C:\Users\rmbar\Desktop\TP\TPINT_GRUPO_20\Datos\obj\Debug\Datos.pdb
