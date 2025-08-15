@@ -247,6 +247,7 @@ private void cargarDDLEspecialidad()
             // Verificar si al menos un item está seleccionado
             args.IsValid = cbl_dias.Items.Cast<ListItem>().Any(li => li.Selected);
         }
+        //probando aporte
     
     }
 
